@@ -21129,8 +21129,8 @@
       "lastAlert": "2026-11-24T08:30:42.533Z"
     },
     "ONDO": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-11-24T13:15:31.045Z"
     },
     "PEPE": {
@@ -21662,9 +21662,9 @@
     }
   },
   "lastScan": {
-    "t": "2026-11-29T01:30:39.950Z",
-    "universe": 22,
-    "analyzed": 17,
+    "t": "2026-11-29T01:45:27.767Z",
+    "universe": 23,
+    "analyzed": 18,
     "signals": [
       "OP (فروش)",
       "PEPE (فروش)",
@@ -21672,7 +21672,7 @@
       "RLUSD (فروش)"
     ]
   },
-  "lastFull": "2026-11-29T01:30:39.950Z",
+  "lastFull": "2026-11-29T01:45:27.767Z",
   "lastDaily": "2026-11-28",
   "lastWeekly": "2026-11-23",
   "replay": {
@@ -29551,14 +29551,14 @@
           },
           "CRV": {
             "dir": -1,
-            "entry": 0.19532,
-            "szi": 2193499.7,
-            "usd": 377677,
+            "entry": 0.19233,
+            "szi": 2436649.1,
+            "usd": 414645,
             "maxUsd": 441195,
             "lev": 10,
             "t": 1793566542138,
             "pre": true,
-            "adds": 9,
+            "adds": 10,
             "down": 0,
             "sl": null,
             "tp": null
@@ -30195,15 +30195,15 @@
           },
           "SPX": {
             "dir": 1,
-            "entry": 0.27418,
-            "szi": 131385.5,
-            "usd": 35408,
+            "entry": 0.27271,
+            "szi": 144920.8,
+            "usd": 38882,
             "maxUsd": 44691,
             "lev": 5,
             "t": 1795455928078,
             "pre": false,
-            "adds": 26,
-            "down": 16,
+            "adds": 27,
+            "down": 17,
             "sl": null,
             "tp": null
           },
@@ -32863,14 +32863,14 @@
           },
           "SUPER": {
             "dir": -1,
-            "entry": 0.120134,
-            "szi": 3365,
-            "usd": 394,
+            "entry": 0.119235,
+            "szi": 4012,
+            "usd": 457,
             "maxUsd": 704,
             "lev": 3,
             "t": 1794255512272,
             "pre": false,
-            "adds": 19,
+            "adds": 20,
             "down": 4,
             "sl": null,
             "tp": null
@@ -32962,8 +32962,8 @@
           "PEOPLE": {
             "dir": -1,
             "entry": 0.004851,
-            "szi": 474229,
-            "usd": 2347,
+            "szi": 314008,
+            "usd": 1497,
             "maxUsd": 2347,
             "lev": 3,
             "t": 1793566542138,
@@ -34249,15 +34249,15 @@
           },
           "MOODENG": {
             "dir": 1,
-            "entry": 0.028863,
-            "szi": 29779,
-            "usd": 843,
-            "maxUsd": 843,
+            "entry": 0.028737,
+            "szi": 36177,
+            "usd": 1018,
+            "maxUsd": 1018,
             "lev": 3,
             "t": 1795622449462,
             "pre": false,
-            "adds": 3,
-            "down": 2,
+            "adds": 4,
+            "down": 3,
             "sl": null,
             "tp": null
           },
