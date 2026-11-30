@@ -21921,8 +21921,8 @@
     },
     "XMSTR": {
       "decision": "short",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-11-27T15:00:52.550Z"
+      "lastAlertedDecision": "short",
+      "lastAlert": "2026-11-30T12:15:31.254Z"
     },
     "NEAR": {
       "decision": "short",
@@ -22498,14 +22498,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-11-30T12:00:54.529Z",
+    "t": "2026-11-30T12:15:31.254Z",
     "universe": 31,
     "analyzed": 20,
     "signals": [
-      "SUI (فروش)"
+      "SUI (فروش)",
+      "XMSTR (فروش)"
     ]
   },
-  "lastFull": "2026-11-30T12:00:54.529Z",
+  "lastFull": "2026-11-30T12:15:31.254Z",
   "lastDaily": "2026-11-30",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -29792,15 +29793,15 @@
           },
           "DOGE": {
             "dir": -1,
-            "entry": 0.057389,
-            "szi": 5947769,
-            "usd": 346576,
-            "maxUsd": 346576,
+            "entry": 0.057465,
+            "szi": 6642172,
+            "usd": 384283,
+            "maxUsd": 384283,
             "lev": 10,
             "t": 1795948240011,
             "pre": false,
-            "adds": 28,
-            "down": 25,
+            "adds": 29,
+            "down": 26,
             "sl": null,
             "tp": null
           },
@@ -30580,15 +30581,15 @@
           },
           "ZRO": {
             "dir": 1,
-            "entry": 1.11269,
-            "szi": 5939.3,
-            "usd": 6458,
-            "maxUsd": 7906,
+            "entry": 1.09645,
+            "szi": 14245.1,
+            "usd": 15379,
+            "maxUsd": 15379,
             "lev": 5,
             "t": 1796029251638,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -30917,8 +30918,8 @@
           "HYPE": {
             "dir": -1,
             "entry": 65.5985,
-            "szi": 75072.29,
-            "usd": 4977143,
+            "szi": 47055.63,
+            "usd": 3054899,
             "maxUsd": 19679769,
             "lev": 3,
             "t": 1793566542138,
