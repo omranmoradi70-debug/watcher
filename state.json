@@ -22481,14 +22481,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-11-30T09:30:50.670Z",
+    "t": "2026-11-30T09:45:31.599Z",
     "universe": 31,
     "analyzed": 20,
     "signals": [
       "ZEC (فروش)"
     ]
   },
-  "lastFull": "2026-11-30T09:30:50.670Z",
+  "lastFull": "2026-11-30T09:45:31.599Z",
   "lastDaily": "2026-11-30",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -31067,14 +31067,14 @@
           },
           "VVV": {
             "dir": -1,
-            "entry": 25.9791,
-            "szi": 54411.3,
-            "usd": 1389393,
+            "entry": 25.9382,
+            "szi": 61151.78,
+            "usd": 1545856,
             "maxUsd": 2172022,
             "lev": 3,
             "t": 1793566542138,
             "pre": true,
-            "adds": 35,
+            "adds": 36,
             "down": 13,
             "sl": null,
             "tp": null
@@ -34659,15 +34659,15 @@
           },
           "WLFI": {
             "dir": 1,
-            "entry": 0.017674,
-            "szi": 158743,
-            "usd": 2181,
+            "entry": 0.017254,
+            "szi": 175403,
+            "usd": 2354,
             "maxUsd": 3812,
             "lev": 5,
             "t": 1795930241193,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -35511,21 +35511,21 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 73.4988,
-            "szi": 895.53,
-            "usd": 59971,
-            "maxUsd": 59971,
+            "entry": 70.9554,
+            "szi": 1395.53,
+            "usd": 92867,
+            "maxUsd": 92867,
             "lev": 10,
             "t": 1793566542138,
             "pre": true,
-            "adds": 3,
+            "adds": 4,
             "down": 0,
             "sl": null,
             "tp": null
           }
         },
         "init": true,
-        "acct": 47435,
+        "acct": 49950,
         "since": 1793566542138,
         "name": "T16",
         "ft": [
