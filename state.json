@@ -26,8 +26,8 @@
     },
     "XRP": {
       "decision": "short",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-11-28T08:15:28.722Z",
+      "lastAlertedDecision": "short",
+      "lastAlert": "2026-11-30T12:45:31.768Z",
       "nearAlert": "2026-11-30T04:00:50.595Z"
     }
   },
@@ -22290,8 +22290,8 @@
       "lastAlert": "2026-11-21T16:00:49.037Z"
     },
     "RE": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-10-31T10:44:35.499Z"
     },
     "MEGA": {
@@ -22498,12 +22498,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-11-30T12:30:47.149Z",
+    "t": "2026-11-30T12:45:31.768Z",
     "universe": 32,
     "analyzed": 20,
     "signals": []
   },
-  "lastFull": "2026-11-30T12:30:47.149Z",
+  "lastFull": "2026-11-30T12:45:31.768Z",
   "lastDaily": "2026-11-30",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -30215,8 +30215,8 @@
           "BTC": {
             "dir": 1,
             "entry": 59772,
-            "szi": 98.58308,
-            "usd": 5854849,
+            "szi": 56.90473,
+            "usd": 3379401,
             "maxUsd": 27124633,
             "lev": 20,
             "t": 1796015732600,
@@ -30354,15 +30354,15 @@
           },
           "SUI": {
             "dir": 1,
-            "entry": 0.65775,
-            "szi": 414301.6,
-            "usd": 268434,
+            "entry": 0.65647,
+            "szi": 455741,
+            "usd": 296747,
             "maxUsd": 453047,
             "lev": 10,
             "t": 1795545929081,
             "pre": false,
-            "adds": 36,
-            "down": 18,
+            "adds": 37,
+            "down": 19,
             "sl": null,
             "tp": null
           },
@@ -30985,8 +30985,8 @@
           "FARTCOIN": {
             "dir": 1,
             "entry": 0.11732,
-            "szi": 1617076.1,
-            "usd": 130579,
+            "szi": 1397266.6,
+            "usd": 111753,
             "maxUsd": 1070522,
             "lev": 3,
             "t": 1793566542138,
@@ -31320,15 +31320,15 @@
           },
           "MET": {
             "dir": -1,
-            "entry": 0.155315,
-            "szi": 1210700,
-            "usd": 189584,
-            "maxUsd": 189584,
+            "entry": 0.155576,
+            "szi": 1343144,
+            "usd": 214675,
+            "maxUsd": 214675,
             "lev": 3,
             "t": 1795986044545,
             "pre": false,
-            "adds": 26,
-            "down": 6,
+            "adds": 27,
+            "down": 7,
             "sl": null,
             "tp": null
           },
