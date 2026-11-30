@@ -17517,6 +17517,55 @@
       "lastPx": 42.72,
       "mfe": 0.671,
       "lastT": 1796065200000
+    },
+    {
+      "id": "BCH|1796071531320",
+      "sym": "BCH",
+      "src": "scan",
+      "dir": -1,
+      "strength": "medium",
+      "mode": "now",
+      "entry": 209.36,
+      "zoneLo": 209.36,
+      "zoneHi": 211.71914036190336,
+      "stop": 214.0782807238067,
+      "tp1": 203.285,
+      "tp2": 193.16000000000003,
+      "rr1": 1.2875452639661347,
+      "rr2": 3.433454037243014,
+      "t": 1796071531320,
+      "validUntil": 1796676331320,
+      "status": "open",
+      "alerted": true,
+      "patChk": true,
+      "pat": null,
+      "bg": -1,
+      "m1": true,
+      "al": "3/3",
+      "sh": {
+        "2": {
+          "dir": -1,
+          "mode": "now",
+          "entry": 209.36,
+          "stop": 218.79656144761339,
+          "tp1": 203.285,
+          "tp2": 193.16000000000003,
+          "t": 1796071531320,
+          "validUntil": 1796676331320,
+          "status": "open"
+        },
+        "1.5": {
+          "dir": -1,
+          "mode": "now",
+          "entry": 209.36,
+          "stop": 216.43742108571004,
+          "tp1": 203.285,
+          "tp2": 193.16000000000003,
+          "t": 1796071531320,
+          "validUntil": 1796676331320,
+          "status": "open"
+        }
+      }
     }
   ],
   "outlooks": [
@@ -22148,7 +22197,7 @@
       "lastAlert": "2026-11-25T18:45:32.150Z"
     },
     "XSNDK": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-11-18T17:15:30.734Z"
     },
@@ -22173,7 +22222,7 @@
       "lastAlert": "2026-11-20T10:45:33.162Z"
     },
     "XAUT": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-11-25T01:00:45.447Z"
     },
@@ -22244,8 +22293,8 @@
     },
     "BCH": {
       "decision": "short",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-11-06T08:44:48.570Z"
+      "lastAlertedDecision": "short",
+      "lastAlert": "2026-11-30T20:45:31.320Z"
     },
     "PAXG": {
       "decision": "short",
@@ -22571,18 +22620,18 @@
     }
   },
   "lastScan": {
-    "t": "2026-11-30T20:30:43.317Z",
+    "t": "2026-11-30T20:45:31.320Z",
     "universe": 33,
     "analyzed": 20,
     "signals": [
-      "XMSTR (فروش)",
       "XCRCL (فروش)",
+      "XMSTR (فروش)",
+      "BCH (فروش)",
       "LTC (فروش)",
-      "SUI (فروش)",
-      "UNI (فروش)"
+      "SUI (فروش)"
     ]
   },
-  "lastFull": "2026-11-30T20:30:43.317Z",
+  "lastFull": "2026-11-30T20:45:31.320Z",
   "lastDaily": "2026-11-30",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -29709,7 +29758,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 13857537,
+        "acct": 12018432,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -30292,16 +30341,16 @@
         "auto": true,
         "pos": {
           "BTC": {
-            "dir": 1,
-            "entry": 58162.6,
-            "szi": 80.00561,
-            "usd": 4638005,
-            "maxUsd": 7381063,
+            "dir": -1,
+            "entry": 58254.7,
+            "szi": 8.15513,
+            "usd": 475387,
+            "maxUsd": 475387,
             "lev": 20,
-            "t": 1796064332733,
+            "t": 1796071531320,
             "pre": false,
-            "adds": 3,
-            "down": 2,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -30531,14 +30580,14 @@
           },
           "XRP": {
             "dir": -1,
-            "entry": 0.932184,
-            "szi": 149410,
-            "usd": 138189,
+            "entry": 0.930022,
+            "szi": 177239,
+            "usd": 164770,
             "maxUsd": 3965833,
             "lev": 10,
             "t": 1794271377998,
             "pre": false,
-            "adds": 54,
+            "adds": 55,
             "down": 17,
             "sl": null,
             "tp": null
@@ -30658,8 +30707,8 @@
           "ZRO": {
             "dir": 1,
             "entry": 1.08848,
-            "szi": 12259.5,
-            "usd": 13307,
+            "szi": 8096.5,
+            "usd": 8890,
             "maxUsd": 13307,
             "lev": 5,
             "t": 1796065254351,
@@ -30993,15 +31042,15 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 64.6653,
-            "szi": 14271.3,
-            "usd": 910523,
+            "entry": 64.4026,
+            "szi": 61552.17,
+            "usd": 3988888,
             "maxUsd": 19679769,
             "lev": 3,
             "t": 1793566542138,
             "pre": true,
-            "adds": 85,
-            "down": 44,
+            "adds": 86,
+            "down": 45,
             "sl": null,
             "tp": null
           },
@@ -35544,7 +35593,7 @@
           }
         },
         "init": true,
-        "acct": 98101,
+        "acct": 108775,
         "since": 1793566542138,
         "name": "T14",
         "ft": [],
@@ -35701,7 +35750,7 @@
           }
         },
         "init": true,
-        "acct": 5578,
+        "acct": 5901,
         "since": 1793566542138,
         "name": "T19",
         "ft": [
@@ -36214,7 +36263,7 @@
           }
         },
         "init": true,
-        "acct": 56195,
+        "acct": 53332,
         "since": 1793566542138,
         "name": "T28",
         "ft": [
@@ -36340,7 +36389,7 @@
           }
         },
         "init": true,
-        "acct": 502859,
+        "acct": 454809,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
@@ -36629,7 +36678,7 @@
           }
         },
         "init": true,
-        "acct": 5351763,
+        "acct": 5024763,
         "since": 1795515333112,
         "name": "T35",
         "ft": [
@@ -36790,7 +36839,7 @@
           }
         },
         "init": true,
-        "acct": 791220,
+        "acct": 842481,
         "since": 1795515333112,
         "name": "T38"
       },
@@ -36827,7 +36876,7 @@
           }
         },
         "init": true,
-        "acct": 234965,
+        "acct": 250535,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
@@ -36929,7 +36978,7 @@
           }
         },
         "init": true,
-        "acct": 841269,
+        "acct": 783437,
         "since": 1795515333112,
         "name": "T40",
         "ft": [
@@ -52808,6 +52857,24 @@
         "lev": 20,
         "adds": 7,
         "down": 7,
+        "pre": false
+      },
+      {
+        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+        "c": "BTC",
+        "d": 1,
+        "e": 58162.6,
+        "x": 58289.5,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1796064332733,
+        "t1": 1796071531320,
+        "p": 0.148,
+        "imp": 0.036,
+        "lev": 20,
+        "adds": 3,
+        "down": 2,
         "pre": false
       }
     ],
