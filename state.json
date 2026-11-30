@@ -21677,8 +21677,8 @@
       "lastAlert": "2026-11-24T12:00:49.170Z"
     },
     "WLD": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-11-28T13:30:42.379Z"
     },
     "PUMP": {
@@ -22145,14 +22145,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-11-30T01:30:41.754Z",
-    "universe": 29,
+    "t": "2026-11-30T01:45:28.644Z",
+    "universe": 31,
     "analyzed": 20,
     "signals": [
       "NIGHT (خرید)"
     ]
   },
-  "lastFull": "2026-11-30T01:30:41.754Z",
+  "lastFull": "2026-11-30T01:45:28.644Z",
   "lastDaily": "2026-11-29",
   "lastWeekly": "2026-11-23",
   "replay": {
@@ -29845,7 +29845,7 @@
           }
         },
         "init": true,
-        "acct": 18296435,
+        "acct": 19311040,
         "since": 1793566542138,
         "name": "T4",
         "ft": [],
@@ -29863,14 +29863,14 @@
         "pos": {
           "BTC": {
             "dir": -1,
-            "entry": 59815.6,
-            "szi": 113.19755,
-            "usd": 6799550,
-            "maxUsd": 6799550,
+            "entry": 59868.6,
+            "szi": 128.65786,
+            "usd": 7699144,
+            "maxUsd": 7699144,
             "lev": 20,
             "t": 1795995042543,
             "pre": false,
-            "adds": 3,
+            "adds": 4,
             "down": 3,
             "sl": null,
             "tp": null
@@ -30564,8 +30564,8 @@
           "HYPE": {
             "dir": -1,
             "entry": 64.543,
-            "szi": 64350.67,
-            "usd": 4171275,
+            "szi": 41581.15,
+            "usd": 2685768,
             "maxUsd": 19679769,
             "lev": 3,
             "t": 1793566542138,
@@ -30969,14 +30969,14 @@
           },
           "MET": {
             "dir": -1,
-            "entry": 0.155707,
-            "szi": 236961,
-            "usd": 36838,
-            "maxUsd": 36838,
+            "entry": 0.155587,
+            "szi": 271298,
+            "usd": 41671,
+            "maxUsd": 41671,
             "lev": 3,
             "t": 1795986044545,
             "pre": false,
-            "adds": 12,
+            "adds": 13,
             "down": 0,
             "sl": null,
             "tp": null
@@ -32386,16 +32386,16 @@
             "tp": null
           },
           "AVAX": {
-            "dir": -1,
-            "entry": 6.9712,
-            "szi": 6.46,
-            "usd": 41,
-            "maxUsd": 64229,
+            "dir": 1,
+            "entry": 6.3609,
+            "szi": 1100.52,
+            "usd": 6995,
+            "maxUsd": 6995,
             "lev": 10,
-            "t": 1794735659697,
+            "t": 1796003128644,
             "pre": false,
-            "adds": 17,
-            "down": 2,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -33118,16 +33118,16 @@
             "tp": null
           },
           "TRB": {
-            "dir": 1,
-            "entry": 14.4498,
-            "szi": 6.78,
-            "usd": 83,
-            "maxUsd": 314,
+            "dir": -1,
+            "entry": 13.0321,
+            "szi": 20.72,
+            "usd": 270,
+            "maxUsd": 270,
             "lev": 3,
-            "t": 1793566542138,
-            "pre": true,
-            "adds": 2,
-            "down": 2,
+            "t": 1796003128644,
+            "pre": false,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -35154,7 +35154,7 @@
           }
         },
         "init": true,
-        "acct": 131725,
+        "acct": 124961,
         "since": 1793566542138,
         "name": "T14",
         "ft": [],
@@ -35671,7 +35671,7 @@
           }
         },
         "init": true,
-        "acct": 337,
+        "acct": 354,
         "since": 1793566542138,
         "name": "T24",
         "ft": [
@@ -35810,7 +35810,7 @@
           }
         },
         "init": true,
-        "acct": 50826,
+        "acct": 54228,
         "since": 1793566542138,
         "name": "T28",
         "ft": [
@@ -36329,7 +36329,7 @@
           }
         },
         "init": true,
-        "acct": 331004,
+        "acct": 355897,
         "since": 1795515333112,
         "name": "T37",
         "ft": [
@@ -36442,21 +36442,21 @@
           },
           "WLFI": {
             "dir": 1,
-            "entry": 0.018803,
-            "szi": 9026065,
-            "usd": 167271,
-            "maxUsd": 167271,
+            "entry": 0.016103,
+            "szi": 19026065,
+            "usd": 254493,
+            "maxUsd": 254493,
             "lev": 5,
             "t": 1795878056183,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           }
         },
         "init": true,
-        "acct": 232323,
+        "acct": 267549,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
@@ -52012,6 +52012,42 @@
         "adds": 0,
         "down": 0,
         "pre": false
+      },
+      {
+        "a": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+        "c": "AVAX",
+        "d": -1,
+        "e": 6.9712,
+        "x": 6.3571,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1794735659697,
+        "t1": 1796003128644,
+        "p": 8.739,
+        "imp": 0.04,
+        "lev": 10,
+        "adds": 17,
+        "down": 2,
+        "pre": false
+      },
+      {
+        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+        "c": "TRB",
+        "d": 1,
+        "e": 14.4498,
+        "x": 13.0365,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1793566542138,
+        "t1": 1796003128644,
+        "p": -9.851,
+        "imp": 0,
+        "lev": 3,
+        "adds": 2,
+        "down": 2,
+        "pre": true
       }
     ],
     "disc": "2026-11-24T10:15:33.112Z",
