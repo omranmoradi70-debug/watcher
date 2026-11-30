@@ -22369,14 +22369,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-11-30T05:30:40.632Z",
-    "universe": 31,
+    "t": "2026-11-30T05:45:29.579Z",
+    "universe": 32,
     "analyzed": 20,
     "signals": [
       "TRX (فروش)"
     ]
   },
-  "lastFull": "2026-11-30T05:30:40.632Z",
+  "lastFull": "2026-11-30T05:45:29.579Z",
   "lastDaily": "2026-11-30",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -31193,14 +31193,14 @@
           },
           "MET": {
             "dir": -1,
-            "entry": 0.154986,
-            "szi": 568942,
-            "usd": 87822,
-            "maxUsd": 87822,
+            "entry": 0.154911,
+            "szi": 631159,
+            "usd": 97476,
+            "maxUsd": 97476,
             "lev": 3,
             "t": 1795986044545,
             "pre": false,
-            "adds": 19,
+            "adds": 20,
             "down": 2,
             "sl": null,
             "tp": null
@@ -33931,14 +33931,14 @@
           },
           "POPCAT": {
             "dir": -1,
-            "entry": 0.027655,
-            "szi": 101563,
-            "usd": 2755,
-            "maxUsd": 2755,
+            "entry": 0.027582,
+            "szi": 123588,
+            "usd": 3377,
+            "maxUsd": 3377,
             "lev": 3,
             "t": 1795818637848,
             "pre": false,
-            "adds": 2,
+            "adds": 3,
             "down": 0,
             "sl": null,
             "tp": null
@@ -34071,15 +34071,15 @@
           },
           "PNUT": {
             "dir": -1,
-            "entry": 0.02581,
-            "szi": 69661,
-            "usd": 1790,
+            "entry": 0.02584,
+            "szi": 86545,
+            "usd": 2246,
             "maxUsd": 5879,
             "lev": 3,
             "t": 1795258845629,
             "pre": false,
-            "adds": 9,
-            "down": 7,
+            "adds": 10,
+            "down": 8,
             "sl": null,
             "tp": null
           },
@@ -34295,15 +34295,15 @@
           },
           "TRUMP": {
             "dir": 1,
-            "entry": 0.81193,
-            "szi": 239842.3,
-            "usd": 167544,
-            "maxUsd": 167544,
+            "entry": 0.79941,
+            "szi": 270076,
+            "usd": 188610,
+            "maxUsd": 188610,
             "lev": 10,
             "t": 1795180530388,
             "pre": false,
-            "adds": 10,
-            "down": 8,
+            "adds": 11,
+            "down": 9,
             "sl": null,
             "tp": null
           },
@@ -36629,7 +36629,7 @@
           }
         },
         "init": true,
-        "acct": 1398383,
+        "acct": 1317466,
         "since": 1795515333112,
         "name": "T38"
       },
