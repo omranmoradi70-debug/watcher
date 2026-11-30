@@ -22298,8 +22298,8 @@
       "lastAlert": "2026-10-30T08:31:24.597Z"
     },
     "XGOOGL": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-11-27T16:00:46.266Z"
     },
     "STX": {
@@ -22571,16 +22571,17 @@
     }
   },
   "lastScan": {
-    "t": "2026-11-30T17:30:43.703Z",
-    "universe": 34,
+    "t": "2026-11-30T17:45:31.791Z",
+    "universe": 35,
     "analyzed": 20,
     "signals": [
       "XCRCL (فروش)",
       "LTC (فروش)",
-      "SUI (فروش)"
+      "SUI (فروش)",
+      "GRVT (فروش)"
     ]
   },
-  "lastFull": "2026-11-30T17:30:43.703Z",
+  "lastFull": "2026-11-30T17:45:31.791Z",
   "lastDaily": "2026-11-30",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -29707,7 +29708,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 11312569,
+        "acct": 10415452,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -30641,28 +30642,28 @@
           },
           "SEI": {
             "dir": -1,
-            "entry": 0.041914,
-            "szi": 4120601,
-            "usd": 157922,
+            "entry": 0.038767,
+            "szi": 4565254,
+            "usd": 167960,
             "maxUsd": 262837,
             "lev": 5,
             "t": 1793566542138,
             "pre": true,
-            "adds": 6,
+            "adds": 7,
             "down": 0,
             "sl": null,
             "tp": null
           },
           "ZRO": {
             "dir": -1,
-            "entry": 1.09992,
-            "szi": 1433.7,
-            "usd": 1567,
+            "entry": 1.0966,
+            "szi": 4991.6,
+            "usd": 5470,
             "maxUsd": 8266,
             "lev": 5,
             "t": 1796058932428,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -31075,14 +31076,14 @@
           },
           "AIXBT": {
             "dir": -1,
-            "entry": 0.012344,
-            "szi": 488942,
-            "usd": 5982,
+            "entry": 0.012325,
+            "szi": 545131,
+            "usd": 6669,
             "maxUsd": 22946,
             "lev": 3,
             "t": 1795691730340,
             "pre": false,
-            "adds": 15,
+            "adds": 16,
             "down": 6,
             "sl": null,
             "tp": null
@@ -31313,15 +31314,15 @@
           },
           "AVNT": {
             "dir": -1,
-            "entry": 0.060319,
-            "szi": 946117,
-            "usd": 58007,
+            "entry": 0.060306,
+            "szi": 1053271,
+            "usd": 63870,
             "maxUsd": 151620,
             "lev": 5,
             "t": 1793566542138,
             "pre": true,
-            "adds": 20,
-            "down": 3,
+            "adds": 21,
+            "down": 4,
             "sl": null,
             "tp": null
           },
