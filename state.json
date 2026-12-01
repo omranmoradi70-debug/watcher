@@ -22268,8 +22268,8 @@
       "lastAlert": null
     },
     "ADA": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-11-29T21:45:29.352Z"
     },
     "HYPE": {
@@ -22786,12 +22786,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-01T02:30:38.262Z",
-    "universe": 34,
+    "t": "2026-12-01T02:45:32.797Z",
+    "universe": 36,
     "analyzed": 19,
     "signals": []
   },
-  "lastFull": "2026-12-01T02:30:38.262Z",
+  "lastFull": "2026-12-01T02:45:32.797Z",
   "lastDaily": "2026-11-30",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -30867,8 +30867,8 @@
           "ZRO": {
             "dir": 1,
             "entry": 1.09663,
-            "szi": 11598.7,
-            "usd": 12812,
+            "szi": 10379.6,
+            "usd": 11877,
             "maxUsd": 13307,
             "lev": 5,
             "t": 1796065254351,
@@ -31356,14 +31356,14 @@
           },
           "MELANIA": {
             "dir": 1,
-            "entry": 0.05172,
-            "szi": 1844013.9,
-            "usd": 89472,
+            "entry": 0.05079,
+            "szi": 2035123.2,
+            "usd": 104504,
             "maxUsd": 218257,
             "lev": 3,
             "t": 1793566542138,
             "pre": true,
-            "adds": 15,
+            "adds": 16,
             "down": 15,
             "sl": null,
             "tp": null
@@ -31650,14 +31650,14 @@
           },
           "GRAM": {
             "dir": -1,
-            "entry": 0.985274,
-            "szi": 6202,
-            "usd": 6115,
-            "maxUsd": 6115,
+            "entry": 0.985131,
+            "szi": 9293,
+            "usd": 9141,
+            "maxUsd": 9141,
             "lev": 5,
             "t": 1796092238262,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -36563,7 +36563,7 @@
           }
         },
         "init": true,
-        "acct": 365931,
+        "acct": 322267,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
