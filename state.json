@@ -23575,6 +23575,11 @@
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "APE": {
+      "decision": "short",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -23600,15 +23605,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-02T20:15:37.311Z",
-    "universe": 32,
+    "t": "2026-12-02T20:30:41.033Z",
+    "universe": 33,
     "analyzed": 20,
     "signals": [
       "GRAM (فروش)",
       "LTC (فروش)"
     ]
   },
-  "lastFull": "2026-12-02T20:15:37.311Z",
+  "lastFull": "2026-12-02T20:30:41.033Z",
   "lastDaily": "2026-12-02",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -31319,15 +31324,15 @@
         "pos": {
           "BTC": {
             "dir": -1,
-            "entry": 59753.7,
-            "szi": 4.7734,
-            "usd": 285082,
+            "entry": 59755.6,
+            "szi": 5.59244,
+            "usd": 334187,
             "maxUsd": 1199498,
             "lev": 20,
             "t": 1796235332748,
             "pre": false,
-            "adds": 5,
-            "down": 3,
+            "adds": 6,
+            "down": 4,
             "sl": null,
             "tp": null
           },
@@ -31796,8 +31801,8 @@
           "ONDO": {
             "dir": 1,
             "entry": 0.285252,
-            "szi": 396890,
-            "usd": 113864,
+            "szi": 356982,
+            "usd": 100672,
             "maxUsd": 127898,
             "lev": 10,
             "t": 1795455928078,
@@ -37838,7 +37843,7 @@
           }
         },
         "init": true,
-        "acct": 214336,
+        "acct": 185668,
         "since": 1795515333112,
         "name": "T37",
         "ft": [
@@ -38023,7 +38028,7 @@
           }
         },
         "init": true,
-        "acct": 777907,
+        "acct": 737345,
         "since": 1795515333112,
         "name": "T40",
         "ft": [
