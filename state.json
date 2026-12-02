@@ -23308,6 +23308,11 @@
       "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "CT": {
+      "decision": "wait",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -23333,8 +23338,8 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-02T08:30:42.024Z",
-    "universe": 35,
+    "t": "2026-12-02T08:45:31.360Z",
+    "universe": 36,
     "analyzed": 19,
     "signals": [
       "WLFI (فروش)",
@@ -23342,7 +23347,7 @@
       "LTC (فروش)"
     ]
   },
-  "lastFull": "2026-12-02T08:30:42.024Z",
+  "lastFull": "2026-12-02T08:45:31.360Z",
   "lastDaily": "2026-12-02",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -31333,15 +31338,15 @@
           },
           "AAVE": {
             "dir": -1,
-            "entry": 94.5369,
-            "szi": 1729.68,
-            "usd": 168116,
+            "entry": 95.2927,
+            "szi": 1904.84,
+            "usd": 185970,
             "maxUsd": 2525255,
             "lev": 10,
             "t": 1793566542138,
             "pre": true,
-            "adds": 30,
-            "down": 16,
+            "adds": 31,
+            "down": 17,
             "sl": null,
             "tp": null
           },
@@ -32145,14 +32150,14 @@
           },
           "MON": {
             "dir": 1,
-            "entry": 0.009289,
-            "szi": 13747290,
-            "usd": 129596,
-            "maxUsd": 129596,
+            "entry": 0.009296,
+            "szi": 15175551,
+            "usd": 142832,
+            "maxUsd": 142832,
             "lev": 3,
             "t": 1795846528509,
             "pre": false,
-            "adds": 14,
+            "adds": 15,
             "down": 10,
             "sl": null,
             "tp": null
@@ -36377,7 +36382,7 @@
           }
         },
         "init": true,
-        "acct": 48808,
+        "acct": 51381,
         "since": 1793566542138,
         "name": "T16",
         "ft": [
@@ -37124,7 +37129,7 @@
           }
         },
         "init": true,
-        "acct": 374044,
+        "acct": 398011,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
@@ -37602,7 +37607,7 @@
           }
         },
         "init": true,
-        "acct": 998777,
+        "acct": 931961,
         "since": 1795515333112,
         "name": "T38"
       },
