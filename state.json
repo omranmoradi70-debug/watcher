@@ -18018,7 +18018,8 @@
           "tp2": 3426.4,
           "t": 1796192128557,
           "validUntil": 1796796928557,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1796192128557
         },
         "1.5": {
           "dir": -1,
@@ -18029,9 +18030,12 @@
           "tp2": 3426.4,
           "t": 1796192128557,
           "validUntil": 1796796928557,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1796192128557
         }
-      }
+      },
+      "openedAt": 1796192128557,
+      "lastPx": 3601
     }
   ],
   "outlooks": [
@@ -23326,15 +23330,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-02T06:15:28.557Z",
+    "t": "2026-12-02T06:30:46.582Z",
     "universe": 36,
     "analyzed": 19,
-    "signals": [
-      "MON (فروش)",
-      "XAUT (فروش)"
-    ]
+    "signals": []
   },
-  "lastFull": "2026-12-02T06:15:28.557Z",
+  "lastFull": "2026-12-02T06:30:46.582Z",
   "lastDaily": "2026-12-02",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -31046,8 +31047,8 @@
           "BTC": {
             "dir": -1,
             "entry": 60096.6,
-            "szi": 31.49477,
-            "usd": 1885258,
+            "szi": 27.06273,
+            "usd": 1620300,
             "maxUsd": 5959331,
             "lev": 20,
             "t": 1796189440083,
@@ -32082,8 +32083,8 @@
           "STBL": {
             "dir": -1,
             "entry": 0.019326,
-            "szi": 898055,
-            "usd": 17115,
+            "szi": 803811,
+            "usd": 15572,
             "maxUsd": 36995,
             "lev": 3,
             "t": 1796179531244,
@@ -32439,14 +32440,14 @@
           },
           "SOL": {
             "dir": 1,
-            "entry": 72.303,
-            "szi": 1004.72,
-            "usd": 72699,
-            "maxUsd": 72699,
+            "entry": 72.3082,
+            "szi": 1263.77,
+            "usd": 91402,
+            "maxUsd": 91402,
             "lev": 20,
             "t": 1796192128557,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -36144,6 +36145,20 @@
             "down": 2,
             "sl": null,
             "tp": null
+          },
+          "SUSHI": {
+            "dir": 1,
+            "entry": 0.14972,
+            "szi": 373,
+            "usd": 56,
+            "maxUsd": 56,
+            "lev": 3,
+            "t": 1796193046582,
+            "pre": false,
+            "adds": 0,
+            "down": 0,
+            "sl": null,
+            "tp": null
           }
         },
         "init": true,
@@ -37702,10 +37717,24 @@
             "down": 0,
             "sl": null,
             "tp": null
+          },
+          "SOPH": {
+            "dir": 1,
+            "entry": 0.000867,
+            "szi": 336148564,
+            "usd": 300853,
+            "maxUsd": 300853,
+            "lev": 1,
+            "t": 1796193046582,
+            "pre": false,
+            "adds": 0,
+            "down": 0,
+            "sl": null,
+            "tp": null
           }
         },
         "init": true,
-        "acct": 735922,
+        "acct": 2681976,
         "since": 1795515333112,
         "name": "T40",
         "ft": [
