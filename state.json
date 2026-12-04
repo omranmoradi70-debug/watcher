@@ -19983,6 +19983,104 @@
       },
       "openedAt": 1796343331161,
       "lastPx": 69.25
+    },
+    {
+      "id": "XMSTR|1796346943985",
+      "sym": "XMSTR",
+      "src": "scan",
+      "dir": -1,
+      "strength": "medium",
+      "mode": "pullback",
+      "entry": 79.29544399419157,
+      "zoneLo": 78.18192561699107,
+      "zoneHi": 80.40896237139208,
+      "stop": 83.67243810673392,
+      "tp1": 71.35,
+      "tp2": 66.97300588745765,
+      "rr1": 1.815274087626434,
+      "rr2": 2.8152740876264346,
+      "t": 1796346943985,
+      "validUntil": 1796951743985,
+      "status": "pending",
+      "alerted": true,
+      "patChk": true,
+      "pat": null,
+      "bg": -1,
+      "m1": true,
+      "al": "3/3",
+      "sh": {
+        "2": {
+          "dir": -1,
+          "mode": "pullback",
+          "entry": 79.29544399419157,
+          "stop": 88.04943221927627,
+          "tp1": 71.35,
+          "tp2": 66.97300588745765,
+          "t": 1796346943985,
+          "validUntil": 1796951743985,
+          "status": "pending"
+        },
+        "1.5": {
+          "dir": -1,
+          "mode": "pullback",
+          "entry": 79.29544399419157,
+          "stop": 85.8609351630051,
+          "tp1": 71.35,
+          "tp2": 66.97300588745765,
+          "t": 1796346943985,
+          "validUntil": 1796951743985,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "LIT|1796346943985",
+      "sym": "LIT",
+      "src": "scan",
+      "dir": -1,
+      "strength": "medium",
+      "mode": "now",
+      "entry": 2.5062,
+      "zoneLo": 2.5062,
+      "zoneHi": 2.571448043500083,
+      "stop": 2.691598630450058,
+      "tp1": 2.2592,
+      "tp2": 1.9506,
+      "rr1": 1.3322644261201084,
+      "rr2": 2.9967858913049867,
+      "t": 1796346943985,
+      "validUntil": 1796951743985,
+      "status": "open",
+      "alerted": true,
+      "patChk": true,
+      "pat": null,
+      "bg": -1,
+      "m1": true,
+      "al": "3/3",
+      "sh": {
+        "2": {
+          "dir": -1,
+          "mode": "now",
+          "entry": 2.5062,
+          "stop": 2.8769972609001155,
+          "tp1": 2.2592,
+          "tp2": 1.9506,
+          "t": 1796346943985,
+          "validUntil": 1796951743985,
+          "status": "open"
+        },
+        "1.5": {
+          "dir": -1,
+          "mode": "now",
+          "entry": 2.5062,
+          "stop": 2.7842979456750867,
+          "tp1": 2.2592,
+          "tp2": 1.9506,
+          "t": 1796346943985,
+          "validUntil": 1796951743985,
+          "status": "open"
+        }
+      }
     }
   ],
   "outlooks": [
@@ -24780,8 +24878,8 @@
     },
     "XMSTR": {
       "decision": "short",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-11-30T12:15:31.254Z"
+      "lastAlertedDecision": "short",
+      "lastAlert": "2026-12-04T01:15:43.985Z"
     },
     "NEAR": {
       "decision": "long",
@@ -24805,8 +24903,8 @@
     },
     "LIT": {
       "decision": "short",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-11-23T23:15:30.602Z"
+      "lastAlertedDecision": "short",
+      "lastAlert": "2026-12-04T01:15:43.985Z"
     },
     "UNI": {
       "decision": "short",
@@ -25432,16 +25530,19 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-04T01:01:27.794Z",
-    "universe": 50,
+    "t": "2026-12-04T01:15:43.985Z",
+    "universe": 59,
     "analyzed": 19,
     "signals": [
       "ASTER (فروش)",
       "ZRO (فروش)",
-      "WLFI (فروش)"
+      "XMSTR (فروش)",
+      "XCRCL (فروش)",
+      "LIT (فروش)",
+      "MON (فروش)"
     ]
   },
-  "lastFull": "2026-12-04T01:01:27.794Z",
+  "lastFull": "2026-12-04T01:15:43.985Z",
   "lastDaily": "2026-12-03",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -32568,7 +32669,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 1896301,
+        "acct": 762203,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -33390,15 +33491,15 @@
           },
           "XRP": {
             "dir": -1,
-            "entry": 0.86019,
-            "szi": 79583,
-            "usd": 68659,
-            "maxUsd": 68659,
+            "entry": 0.862334,
+            "szi": 96476,
+            "usd": 83582,
+            "maxUsd": 83582,
             "lev": 10,
             "t": 1796344251427,
             "pre": false,
-            "adds": 1,
-            "down": 1,
+            "adds": 2,
+            "down": 2,
             "sl": null,
             "tp": null
           },
@@ -34315,8 +34416,8 @@
           "CASHCAT": {
             "dir": 1,
             "entry": 0.050287,
-            "szi": 57578,
-            "usd": 2912,
+            "szi": 35623,
+            "usd": 1813,
             "maxUsd": 2912,
             "lev": 1,
             "t": 1796346087794,
@@ -34588,15 +34689,15 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 65.6386,
-            "szi": 6926.66,
-            "usd": 454347,
-            "maxUsd": 454347,
+            "entry": 65.6411,
+            "szi": 8069.27,
+            "usd": 530632,
+            "maxUsd": 530632,
             "lev": 5,
             "t": 1796344251427,
             "pre": false,
-            "adds": 1,
-            "down": 0,
+            "adds": 2,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -35885,8 +35986,8 @@
           "XLM": {
             "dir": 1,
             "entry": 0.116662,
-            "szi": 680030,
-            "usd": 79366,
+            "szi": 576666,
+            "usd": 67983,
             "maxUsd": 102674,
             "lev": 5,
             "t": 1794683380008,
@@ -37793,8 +37894,8 @@
           "LIT": {
             "dir": -1,
             "entry": 2.506321,
-            "szi": 14976,
-            "usd": 42671,
+            "szi": 13471,
+            "usd": 33718,
             "maxUsd": 66858,
             "lev": 5,
             "t": 1794888930446,
@@ -38713,7 +38814,7 @@
           }
         },
         "init": true,
-        "acct": 34480,
+        "acct": 36375,
         "since": 1793566542138,
         "name": "T21",
         "ft": [
@@ -38964,7 +39065,7 @@
           }
         },
         "init": true,
-        "acct": 330,
+        "acct": 311,
         "since": 1793566542138,
         "name": "T24",
         "ft": [
@@ -39103,7 +39204,7 @@
           }
         },
         "init": true,
-        "acct": 52739,
+        "acct": 49577,
         "since": 1793566542138,
         "name": "T28",
         "ft": [
@@ -39844,7 +39945,7 @@
           }
         },
         "init": true,
-        "acct": 572706,
+        "acct": 533744,
         "since": 1795515333112,
         "name": "T40",
         "ft": [
@@ -40228,7 +40329,7 @@
           }
         },
         "init": true,
-        "acct": 39978,
+        "acct": 37304,
         "since": 1795515333112,
         "name": "T46",
         "ft": [],
