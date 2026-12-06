@@ -27580,6 +27580,11 @@
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "AVAAI": {
+      "decision": "wait",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -27605,8 +27610,8 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-06T23:30:47.166Z",
-    "universe": 38,
+    "t": "2026-12-06T23:45:32.854Z",
+    "universe": 39,
     "analyzed": 20,
     "signals": [
       "BCH (فروش)",
@@ -27616,7 +27621,7 @@
       "SUI (فروش)"
     ]
   },
-  "lastFull": "2026-12-06T23:30:47.166Z",
+  "lastFull": "2026-12-06T23:45:32.854Z",
   "lastDaily": "2026-12-06",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -34743,7 +34748,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 9127,
+        "acct": 61897,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -35467,14 +35472,14 @@
           },
           "SUI": {
             "dir": -1,
-            "entry": 0.58937,
-            "szi": 119619.3,
-            "usd": 70237,
-            "maxUsd": 70237,
+            "entry": 0.58889,
+            "szi": 137445.9,
+            "usd": 80576,
+            "maxUsd": 80576,
             "lev": 10,
             "t": 1796578240467,
             "pre": false,
-            "adds": 7,
+            "adds": 8,
             "down": 4,
             "sl": null,
             "tp": null
@@ -35566,8 +35571,8 @@
           "XRP": {
             "dir": -1,
             "entry": 0.770293,
-            "szi": 628458,
-            "usd": 483909,
+            "szi": 503080,
+            "usd": 386164,
             "maxUsd": 558876,
             "lev": 10,
             "t": 1796530535576,
@@ -35733,14 +35738,14 @@
           },
           "NEAR": {
             "dir": 1,
-            "entry": 2.7813,
-            "szi": 155233.6,
-            "usd": 455409,
+            "entry": 2.79906,
+            "szi": 181754,
+            "usd": 524088,
             "maxUsd": 1683600,
             "lev": 10,
             "t": 1796424882861,
             "pre": false,
-            "adds": 5,
+            "adds": 6,
             "down": 3,
             "sl": null,
             "tp": null
@@ -40580,7 +40585,7 @@
           }
         },
         "init": true,
-        "acct": 18459,
+        "acct": 16113,
         "since": 1793566542138,
         "name": "T14",
         "ft": [
@@ -41857,7 +41862,7 @@
           }
         },
         "init": true,
-        "acct": 997734,
+        "acct": 1059920,
         "since": 1795515333112,
         "name": "T38",
         "ft": [
