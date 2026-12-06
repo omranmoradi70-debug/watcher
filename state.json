@@ -27459,7 +27459,7 @@
       "lastAlert": "2026-12-03T14:15:33.320Z"
     },
     "WPAY": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-04T13:30:46.416Z"
     },
@@ -27542,7 +27542,7 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-06T11:30:39.239Z",
+    "t": "2026-12-06T11:45:30.741Z",
     "universe": 46,
     "analyzed": 19,
     "signals": [
@@ -27551,7 +27551,7 @@
       "BCH (فروش)"
     ]
   },
-  "lastFull": "2026-12-06T11:30:39.239Z",
+  "lastFull": "2026-12-06T11:45:30.741Z",
   "lastDaily": "2026-12-06",
   "lastWeekly": "2026-11-30",
   "replay": {
@@ -34678,7 +34678,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 278883,
+        "acct": 71556,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -39611,15 +39611,15 @@
           },
           "INIT": {
             "dir": -1,
-            "entry": 0.106739,
-            "szi": 615,
-            "usd": 66,
-            "maxUsd": 66,
+            "entry": 0.106801,
+            "szi": 890,
+            "usd": 96,
+            "maxUsd": 96,
             "lev": 3,
             "t": 1796509836300,
             "pre": false,
-            "adds": 3,
-            "down": 3,
+            "adds": 4,
+            "down": 4,
             "sl": null,
             "tp": null
           },
@@ -40513,7 +40513,7 @@
           }
         },
         "init": true,
-        "acct": 37986,
+        "acct": 34703,
         "since": 1793566542138,
         "name": "T14",
         "ft": [
@@ -41810,7 +41810,7 @@
           }
         },
         "init": true,
-        "acct": 41976,
+        "acct": 44676,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
