@@ -2,8 +2,8 @@
   "coins": {
     "BTC": {
       "decision": "short",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-12-07T15:15:41.566Z",
+      "lastAlertedDecision": "short",
+      "lastAlert": "2026-12-08T03:30:36.682Z",
       "nearAlert": "2026-12-07T16:00:49.048Z"
     },
     "ETH": {
@@ -21934,7 +21934,7 @@
         }
       },
       "openedAt": 1796656541566,
-      "lastPx": 0.128,
+      "lastPx": 0.12797,
       "mfe": 0.543,
       "lastT": 1796695200000
     },
@@ -22273,7 +22273,8 @@
           "tp2": 81.025,
           "t": 1796699731138,
           "validUntil": 1797304531138,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1796699731138
         },
         "1.5": {
           "dir": -1,
@@ -22284,9 +22285,12 @@
           "tp2": 81.025,
           "t": 1796699731138,
           "validUntil": 1797304531138,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1796699731138
         }
-      }
+      },
+      "openedAt": 1796699731138,
+      "lastPx": 92.15
     }
   ],
   "outlooks": [
@@ -28128,7 +28132,7 @@
       "lastAlert": null
     },
     "GT": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-06T08:00:44.972Z"
     },
@@ -28206,24 +28210,18 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-08T03:15:31.138Z",
-    "universe": 42,
-    "analyzed": 20,
+    "t": "2026-12-08T03:30:36.682Z",
+    "universe": 44,
+    "analyzed": 19,
     "signals": [
-      "XSNDK (فروش)",
-      "XPL (فروش)",
       "HYPE (فروش)",
-      "ZEC (فروش)",
+      "EVAA (فروش)",
       "ZRO (فروش)",
-      "FIL (فروش)",
       "UNI (فروش)",
-      "ENA (فروش)",
-      "XNVDA (فروش)",
-      "DOGE (فروش)",
-      "LINK (فروش)"
+      "ZEC (فروش)"
     ]
   },
-  "lastFull": "2026-12-08T03:15:31.138Z",
+  "lastFull": "2026-12-08T03:30:36.682Z",
   "lastDaily": "2026-12-07",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -35350,7 +35348,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 5891613,
+        "acct": 5222059,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -35949,8 +35947,8 @@
           "ETH": {
             "dir": -1,
             "entry": 1436.75,
-            "szi": 15452.9297,
-            "usd": 22218222,
+            "szi": 13702.9457,
+            "usd": 19695244,
             "maxUsd": 40359857,
             "lev": 15,
             "t": 1796471129139,
@@ -36032,14 +36030,14 @@
           },
           "ARB": {
             "dir": -1,
-            "entry": 0.10655,
-            "szi": 124445.2,
-            "usd": 13207,
+            "entry": 0.10647,
+            "szi": 138637.6,
+            "usd": 14682,
             "maxUsd": 33461,
             "lev": 10,
             "t": 1796573729320,
             "pre": false,
-            "adds": 12,
+            "adds": 13,
             "down": 1,
             "sl": null,
             "tp": null
@@ -36171,16 +36169,16 @@
             "tp": null
           },
           "XRP": {
-            "dir": -1,
-            "entry": 0.787116,
-            "szi": 2625,
-            "usd": 2064,
-            "maxUsd": 48754,
+            "dir": 1,
+            "entry": 0.78818,
+            "szi": 3285,
+            "usd": 2587,
+            "maxUsd": 2587,
             "lev": 10,
-            "t": 1796686238469,
+            "t": 1796700636682,
             "pre": false,
-            "adds": 5,
-            "down": 2,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -36634,15 +36632,15 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 58.4151,
-            "szi": 3772.14,
-            "usd": 219539,
+            "entry": 58.4024,
+            "szi": 9715.68,
+            "usd": 567813,
             "maxUsd": 1222976,
             "lev": 3,
             "t": 1796677243315,
             "pre": false,
-            "adds": 10,
-            "down": 5,
+            "adds": 11,
+            "down": 6,
             "sl": null,
             "tp": null
           },
@@ -39525,8 +39523,8 @@
           "ETC": {
             "dir": -1,
             "entry": 5.6638,
-            "szi": 5402.49,
-            "usd": 25636,
+            "szi": 4613.17,
+            "usd": 21960,
             "maxUsd": 51932,
             "lev": 5,
             "t": 1795223727619,
@@ -39833,8 +39831,8 @@
           "ZK": {
             "dir": -1,
             "entry": 0.011524,
-            "szi": 2890849,
-            "usd": 19461,
+            "szi": 2386789,
+            "usd": 16851,
             "maxUsd": 87079,
             "lev": 5,
             "t": 1793566542138,
@@ -40575,8 +40573,8 @@
           "LIT": {
             "dir": -1,
             "entry": 2.506321,
-            "szi": 3465,
-            "usd": 7121,
+            "szi": 2499,
+            "usd": 4625,
             "maxUsd": 66858,
             "lev": 5,
             "t": 1794888930446,
@@ -42411,7 +42409,7 @@
           }
         },
         "init": true,
-        "acct": 197662,
+        "acct": 184811,
         "since": 1795515333112,
         "name": "T37",
         "ft": [
@@ -42925,7 +42923,7 @@
           }
         },
         "init": true,
-        "acct": 40175,
+        "acct": 37521,
         "since": 1795515333112,
         "name": "T46",
         "ft": [],
@@ -42940,24 +42938,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-        "c": "AIXBT",
-        "d": -1,
-        "e": 0.015276,
-        "x": 0.015134,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1793973034158,
-        "t1": 1794105640804,
-        "p": 0.86,
-        "imp": 0,
-        "lev": 3,
-        "adds": 13,
-        "down": 3,
-        "pre": false
-      },
       {
         "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
         "c": "AIXBT",
@@ -60938,6 +60918,24 @@
         "lev": 3,
         "adds": 1,
         "down": 1,
+        "pre": false
+      },
+      {
+        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+        "c": "XRP",
+        "d": -1,
+        "e": 0.787116,
+        "x": 0.787355,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1796686238469,
+        "t1": 1796700636682,
+        "p": -0.1,
+        "imp": 0,
+        "lev": 10,
+        "adds": 5,
+        "down": 2,
         "pre": false
       }
     ],
