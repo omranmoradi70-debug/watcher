@@ -33,33 +33,6 @@
   },
   "signals": [
     {
-      "id": "PEPE|1792389916299",
-      "sym": "PEPE",
-      "src": "scan",
-      "dir": 1,
-      "strength": "medium",
-      "mode": "now",
-      "entry": 0.000004058,
-      "zoneLo": 0.000004000664466483104,
-      "zoneHi": 0.000004058,
-      "stop": 0.000003937865126538173,
-      "tp1": 0.0000042404999999999995,
-      "tp2": 0.0000043618571428571426,
-      "rr1": 1.5191259185700974,
-      "rr2": 2.529300061681881,
-      "t": 1792389916299,
-      "validUntil": 1792994716299,
-      "status": "tp1",
-      "alerted": true,
-      "openedAt": 1792389916299,
-      "lastT": 1792504800000,
-      "R": 1.5191259185700954,
-      "closedAt": 1792497600000,
-      "watchTp2": false,
-      "tp2Reached": true,
-      "bg": 1
-    },
-    {
       "id": "XRP|1792428596595",
       "sym": "XRP",
       "src": "watch",
@@ -22549,6 +22522,55 @@
       },
       "openedAt": 1796778054299,
       "lastPx": 34.96
+    },
+    {
+      "id": "WPAY|1796780729169",
+      "sym": "WPAY",
+      "src": "scan",
+      "dir": -1,
+      "strength": "medium",
+      "mode": "now",
+      "entry": 0.86737,
+      "zoneLo": 0.86737,
+      "zoneHi": 0.8889259536467311,
+      "stop": 0.9104819072934623,
+      "tp1": 0.74471125,
+      "tp2": 0.6402019999999999,
+      "rr1": 2.8451246465405258,
+      "rr2": 5.269263511207465,
+      "t": 1796780729169,
+      "validUntil": 1797385529169,
+      "status": "open",
+      "alerted": true,
+      "patChk": true,
+      "pat": null,
+      "bg": -1,
+      "m1": true,
+      "al": "3/3",
+      "sh": {
+        "2": {
+          "dir": -1,
+          "mode": "now",
+          "entry": 0.86737,
+          "stop": 0.9535938145869247,
+          "tp1": 0.74471125,
+          "tp2": 0.6402019999999999,
+          "t": 1796780729169,
+          "validUntil": 1797385529169,
+          "status": "open"
+        },
+        "1.5": {
+          "dir": -1,
+          "mode": "now",
+          "entry": 0.86737,
+          "stop": 0.9320378609401936,
+          "tp1": 0.74471125,
+          "tp2": 0.6402019999999999,
+          "t": 1796780729169,
+          "validUntil": 1797385529169,
+          "status": "open"
+        }
+      }
     }
   ],
   "outlooks": [
@@ -28440,9 +28462,9 @@
       "lastAlert": "2026-12-03T14:15:33.320Z"
     },
     "WPAY": {
-      "decision": "wait",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-12-04T13:30:46.416Z"
+      "decision": "short",
+      "lastAlertedDecision": "short",
+      "lastAlert": "2026-12-09T01:45:29.169Z"
     },
     "CASHCAT": {
       "decision": "wait",
@@ -28525,7 +28547,7 @@
       "lastAlert": null
     },
     "TRUST": {
-      "decision": "wait",
+      "decision": "long",
       "lastAlertedDecision": null,
       "lastAlert": null
     }
@@ -28553,19 +28575,23 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-09T01:30:38.900Z",
-    "universe": 35,
+    "t": "2026-12-09T01:45:29.169Z",
+    "universe": 33,
     "analyzed": 20,
     "signals": [
+      "EVAA (فروش)",
+      "WPAY (فروش)",
+      "INJ (فروش)",
       "GRAM (فروش)",
       "HYPE (فروش)",
       "LTC (فروش)",
-      "LINK (فروش)",
+      "GT (فروش)",
+      "PIEVERSE (خرید)",
       "UNI (فروش)",
-      "ADA (فروش)"
+      "LINK (فروش)"
     ]
   },
-  "lastFull": "2026-12-09T01:30:38.900Z",
+  "lastFull": "2026-12-09T01:45:29.169Z",
   "lastDaily": "2026-12-08",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -35692,7 +35718,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 1922087,
+        "acct": 1685511,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -36375,8 +36401,8 @@
           "ARB": {
             "dir": 1,
             "entry": 0.10333,
-            "szi": 19580.5,
-            "usd": 2015,
+            "szi": 10062.5,
+            "usd": 1037,
             "maxUsd": 3023,
             "lev": 10,
             "t": 1796775327623,
@@ -37355,8 +37381,8 @@
           "ZEC": {
             "dir": -1,
             "entry": 762.4546,
-            "szi": 5492.09,
-            "usd": 4198758,
+            "szi": 4595.52,
+            "usd": 3494387,
             "maxUsd": 5122037,
             "lev": 5,
             "t": 1796425247136,
@@ -39237,8 +39263,8 @@
           "INJ": {
             "dir": -1,
             "entry": 5.11976,
-            "szi": 377,
-            "usd": 1913,
+            "szi": 251.7,
+            "usd": 1279,
             "maxUsd": 3847,
             "lev": 5,
             "t": 1796633130712,
@@ -40539,8 +40565,8 @@
           "KAITO": {
             "dir": -1,
             "entry": 0.168055,
-            "szi": 4054,
-            "usd": 509,
+            "szi": 3562,
+            "usd": 413,
             "maxUsd": 20877,
             "lev": 5,
             "t": 1793566542138,
@@ -41526,7 +41552,7 @@
           }
         },
         "init": true,
-        "acct": 23662,
+        "acct": 25309,
         "since": 1793566542138,
         "name": "T14",
         "ft": [
