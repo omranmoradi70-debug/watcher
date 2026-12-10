@@ -22918,7 +22918,7 @@
         }
       },
       "openedAt": 1796910331730,
-      "lastPx": 0.11904,
+      "lastPx": 0.11903,
       "mfe": 0.341,
       "lastT": 1796922000000
     },
@@ -22977,7 +22977,7 @@
         }
       },
       "openedAt": 1796913931755,
-      "lastPx": 35.6,
+      "lastPx": 35.61,
       "mfe": 0.367,
       "lastT": 1796922000000
     },
@@ -23093,7 +23093,7 @@
         }
       },
       "openedAt": 1796918456021,
-      "lastPx": 183.36,
+      "lastPx": 183.49,
       "lastT": 1796922000000
     },
     {
@@ -28565,8 +28565,8 @@
     },
     "XSOXL": {
       "decision": "short",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-12-08T11:00:50.673Z"
+      "lastAlertedDecision": "short",
+      "lastAlert": "2026-12-10T18:45:32.068Z"
     },
     "PYTH": {
       "decision": "short",
@@ -28969,7 +28969,7 @@
       "lastAlert": null
     },
     "XQQQ": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-11-25T03:15:30.030Z"
     },
@@ -29342,17 +29342,17 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-10T18:30:49.395Z",
-    "universe": 36,
-    "analyzed": 20,
+    "t": "2026-12-10T18:45:32.068Z",
+    "universe": 43,
+    "analyzed": 19,
     "signals": [
+      "XSOXL (فروش)",
       "NEAR (فروش)",
-      "GRAM (فروش)",
       "DOGE (فروش)",
-      "LINK (فروش)"
+      "GRAM (فروش)"
     ]
   },
-  "lastFull": "2026-12-10T18:30:49.395Z",
+  "lastFull": "2026-12-10T18:45:32.068Z",
   "lastDaily": "2026-12-10",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -37064,8 +37064,8 @@
           "BTC": {
             "dir": -1,
             "entry": 48637.9,
-            "szi": 313.77899,
-            "usd": 14921446,
+            "szi": 263.41179,
+            "usd": 12503104,
             "maxUsd": 72838480,
             "lev": 20,
             "t": 1796367651586,
@@ -37330,8 +37330,8 @@
           "APT": {
             "dir": 1,
             "entry": 0.3514,
-            "szi": 80857.5,
-            "usd": 28292,
+            "szi": 19076.83,
+            "usd": 6669,
             "maxUsd": 100996,
             "lev": 10,
             "t": 1796918456021,
@@ -37932,8 +37932,8 @@
           "VVV": {
             "dir": -1,
             "entry": 23.4723,
-            "szi": 56934.28,
-            "usd": 1457631,
+            "szi": 49333.4,
+            "usd": 1205314,
             "maxUsd": 2172022,
             "lev": 3,
             "t": 1793566542138,
@@ -38099,14 +38099,14 @@
           },
           "STBL": {
             "dir": 1,
-            "entry": 0.015391,
-            "szi": 45241,
-            "usd": 697,
-            "maxUsd": 697,
+            "entry": 0.015405,
+            "szi": 64020,
+            "usd": 989,
+            "maxUsd": 989,
             "lev": 3,
             "t": 1796916645979,
             "pre": false,
-            "adds": 5,
+            "adds": 6,
             "down": 2,
             "sl": null,
             "tp": null
@@ -38429,15 +38429,15 @@
         "pos": {
           "BTC": {
             "dir": 1,
-            "entry": 48762.2,
-            "szi": 4.14971,
-            "usd": 197061,
+            "entry": 48002,
+            "szi": 8.12139,
+            "usd": 385490,
             "maxUsd": 3920628,
             "lev": 20,
             "t": 1796830249434,
             "pre": false,
-            "adds": 12,
-            "down": 5,
+            "adds": 13,
+            "down": 6,
             "sl": null,
             "tp": null
           },
@@ -40220,8 +40220,8 @@
           "TRX": {
             "dir": -1,
             "entry": 0.318081,
-            "szi": 33866,
-            "usd": 9129,
+            "szi": 21877,
+            "usd": 5899,
             "maxUsd": 92713,
             "lev": 10,
             "t": 1793612991234,
@@ -41311,14 +41311,14 @@
           },
           "KAITO": {
             "dir": -1,
-            "entry": 0.120518,
-            "szi": 23885,
-            "usd": 2742,
+            "entry": 0.119208,
+            "szi": 33205,
+            "usd": 3854,
             "maxUsd": 20877,
             "lev": 5,
             "t": 1793566542138,
             "pre": true,
-            "adds": 25,
+            "adds": 26,
             "down": 0,
             "sl": null,
             "tp": null
@@ -42311,7 +42311,7 @@
           }
         },
         "init": true,
-        "acct": 34144,
+        "acct": 42192,
         "since": 1793566542138,
         "name": "T14",
         "ft": [
