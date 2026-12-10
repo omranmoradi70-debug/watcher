@@ -22006,7 +22006,7 @@
         }
       },
       "openedAt": 1796702446161,
-      "lastPx": 0.04888,
+      "lastPx": 0.04883,
       "lastT": 1796875200000,
       "mfe": 0.551
     },
@@ -28397,7 +28397,7 @@
       "lastAlert": "2026-12-03T20:00:48.676Z"
     },
     "WLD": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-04T14:30:41.103Z"
     },
@@ -29040,16 +29040,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-10T05:30:40.470Z",
-    "universe": 45,
+    "t": "2026-12-10T05:45:30.594Z",
+    "universe": 44,
     "analyzed": 20,
     "signals": [
       "VVV (خرید)",
-      "FF (فروش)",
       "EVAA (فروش)"
     ]
   },
-  "lastFull": "2026-12-10T05:30:40.470Z",
+  "lastFull": "2026-12-10T05:45:30.594Z",
   "lastDaily": "2026-12-10",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -36176,7 +36175,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 9841435,
+        "acct": 10727032,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -36742,7 +36741,7 @@
           }
         },
         "init": true,
-        "acct": 17565296,
+        "acct": 18486957,
         "since": 1793566542138,
         "name": "T4",
         "ft": [],
@@ -37502,15 +37501,15 @@
           },
           "PENGU": {
             "dir": -1,
-            "entry": 0.003357,
-            "szi": 3386080,
-            "usd": 11455,
-            "maxUsd": 11455,
+            "entry": 0.003359,
+            "szi": 3771052,
+            "usd": 12731,
+            "maxUsd": 12731,
             "lev": 5,
             "t": 1796872530509,
             "pre": false,
-            "adds": 5,
-            "down": 4,
+            "adds": 6,
+            "down": 5,
             "sl": null,
             "tp": null
           },
