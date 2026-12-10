@@ -21369,7 +21369,7 @@
         }
       },
       "openedAt": 1796656541566,
-      "lastPx": 0.12843,
+      "lastPx": 0.1283,
       "mfe": 0.956,
       "lastT": 1796918400000
     },
@@ -22366,7 +22366,7 @@
         }
       },
       "openedAt": 1796820334685,
-      "lastPx": 0.10099,
+      "lastPx": 0.10091,
       "mfe": 0.652,
       "lastT": 1796918400000
     },
@@ -23089,7 +23089,7 @@
         }
       },
       "openedAt": 1796918456021,
-      "lastPx": 183.09
+      "lastPx": 183.13
     },
     {
       "id": "WLFI|1796922931603",
@@ -23125,7 +23125,8 @@
           "tp2": 0.004630906564006377,
           "t": 1796922931603,
           "validUntil": 1797527731603,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1796922931603
         },
         "1.5": {
           "dir": -1,
@@ -23136,9 +23137,12 @@
           "tp2": 0.004630906564006377,
           "t": 1796922931603,
           "validUntil": 1797527731603,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1796922931603
         }
-      }
+      },
+      "openedAt": 1796922931603,
+      "lastPx": 0.007148
     }
   ],
   "outlooks": [
@@ -28830,7 +28834,7 @@
       "lastAlert": "2026-12-10T16:00:56.021Z"
     },
     "PAXG": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
     },
@@ -28930,7 +28934,7 @@
       "lastAlert": "2026-11-01T01:52:54.513Z"
     },
     "VVV": {
-      "decision": "wait",
+      "decision": "long",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-10T15:15:30.204Z"
     },
@@ -29333,18 +29337,16 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-10T17:15:31.603Z",
-    "universe": 44,
-    "analyzed": 19,
+    "t": "2026-12-10T17:30:40.918Z",
+    "universe": 36,
+    "analyzed": 20,
     "signals": [
-      "WLFI (فروش)",
       "NEAR (فروش)",
       "GRAM (فروش)",
-      "DOGE (فروش)",
-      "LINK (فروش)"
+      "DOGE (فروش)"
     ]
   },
-  "lastFull": "2026-12-10T17:15:31.603Z",
+  "lastFull": "2026-12-10T17:30:40.918Z",
   "lastDaily": "2026-12-10",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -37881,15 +37883,15 @@
           },
           "MORPHO": {
             "dir": 1,
-            "entry": 1.29936,
-            "szi": 416.2,
-            "usd": 538,
+            "entry": 1.29675,
+            "szi": 532.7,
+            "usd": 688,
             "maxUsd": 1491,
             "lev": 5,
             "t": 1796915730204,
             "pre": false,
-            "adds": 4,
-            "down": 2,
+            "adds": 5,
+            "down": 3,
             "sl": null,
             "tp": null
           },
@@ -38092,8 +38094,8 @@
           "STBL": {
             "dir": 1,
             "entry": 0.015447,
-            "szi": 35417,
-            "usd": 545,
+            "szi": 21842,
+            "usd": 335,
             "maxUsd": 545,
             "lev": 3,
             "t": 1796916645979,
@@ -40659,15 +40661,15 @@
           },
           "ONDO": {
             "dir": 1,
-            "entry": 0.227086,
-            "szi": 4909,
-            "usd": 1115,
-            "maxUsd": 1115,
+            "entry": 0.226986,
+            "szi": 5509,
+            "usd": 1249,
+            "maxUsd": 1249,
             "lev": 10,
             "t": 1796922052378,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -42951,7 +42953,7 @@
           }
         },
         "init": true,
-        "acct": 62873,
+        "acct": 66809,
         "since": 1793566542138,
         "name": "T28",
         "ft": [
@@ -43580,7 +43582,7 @@
           }
         },
         "init": true,
-        "acct": 346737,
+        "acct": 324871,
         "since": 1795515333112,
         "name": "T38",
         "ft": [
