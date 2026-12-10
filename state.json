@@ -22689,7 +22689,7 @@
         }
       },
       "openedAt": 1796866238302,
-      "lastPx": 25.133,
+      "lastPx": 25.15,
       "mfe": 0.808,
       "lastT": 1796893200000
     },
@@ -28346,7 +28346,7 @@
       "lastAlert": "2026-10-19T00:58:27.800Z"
     },
     "XSOXL": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-08T11:00:50.673Z"
     },
@@ -28391,7 +28391,7 @@
       "lastAlert": "2026-12-03T20:15:42.145Z"
     },
     "LIT": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-04T01:15:43.985Z"
     },
@@ -28521,7 +28521,7 @@
       "lastAlert": "2026-11-25T18:45:32.150Z"
     },
     "XSNDK": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-08T03:15:31.138Z"
     },
@@ -28616,7 +28616,7 @@
       "lastAlert": "2026-11-16T05:15:28.968Z"
     },
     "BCH": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-04T15:15:28.903Z"
     },
@@ -29124,16 +29124,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-10T10:15:30.022Z",
-    "universe": 40,
-    "analyzed": 20,
+    "t": "2026-12-10T10:30:54.651Z",
+    "universe": 48,
+    "analyzed": 19,
     "signals": [
-      "BTW (خرید)",
-      "VVV (خرید)",
-      "EVAA (فروش)"
+      "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-10T10:15:30.022Z",
+  "lastFull": "2026-12-10T10:30:54.651Z",
   "lastDaily": "2026-12-10",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -36421,8 +36419,8 @@
           "DOGE": {
             "dir": 1,
             "entry": 0.049021,
-            "szi": 6846808,
-            "usd": 332104,
+            "szi": 6140115,
+            "usd": 295407,
             "maxUsd": 463963,
             "lev": 10,
             "t": 1796670049054,
@@ -36985,8 +36983,8 @@
           "SUI": {
             "dir": -1,
             "entry": 0.59549,
-            "szi": 185403.6,
-            "usd": 109516,
+            "szi": 166344.9,
+            "usd": 98376,
             "maxUsd": 320090,
             "lev": 10,
             "t": 1796578240467,
@@ -37530,14 +37528,14 @@
           },
           "XLM": {
             "dir": -1,
-            "entry": 0.122272,
-            "szi": 901,
-            "usd": 108,
+            "entry": 0.120465,
+            "szi": 9219,
+            "usd": 1107,
             "maxUsd": 22899,
             "lev": 5,
             "t": 1796724930686,
             "pre": false,
-            "adds": 14,
+            "adds": 15,
             "down": 6,
             "sl": null,
             "tp": null
@@ -37671,8 +37669,8 @@
           "MORPHO": {
             "dir": -1,
             "entry": 1.26293,
-            "szi": 7128.3,
-            "usd": 8992,
+            "szi": 6156.3,
+            "usd": 7783,
             "maxUsd": 25315,
             "lev": 5,
             "t": 1796824847839,
@@ -39916,15 +39914,15 @@
           },
           "XRP": {
             "dir": 1,
-            "entry": 0.808798,
-            "szi": 67343,
-            "usd": 54573,
-            "maxUsd": 54573,
+            "entry": 0.807686,
+            "szi": 82673,
+            "usd": 66010,
+            "maxUsd": 66010,
             "lev": 20,
             "t": 1796820334685,
             "pre": false,
-            "adds": 1,
-            "down": 0,
+            "adds": 2,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -40238,15 +40236,15 @@
           },
           "FIL": {
             "dir": 1,
-            "entry": 0.40363,
-            "szi": 14013.8,
-            "usd": 5597,
-            "maxUsd": 5597,
+            "entry": 0.40306,
+            "szi": 16018.8,
+            "usd": 6400,
+            "maxUsd": 6400,
             "lev": 5,
             "t": 1796615135044,
             "pre": false,
-            "adds": 11,
-            "down": 9,
+            "adds": 12,
+            "down": 10,
             "sl": null,
             "tp": null
           },
@@ -40518,14 +40516,14 @@
           },
           "STRK": {
             "dir": -1,
-            "entry": 0.05027,
-            "szi": 2123677.5,
-            "usd": 88345,
+            "entry": 0.0493,
+            "szi": 2343693.8,
+            "usd": 93045,
             "maxUsd": 374097,
             "lev": 5,
             "t": 1793566542138,
             "pre": true,
-            "adds": 9,
+            "adds": 10,
             "down": 0,
             "sl": null,
             "tp": null
@@ -40924,14 +40922,14 @@
           },
           "PENGU": {
             "dir": 1,
-            "entry": 0.003337,
-            "szi": 58066,
-            "usd": 193,
-            "maxUsd": 193,
+            "entry": 0.003339,
+            "szi": 111498,
+            "usd": 373,
+            "maxUsd": 373,
             "lev": 5,
             "t": 1796897730022,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -42092,7 +42090,7 @@
           }
         },
         "init": true,
-        "acct": 21915,
+        "acct": 23088,
         "since": 1793566542138,
         "name": "T14",
         "ft": [
@@ -43178,7 +43176,7 @@
           }
         },
         "init": true,
-        "acct": 6300558,
+        "acct": 5900159,
         "since": 1795515333112,
         "name": "T35",
         "ft": [
