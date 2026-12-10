@@ -21588,7 +21588,7 @@
         }
       },
       "openedAt": 1796656541566,
-      "lastPx": 0.12794,
+      "lastPx": 0.1279,
       "mfe": 0.956,
       "lastT": 1796864400000
     },
@@ -22755,7 +22755,7 @@
         }
       },
       "openedAt": 1796866238302,
-      "lastPx": 24.57
+      "lastPx": 24.58
     },
     {
       "id": "XSOXS|1796867132545",
@@ -28155,8 +28155,8 @@
       "lastAlert": null
     },
     "ZEC": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-09T20:00:47.686Z"
     },
     "PONS": {
@@ -28918,7 +28918,7 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-10T02:00:47.757Z",
+    "t": "2026-12-10T02:15:28.951Z",
     "universe": 52,
     "analyzed": 19,
     "signals": [
@@ -28926,7 +28926,7 @@
       "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-10T02:00:47.757Z",
+  "lastFull": "2026-12-10T02:15:28.951Z",
   "lastDaily": "2026-12-09",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -37337,14 +37337,14 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 63.3495,
-            "szi": 3655.46,
-            "usd": 229000,
+            "entry": 63.2824,
+            "szi": 4074.8,
+            "usd": 254671,
             "maxUsd": 1861896,
             "lev": 3,
             "t": 1796853644258,
             "pre": false,
-            "adds": 7,
+            "adds": 8,
             "down": 6,
             "sl": null,
             "tp": null
@@ -37380,8 +37380,8 @@
           "PENGU": {
             "dir": 1,
             "entry": 0.003279,
-            "szi": 531971,
-            "usd": 1746,
+            "szi": 336450,
+            "usd": 1114,
             "maxUsd": 21954,
             "lev": 5,
             "t": 1796747439757,
@@ -37785,14 +37785,14 @@
           },
           "GRAM": {
             "dir": -1,
-            "entry": 0.77557,
-            "szi": 199572,
-            "usd": 155668,
+            "entry": 0.775792,
+            "szi": 222508,
+            "usd": 170853,
             "maxUsd": 316859,
             "lev": 5,
             "t": 1796430646447,
             "pre": false,
-            "adds": 25,
+            "adds": 26,
             "down": 18,
             "sl": null,
             "tp": null
@@ -41558,8 +41558,8 @@
           "ZEN": {
             "dir": -1,
             "entry": 4.477,
-            "szi": 1632.3,
-            "usd": 5365,
+            "szi": 1448.6,
+            "usd": 4752,
             "maxUsd": 26855,
             "lev": 5,
             "t": 1794546124781,
@@ -42400,7 +42400,7 @@
           }
         },
         "init": true,
-        "acct": 354,
+        "acct": 372,
         "since": 1793566542138,
         "name": "T24",
         "ft": [
@@ -43162,7 +43162,7 @@
           }
         },
         "init": true,
-        "acct": 338705,
+        "acct": 305805,
         "since": 1795515333112,
         "name": "T38",
         "ft": [
