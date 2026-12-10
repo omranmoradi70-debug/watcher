@@ -23068,7 +23068,7 @@
         }
       },
       "openedAt": 1796918456021,
-      "lastPx": 184.11,
+      "lastPx": 184.17,
       "lastT": 1796929200000
     },
     {
@@ -23164,7 +23164,8 @@
           "tp2": 0.20828496831351212,
           "t": 1796932848230,
           "validUntil": 1797537648230,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1796932848230
         },
         "1.5": {
           "dir": 1,
@@ -23175,9 +23176,12 @@
           "tp2": 0.20828496831351212,
           "t": 1796932848230,
           "validUntil": 1797537648230,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1796932848230
         }
-      }
+      },
+      "openedAt": 1796932848230,
+      "lastPx": 0.1232
     }
   ],
   "outlooks": [
@@ -28624,7 +28628,7 @@
       "lastAlert": "2026-12-09T10:00:47.507Z"
     },
     "XCRCL": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-03T21:45:30.605Z"
     },
@@ -29304,7 +29308,7 @@
       "lastAlert": null
     },
     "ZETA": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-09T02:00:47.653Z"
     },
@@ -29334,7 +29338,7 @@
       "lastAlert": "2026-12-10T20:00:48.230Z"
     },
     "ALLO": {
-      "decision": "long",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
     },
@@ -29372,16 +29376,16 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-10T20:00:48.230Z",
-    "universe": 35,
-    "analyzed": 20,
+    "t": "2026-12-10T20:15:31.855Z",
+    "universe": 41,
+    "analyzed": 19,
     "signals": [
-      "EDEN (خرید)",
+      "XSOXL (فروش)",
       "NEAR (فروش)",
-      "DOGE (فروش)"
+      "GRAM (فروش)"
     ]
   },
-  "lastFull": "2026-12-10T20:00:48.230Z",
+  "lastFull": "2026-12-10T20:15:31.855Z",
   "lastDaily": "2026-12-10",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -37093,8 +37097,8 @@
           "BTC": {
             "dir": -1,
             "entry": 48637.9,
-            "szi": 220.10533,
-            "usd": 10449941,
+            "szi": 192.61114,
+            "usd": 9147296,
             "maxUsd": 72838480,
             "lev": 20,
             "t": 1796367651586,
@@ -37792,14 +37796,14 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 61.7235,
-            "szi": 13.88,
-            "usd": 843,
+            "entry": 60.9918,
+            "szi": 51.99,
+            "usd": 3158,
             "maxUsd": 781403,
             "lev": 3,
             "t": 1796904060854,
             "pre": false,
-            "adds": 7,
+            "adds": 8,
             "down": 2,
             "sl": null,
             "tp": null
@@ -38171,8 +38175,8 @@
           "ZEC": {
             "dir": -1,
             "entry": 780.9709,
-            "szi": 5809.35,
-            "usd": 4537858,
+            "szi": 5207.42,
+            "usd": 4010026,
             "maxUsd": 5337337,
             "lev": 5,
             "t": 1796425247136,
@@ -42183,8 +42187,8 @@
           "NEO": {
             "dir": -1,
             "entry": 1.394,
-            "szi": 28.65,
-            "usd": 40,
+            "szi": 16.98,
+            "usd": 23,
             "maxUsd": 40,
             "lev": 5,
             "t": 1796907657270,
@@ -42344,7 +42348,7 @@
           }
         },
         "init": true,
-        "acct": 37919,
+        "acct": 29745,
         "since": 1793566542138,
         "name": "T14",
         "ft": [
