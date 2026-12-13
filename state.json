@@ -22450,7 +22450,7 @@
         }
       },
       "openedAt": 1796918456021,
-      "lastPx": 188.73,
+      "lastPx": 188.66,
       "lastT": 1797181200000,
       "mfe": 0.264
     },
@@ -24251,7 +24251,7 @@
         }
       },
       "openedAt": 1797183933545,
-      "lastPx": 0.006816
+      "lastPx": 0.006815
     }
   ],
   "outlooks": [
@@ -29953,7 +29953,7 @@
       "lastAlert": "2026-12-11T08:00:50.747Z"
     },
     "LIT": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-11T09:15:33.584Z"
     },
@@ -30068,7 +30068,7 @@
       "lastAlert": null
     },
     "DOGE": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-10T12:45:31.846Z"
     },
@@ -30701,14 +30701,16 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-13T18:30:41.166Z",
+    "t": "2026-12-13T18:45:30.018Z",
     "universe": 21,
-    "analyzed": 17,
+    "analyzed": 16,
     "signals": [
-      "NEAR (فروش)"
+      "EDEN (خرید)",
+      "NEAR (فروش)",
+      "BTW (خرید)"
     ]
   },
-  "lastFull": "2026-12-13T18:30:41.166Z",
+  "lastFull": "2026-12-13T18:45:30.018Z",
   "lastDaily": "2026-12-13",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -37771,8 +37773,8 @@
           "NEAR": {
             "dir": 1,
             "entry": 2.52469,
-            "szi": 45935.9,
-            "usd": 115538,
+            "szi": 39989.7,
+            "usd": 100558,
             "maxUsd": 197912,
             "lev": 10,
             "t": 1796955331269,
@@ -38488,15 +38490,15 @@
           },
           "PYTH": {
             "dir": -1,
-            "entry": 0.041496,
-            "szi": 96862,
-            "usd": 3978,
-            "maxUsd": 3978,
+            "entry": 0.041505,
+            "szi": 121494,
+            "usd": 5043,
+            "maxUsd": 5043,
             "lev": 5,
             "t": 1797157837769,
             "pre": false,
-            "adds": 3,
-            "down": 0,
+            "adds": 4,
+            "down": 1,
             "sl": null,
             "tp": null
           },
