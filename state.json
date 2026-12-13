@@ -29954,7 +29954,7 @@
       "lastAlert": "2026-12-05T23:15:26.700Z"
     },
     "FIL": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-11T08:00:50.747Z"
     },
@@ -30334,7 +30334,7 @@
       "lastAlert": "2026-12-10T17:15:31.603Z"
     },
     "MON": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-13T17:45:33.545Z"
     },
@@ -30707,15 +30707,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-13T22:00:44.487Z",
+    "t": "2026-12-13T22:15:28.867Z",
     "universe": 21,
-    "analyzed": 16,
+    "analyzed": 17,
     "signals": [
-      "EDEN (خرید)",
       "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-13T22:00:44.487Z",
+  "lastFull": "2026-12-13T22:15:28.867Z",
   "lastDaily": "2026-12-13",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -37505,7 +37504,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 8894078,
+        "acct": 9844384,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -43253,7 +43252,7 @@
           }
         },
         "init": true,
-        "acct": 3684071,
+        "acct": 3479686,
         "since": 1793566542138,
         "name": "T11",
         "ft": [
@@ -43958,7 +43957,7 @@
           }
         },
         "init": true,
-        "acct": 21221,
+        "acct": 22469,
         "since": 1793566542138,
         "name": "T27",
         "ft": [
@@ -44282,7 +44281,7 @@
           }
         },
         "init": true,
-        "acct": 3150246,
+        "acct": 3357112,
         "since": 1795515333112,
         "name": "T33",
         "ft": [
@@ -44418,7 +44417,7 @@
           }
         },
         "init": true,
-        "acct": 5384982,
+        "acct": 5668507,
         "since": 1795515333112,
         "name": "T35",
         "ft": [
@@ -44466,7 +44465,7 @@
           }
         },
         "init": true,
-        "acct": 115643,
+        "acct": 121850,
         "since": 1795515333112,
         "name": "T36",
         "ft": [
@@ -44635,7 +44634,7 @@
           }
         },
         "init": true,
-        "acct": 987877,
+        "acct": 1043932,
         "since": 1795515333112,
         "name": "T38",
         "ft": [],
@@ -44667,7 +44666,7 @@
           }
         },
         "init": true,
-        "acct": 32646,
+        "acct": 30543,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
@@ -45068,7 +45067,7 @@
           }
         },
         "init": true,
-        "acct": 25916,
+        "acct": 28405,
         "since": 1795515333112,
         "name": "T46",
         "ft": [],
