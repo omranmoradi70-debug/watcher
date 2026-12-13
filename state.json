@@ -33,31 +33,6 @@
   },
   "signals": [
     {
-      "id": "WET|1792917988168",
-      "sym": "WET",
-      "src": "scan",
-      "dir": -1,
-      "strength": "medium",
-      "mode": "now",
-      "entry": 0.04949,
-      "zoneLo": 0.04949,
-      "zoneHi": 0.05143338525387944,
-      "stop": 0.054390369677715614,
-      "tp1": 0.042139445483426574,
-      "tp2": 0.03723907580571095,
-      "rr1": 1.5,
-      "rr2": 2.500000000000001,
-      "t": 1792917988168,
-      "validUntil": 1793522788168,
-      "status": "stop",
-      "alerted": true,
-      "openedAt": 1792917988168,
-      "lastT": 1793232000000,
-      "R": -1,
-      "closedAt": 1793232000000,
-      "bg": -1
-    },
-    {
       "id": "DOGE|1792929548172",
       "sym": "DOGE",
       "src": "scan",
@@ -22584,7 +22559,7 @@
         }
       },
       "openedAt": 1796922931603,
-      "lastPx": 0.006461,
+      "lastPx": 0.00646,
       "lastT": 1797156000000,
       "mfe": 0.909
     },
@@ -24092,7 +24067,7 @@
         }
       },
       "openedAt": 1797135338147,
-      "lastPx": 0.0385,
+      "lastPx": 0.03852,
       "lastT": 1797156000000
     },
     {
@@ -24129,7 +24104,8 @@
           "tp2": 0.7466140459287406,
           "t": 1797159644255,
           "validUntil": 1797764444255,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797159644255
         },
         "1.5": {
           "dir": -1,
@@ -24140,6 +24116,58 @@
           "tp2": 0.7466140459287406,
           "t": 1797159644255,
           "validUntil": 1797764444255,
+          "status": "open",
+          "openedAt": 1797159644255
+        }
+      },
+      "openedAt": 1797159644255,
+      "lastPx": 0.7812
+    },
+    {
+      "id": "WPAY|1797160528781",
+      "sym": "WPAY",
+      "src": "scan",
+      "dir": 1,
+      "strength": "medium",
+      "mode": "now",
+      "entry": 0.95688,
+      "zoneLo": 0.9355005589520365,
+      "zoneHi": 0.95688,
+      "stop": 0.9116921690442035,
+      "tp1": 1.01888,
+      "tp2": 1.0643091666666666,
+      "rr1": 1.372050808560597,
+      "rr2": 2.377391532064371,
+      "t": 1797160528781,
+      "validUntil": 1797765328781,
+      "status": "open",
+      "alerted": true,
+      "patChk": true,
+      "pat": null,
+      "bg": -1,
+      "m1": true,
+      "al": "3/3",
+      "sh": {
+        "2": {
+          "dir": 1,
+          "mode": "now",
+          "entry": 0.95688,
+          "stop": 0.866504338088407,
+          "tp1": 1.01888,
+          "tp2": 1.0643091666666666,
+          "t": 1797160528781,
+          "validUntil": 1797765328781,
+          "status": "open"
+        },
+        "1.5": {
+          "dir": 1,
+          "mode": "now",
+          "entry": 0.95688,
+          "stop": 0.8890982535663052,
+          "tp1": 1.01888,
+          "tp2": 1.0643091666666666,
+          "t": 1797160528781,
+          "validUntil": 1797765328781,
           "status": "open"
         }
       }
@@ -30404,7 +30432,7 @@
       "lastAlert": "2026-12-03T16:30:44.890Z"
     },
     "EVAA": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-07T13:00:58.717Z"
     },
@@ -30434,9 +30462,9 @@
       "lastAlert": "2026-12-09T12:30:39.915Z"
     },
     "WPAY": {
-      "decision": "wait",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-12-11T11:00:48.279Z"
+      "decision": "long",
+      "lastAlertedDecision": "long",
+      "lastAlert": "2026-12-13T11:15:28.781Z"
     },
     "CASHCAT": {
       "decision": "wait",
@@ -30514,8 +30542,8 @@
       "lastAlert": "2026-12-13T03:00:46.442Z"
     },
     "SKYAI": {
-      "decision": "long",
-      "lastAlertedDecision": "long",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-10T06:30:50.173Z"
     },
     "TRUST": {
@@ -30592,14 +30620,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-13T11:00:44.255Z",
-    "universe": 23,
-    "analyzed": 18,
+    "t": "2026-12-13T11:15:28.781Z",
+    "universe": 21,
+    "analyzed": 16,
     "signals": [
-      "NEAR (فروش)"
+      "NEAR (فروش)",
+      "WPAY (خرید)"
     ]
   },
-  "lastFull": "2026-12-13T11:00:44.255Z",
+  "lastFull": "2026-12-13T11:15:28.781Z",
   "lastDaily": "2026-12-13",
   "lastWeekly": "2026-12-07",
   "replay": {
@@ -37389,7 +37418,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 6911044,
+        "acct": 7648817,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40665,15 +40694,15 @@
           },
           "ONDO": {
             "dir": 1,
-            "entry": 0.219737,
-            "szi": 29325,
-            "usd": 6374,
-            "maxUsd": 7907,
+            "entry": 0.218826,
+            "szi": 38325,
+            "usd": 8267,
+            "maxUsd": 8267,
             "lev": 10,
             "t": 1796916645979,
             "pre": false,
-            "adds": 3,
-            "down": 3,
+            "adds": 4,
+            "down": 4,
             "sl": null,
             "tp": null
           },
@@ -43237,7 +43266,7 @@
           }
         },
         "init": true,
-        "acct": 62220,
+        "acct": 65440,
         "since": 1793566542138,
         "name": "T14",
         "ft": [
