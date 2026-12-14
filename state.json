@@ -26,8 +26,8 @@
     },
     "XRP": {
       "decision": "short",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-12-10T16:00:56.021Z",
+      "lastAlertedDecision": "short",
+      "lastAlert": "2026-12-14T08:30:40.796Z",
       "nearAlert": "2026-12-13T19:00:48.504Z"
     }
   },
@@ -23123,7 +23123,7 @@
         }
       },
       "openedAt": 1796976050747,
-      "lastPx": 0.4058,
+      "lastPx": 0.405,
       "lastT": 1797231600000
     },
     {
@@ -24055,7 +24055,7 @@
       "t": 1797159644255,
       "validUntil": 1797764444255,
       "status": "open",
-      "alerted": false,
+      "alerted": true,
       "patChk": true,
       "pat": null,
       "bg": -1,
@@ -30082,7 +30082,7 @@
       "lastAlert": null
     },
     "STRK": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-13T04:15:38.147Z"
     },
@@ -30885,16 +30885,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-14T08:15:36.443Z",
-    "universe": 19,
-    "analyzed": 14,
+    "t": "2026-12-14T08:30:40.796Z",
+    "universe": 23,
+    "analyzed": 18,
     "signals": [
-      "EDEN (خرید)",
-      "EVAA (فروش)",
+      "ZEC (فروش)",
       "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-14T08:15:36.443Z",
+  "lastFull": "2026-12-14T08:30:40.796Z",
   "lastDaily": "2026-12-14",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -37845,8 +37844,8 @@
           "DOGE": {
             "dir": 1,
             "entry": 0.049021,
-            "szi": 259574,
-            "usd": 12412,
+            "szi": 224593,
+            "usd": 10693,
             "maxUsd": 463963,
             "lev": 10,
             "t": 1796670049054,
@@ -37886,15 +37885,15 @@
           },
           "XRP": {
             "dir": 1,
-            "entry": 0.783709,
-            "szi": 677570,
-            "usd": 529433,
-            "maxUsd": 529433,
+            "entry": 0.783719,
+            "szi": 746277,
+            "usd": 581730,
+            "maxUsd": 581730,
             "lev": 20,
             "t": 1796852732492,
             "pre": false,
-            "adds": 24,
-            "down": 19,
+            "adds": 25,
+            "down": 20,
             "sl": null,
             "tp": null
           },
@@ -38674,15 +38673,15 @@
           },
           "PYTH": {
             "dir": -1,
-            "entry": 0.041538,
-            "szi": 294506,
-            "usd": 12463,
-            "maxUsd": 12463,
+            "entry": 0.041629,
+            "szi": 347295,
+            "usd": 14526,
+            "maxUsd": 14526,
             "lev": 5,
             "t": 1797157837769,
             "pre": false,
-            "adds": 11,
-            "down": 3,
+            "adds": 12,
+            "down": 4,
             "sl": null,
             "tp": null
           },
@@ -41042,7 +41041,7 @@
           }
         },
         "init": true,
-        "acct": 6238262,
+        "acct": 4794998,
         "since": 1793566542138,
         "name": "T9",
         "ft": [],
@@ -42866,15 +42865,15 @@
           },
           "CC": {
             "dir": -1,
-            "entry": 0.069446,
-            "szi": 478714,
-            "usd": 34116,
-            "maxUsd": 34116,
+            "entry": 0.069648,
+            "szi": 542492,
+            "usd": 38469,
+            "maxUsd": 38469,
             "lev": 3,
             "t": 1796918456021,
             "pre": false,
-            "adds": 15,
-            "down": 9,
+            "adds": 16,
+            "down": 10,
             "sl": null,
             "tp": null
           },
@@ -43091,8 +43090,8 @@
           "MOODENG": {
             "dir": 1,
             "entry": 0.026404,
-            "szi": 16231,
-            "usd": 401,
+            "szi": 11361,
+            "usd": 279,
             "maxUsd": 3379,
             "lev": 3,
             "t": 1795622449462,
@@ -43398,15 +43397,15 @@
           },
           "TNSR": {
             "dir": 1,
-            "entry": 0.01508,
-            "szi": 15897.9,
-            "usd": 240,
-            "maxUsd": 240,
+            "entry": 0.01502,
+            "szi": 18357.9,
+            "usd": 267,
+            "maxUsd": 267,
             "lev": 3,
             "t": 1797201039665,
             "pre": false,
-            "adds": 9,
-            "down": 7,
+            "adds": 10,
+            "down": 8,
             "sl": null,
             "tp": null
           },
@@ -45275,7 +45274,7 @@
           }
         },
         "init": true,
-        "acct": 27219,
+        "acct": 29857,
         "since": 1795515333112,
         "name": "T46",
         "ft": [],
