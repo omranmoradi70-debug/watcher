@@ -23094,7 +23094,7 @@
         }
       },
       "openedAt": 1796976050747,
-      "lastPx": 0.3955,
+      "lastPx": 0.3953,
       "lastT": 1797271200000
     },
     {
@@ -30966,6 +30966,11 @@
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "SPCXG": {
+      "decision": "long",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -30991,14 +30996,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-14T19:15:34.118Z",
-    "universe": 23,
-    "analyzed": 18,
+    "t": "2026-12-14T19:30:43.375Z",
+    "universe": 24,
+    "analyzed": 19,
     "signals": [
       "SKYAI (خرید)"
     ]
   },
-  "lastFull": "2026-12-14T19:15:34.118Z",
+  "lastFull": "2026-12-14T19:30:43.375Z",
   "lastDaily": "2026-12-14",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -38457,8 +38462,8 @@
           "LTC": {
             "dir": -1,
             "entry": 36.33,
-            "szi": 6509.13,
-            "usd": 264036,
+            "szi": 5813.89,
+            "usd": 236044,
             "maxUsd": 839752,
             "lev": 10,
             "t": 1793566542138,
@@ -39720,14 +39725,14 @@
           },
           "XRP": {
             "dir": 1,
-            "entry": 0.765938,
-            "szi": 94162,
-            "usd": 72246,
-            "maxUsd": 72246,
+            "entry": 0.76614,
+            "szi": 106204,
+            "usd": 81446,
+            "maxUsd": 81446,
             "lev": 20,
             "t": 1797269441802,
             "pre": false,
-            "adds": 5,
+            "adds": 6,
             "down": 2,
             "sl": null,
             "tp": null
@@ -41430,14 +41435,14 @@
           },
           "CFX": {
             "dir": -1,
-            "entry": 0.036748,
-            "szi": 96678,
-            "usd": 2707,
+            "entry": 0.035671,
+            "szi": 109686,
+            "usd": 3028,
             "maxUsd": 101583,
             "lev": 5,
             "t": 1793566542138,
             "pre": true,
-            "adds": 7,
+            "adds": 8,
             "down": 0,
             "sl": null,
             "tp": null
@@ -41487,8 +41492,8 @@
           "APT": {
             "dir": 1,
             "entry": 0.3355,
-            "szi": 548.67,
-            "usd": 181,
+            "szi": 396.07,
+            "usd": 130,
             "maxUsd": 387,
             "lev": 10,
             "t": 1797264945698,
@@ -41808,15 +41813,15 @@
           },
           "IMX": {
             "dir": 1,
-            "entry": 0.07083,
-            "szi": 11552.9,
-            "usd": 809,
-            "maxUsd": 809,
+            "entry": 0.07061,
+            "szi": 16046.9,
+            "usd": 1129,
+            "maxUsd": 1129,
             "lev": 5,
             "t": 1797259534349,
             "pre": false,
-            "adds": 5,
-            "down": 5,
+            "adds": 6,
+            "down": 6,
             "sl": null,
             "tp": null
           },
