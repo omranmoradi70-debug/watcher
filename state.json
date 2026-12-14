@@ -22456,7 +22456,7 @@
         }
       },
       "openedAt": 1796918456021,
-      "lastPx": 187.03,
+      "lastPx": 187.01,
       "lastT": 1797217200000,
       "mfe": 0.264
     },
@@ -22515,7 +22515,7 @@
         }
       },
       "openedAt": 1796922931603,
-      "lastPx": 0.00643,
+      "lastPx": 0.006438,
       "lastT": 1797217200000,
       "mfe": 0.909
     },
@@ -24269,7 +24269,7 @@
         }
       },
       "openedAt": 1797183933545,
-      "lastPx": 0.007008,
+      "lastPx": 0.007009,
       "mfe": 0.181,
       "lastT": 1797217200000
     }
@@ -29391,7 +29391,10 @@
       "due": 1797222643422,
       "s1": 40354.445,
       "r1": 53782.780000000006,
-      "done": false
+      "done": true,
+      "price1": 47216.9,
+      "movePct": -0.22,
+      "correct": true
     },
     {
       "id": "ETH|week|2026-12-07",
@@ -29404,7 +29407,10 @@
       "due": 1797222643422,
       "s1": 1455.9614285714288,
       "r1": 1517.6766666666665,
-      "done": false
+      "done": true,
+      "price1": 1469.81,
+      "movePct": -0.19,
+      "correct": true
     },
     {
       "id": "SOL|week|2026-12-07",
@@ -29417,7 +29423,10 @@
       "due": 1797222643422,
       "s1": 59.52883333333333,
       "r1": 66.006,
-      "done": false
+      "done": true,
+      "price1": 57.86,
+      "movePct": -5.92,
+      "correct": true
     },
     {
       "id": "BNB|week|2026-12-07",
@@ -29430,7 +29439,10 @@
       "due": 1797222643422,
       "s1": 398.64125,
       "r1": 491.8950777777778,
-      "done": false
+      "done": true,
+      "price1": 444.7,
+      "movePct": -3.24,
+      "correct": true
     },
     {
       "id": "XRP|week|2026-12-07",
@@ -29443,7 +29455,10 @@
       "due": 1797222643422,
       "s1": 0.69358,
       "r1": 0.8804666666666666,
-      "done": false
+      "done": true,
+      "price1": 0.7846,
+      "movePct": 0.73,
+      "correct": false
     },
     {
       "id": "BTC|day|2026-12-08",
@@ -30158,7 +30173,7 @@
       "lastAlert": "2026-12-07T15:15:41.566Z"
     },
     "HYPE": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-11T04:00:46.371Z"
     },
@@ -30233,7 +30248,7 @@
       "lastAlert": null
     },
     "DOGE": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-10T12:45:31.846Z"
     },
@@ -30866,16 +30881,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-14T04:30:41.228Z",
-    "universe": 18,
-    "analyzed": 13,
+    "t": "2026-12-14T04:45:30.978Z",
+    "universe": 23,
+    "analyzed": 18,
     "signals": [
-      "EVAA (فروش)",
       "ZEC (فروش)",
       "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-14T04:30:41.228Z",
+  "lastFull": "2026-12-14T04:45:30.978Z",
   "lastDaily": "2026-12-14",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -38824,8 +38838,8 @@
           "EIGEN": {
             "dir": -1,
             "entry": 0.1479,
-            "szi": 181663.27,
-            "usd": 12117,
+            "szi": 162196.59,
+            "usd": 10786,
             "maxUsd": 343689,
             "lev": 5,
             "t": 1793566542138,
@@ -39019,14 +39033,14 @@
           },
           "AIXBT": {
             "dir": -1,
-            "entry": 0.009982,
-            "szi": 1023317,
-            "usd": 10037,
+            "entry": 0.009923,
+            "szi": 1126120,
+            "usd": 11165,
             "maxUsd": 22552,
             "lev": 3,
             "t": 1796253330018,
             "pre": false,
-            "adds": 55,
+            "adds": 56,
             "down": 19,
             "sl": null,
             "tp": null
