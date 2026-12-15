@@ -24409,7 +24409,7 @@
         }
       },
       "openedAt": 1797309933355,
-      "lastPx": 0.7663,
+      "lastPx": 0.7673,
       "mfe": 0.054,
       "lastT": 1797361200000
     },
@@ -24598,7 +24598,7 @@
         }
       },
       "openedAt": 1797326141204,
-      "lastPx": 0.1946,
+      "lastPx": 0.19452,
       "mfe": 0.878,
       "lastT": 1797361200000
     },
@@ -24657,7 +24657,7 @@
         }
       },
       "openedAt": 1797326141204,
-      "lastPx": 0.72,
+      "lastPx": 0.7199,
       "mfe": 0.48,
       "lastT": 1797361200000
     },
@@ -30709,8 +30709,8 @@
       "lastAlert": "2026-12-11T04:30:40.194Z"
     },
     "TRUMP": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-15T04:45:33.355Z"
     },
     "FIL": {
@@ -31492,15 +31492,19 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-15T20:15:33.305Z",
-    "universe": 35,
+    "t": "2026-12-15T20:30:42.875Z",
+    "universe": 36,
     "analyzed": 20,
     "signals": [
+      "ZEC (فروش)",
+      "GRAM (فروش)",
+      "XMSTR (فروش)",
       "WLD (فروش)",
-      "DOGE (فروش)"
+      "NEAR (فروش)",
+      "ADA (فروش)"
     ]
   },
-  "lastFull": "2026-12-15T20:15:33.305Z",
+  "lastFull": "2026-12-15T20:30:42.875Z",
   "lastDaily": "2026-12-15",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -38889,8 +38893,8 @@
           "ETH": {
             "dir": -1,
             "entry": 1379.01,
-            "szi": 20416.4558,
-            "usd": 28607538,
+            "szi": 18356.6837,
+            "usd": 25844375,
             "maxUsd": 40359857,
             "lev": 15,
             "t": 1796471129139,
@@ -38958,15 +38962,15 @@
           },
           "LTC": {
             "dir": -1,
-            "entry": 39.4949,
-            "szi": 2639.2,
-            "usd": 106977,
+            "entry": 39.7076,
+            "szi": 3217.14,
+            "usd": 130011,
             "maxUsd": 839752,
             "lev": 10,
             "t": 1793566542138,
             "pre": true,
-            "adds": 39,
-            "down": 17,
+            "adds": 40,
+            "down": 18,
             "sl": null,
             "tp": null
           },
@@ -39112,15 +39116,15 @@
           },
           "XRP": {
             "dir": -1,
-            "entry": 0.753239,
-            "szi": 24032,
-            "usd": 18099,
-            "maxUsd": 18099,
+            "entry": 0.75324,
+            "szi": 51061,
+            "usd": 38483,
+            "maxUsd": 38483,
             "lev": 10,
             "t": 1797364851365,
             "pre": false,
-            "adds": 1,
-            "down": 0,
+            "adds": 2,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -39560,14 +39564,14 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 63.7747,
-            "szi": 10402.32,
-            "usd": 664355,
+            "entry": 63.9349,
+            "szi": 11455.68,
+            "usd": 730640,
             "maxUsd": 4404195,
             "lev": 3,
             "t": 1797309933355,
             "pre": false,
-            "adds": 18,
+            "adds": 19,
             "down": 15,
             "sl": null,
             "tp": null
@@ -39910,15 +39914,15 @@
           },
           "2Z": {
             "dir": -1,
-            "entry": 0.012119,
-            "szi": 591723,
-            "usd": 7257,
-            "maxUsd": 7257,
+            "entry": 0.012168,
+            "szi": 653053,
+            "usd": 8001,
+            "maxUsd": 8001,
             "lev": 3,
             "t": 1797353141962,
             "pre": false,
-            "adds": 6,
-            "down": 2,
+            "adds": 7,
+            "down": 3,
             "sl": null,
             "tp": null
           },
@@ -40313,15 +40317,15 @@
           },
           "HYPE": {
             "dir": 1,
-            "entry": 63.7893,
-            "szi": 2925.69,
-            "usd": 186884,
+            "entry": 63.8034,
+            "szi": 3663.21,
+            "usd": 233638,
             "maxUsd": 275209,
             "lev": 5,
             "t": 1797345041712,
             "pre": false,
-            "adds": 6,
-            "down": 2,
+            "adds": 7,
+            "down": 3,
             "sl": null,
             "tp": null
           },
