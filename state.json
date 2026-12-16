@@ -24936,7 +24936,7 @@
         }
       },
       "openedAt": 1797399049927,
-      "lastPx": 0.000003633,
+      "lastPx": 0.00000363,
       "mfe": 0.769,
       "lastT": 1797422400000
     },
@@ -31831,6 +31831,11 @@
       "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "JELLYJELLY": {
+      "decision": "long",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -31856,20 +31861,19 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-16T13:15:31.359Z",
-    "universe": 36,
-    "analyzed": 19,
+    "t": "2026-12-16T13:30:42.857Z",
+    "universe": 38,
+    "analyzed": 18,
     "signals": [
-      "XCRCL (فروش)",
-      "XMSTR (فروش)",
+      "EVAA (فروش)",
       "SUI (فروش)",
       "DOGE (فروش)",
       "WLD (فروش)",
-      "GRAM (فروش)",
-      "XNVDA (فروش)"
+      "AAVE (فروش)",
+      "GRAM (فروش)"
     ]
   },
-  "lastFull": "2026-12-16T13:15:31.359Z",
+  "lastFull": "2026-12-16T13:30:42.857Z",
   "lastDaily": "2026-12-16",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -40679,15 +40683,15 @@
           },
           "HYPE": {
             "dir": 1,
-            "entry": 63.1525,
-            "szi": 9499.83,
-            "usd": 593464,
+            "entry": 63.0483,
+            "szi": 10873.17,
+            "usd": 676129,
             "maxUsd": 837143,
             "lev": 5,
             "t": 1797345041712,
             "pre": false,
-            "adds": 19,
-            "down": 11,
+            "adds": 20,
+            "down": 12,
             "sl": null,
             "tp": null
           },
@@ -42484,8 +42488,8 @@
           "KAS": {
             "dir": -1,
             "entry": 0.024631,
-            "szi": 350643,
-            "usd": 7483,
+            "szi": 305863,
+            "usd": 6476,
             "maxUsd": 16171,
             "lev": 3,
             "t": 1793566542138,
@@ -43995,15 +43999,15 @@
           },
           "DOT": {
             "dir": 1,
-            "entry": 0.54156,
-            "szi": 12323.9,
-            "usd": 6627,
-            "maxUsd": 6627,
+            "entry": 0.54022,
+            "szi": 15720.9,
+            "usd": 8420,
+            "maxUsd": 8420,
             "lev": 10,
             "t": 1797419732522,
             "pre": false,
-            "adds": 4,
-            "down": 4,
+            "adds": 5,
+            "down": 5,
             "sl": null,
             "tp": null
           },
