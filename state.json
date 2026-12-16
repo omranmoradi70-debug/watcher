@@ -22890,7 +22890,7 @@
         }
       },
       "openedAt": 1796990458474,
-      "lastPx": 0.02127,
+      "lastPx": 0.02125,
       "lastT": 1797454800000,
       "mfe": 0.49
     },
@@ -31198,8 +31198,8 @@
       "lastAlert": "2026-12-15T04:45:33.355Z"
     },
     "FIL": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-15T09:30:44.786Z"
     },
     "LIT": {
@@ -31563,8 +31563,8 @@
       "lastAlert": null
     },
     "XQQQ": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-12T00:15:28.009Z"
     },
     "NIGHT": {
@@ -31991,17 +31991,16 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-16T22:00:48.655Z",
-    "universe": 34,
-    "analyzed": 19,
+    "t": "2026-12-16T22:15:37.904Z",
+    "universe": 38,
+    "analyzed": 20,
     "signals": [
-      "NVDAG (فروش)",
-      "SUI (فروش)",
+      "NEAR (فروش)",
       "DOGE (فروش)",
-      "LINK (فروش)"
+      "SUI (فروش)"
     ]
   },
-  "lastFull": "2026-12-16T22:00:48.655Z",
+  "lastFull": "2026-12-16T22:15:37.904Z",
   "lastDaily": "2026-12-16",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -38791,7 +38790,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 14761029,
+        "acct": 13541145,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -39613,15 +39612,15 @@
           },
           "XRP": {
             "dir": -1,
-            "entry": 0.726488,
-            "szi": 464860,
-            "usd": 338836,
+            "entry": 0.728213,
+            "szi": 544131,
+            "usd": 399158,
             "maxUsd": 796201,
             "lev": 10,
             "t": 1797364851365,
             "pre": false,
-            "adds": 20,
-            "down": 4,
+            "adds": 21,
+            "down": 5,
             "sl": null,
             "tp": null
           },
@@ -40060,13 +40059,13 @@
             "tp": null
           },
           "HYPE": {
-            "dir": 1,
-            "entry": 61.735,
-            "szi": 58.87,
-            "usd": 3641,
-            "maxUsd": 3641,
+            "dir": -1,
+            "entry": 62.4061,
+            "szi": 18261.93,
+            "usd": 1145752,
+            "maxUsd": 1145752,
             "lev": 3,
-            "t": 1797458448655,
+            "t": 1797459337904,
             "pre": false,
             "adds": 0,
             "down": 0,
@@ -40104,8 +40103,8 @@
           "PENGU": {
             "dir": -1,
             "entry": 0.003108,
-            "szi": 16942622,
-            "usd": 53132,
+            "szi": 15069689,
+            "usd": 47454,
             "maxUsd": 53132,
             "lev": 5,
             "t": 1797339650533,
@@ -40741,15 +40740,15 @@
         "pos": {
           "BTC": {
             "dir": -1,
-            "entry": 43677.5,
-            "szi": 178.96446,
-            "usd": 7801419,
-            "maxUsd": 7801419,
+            "entry": 43706,
+            "szi": 198.58684,
+            "usd": 8757660,
+            "maxUsd": 8757660,
             "lev": 20,
             "t": 1797408944050,
             "pre": false,
-            "adds": 11,
-            "down": 2,
+            "adds": 12,
+            "down": 3,
             "sl": null,
             "tp": null
           },
@@ -40840,8 +40839,8 @@
           "ZEC": {
             "dir": 1,
             "entry": 670.276,
-            "szi": 2910.84,
-            "usd": 1825970,
+            "szi": 2494.54,
+            "usd": 1582711,
             "maxUsd": 2116170,
             "lev": 10,
             "t": 1797063336515,
@@ -40871,15 +40870,15 @@
         "pos": {
           "BTC": {
             "dir": -1,
-            "entry": 43526,
-            "szi": 185.53306,
-            "usd": 8118185,
+            "entry": 43577.9,
+            "szi": 209.81664,
+            "usd": 9252893,
             "maxUsd": 24683377,
             "lev": 40,
             "t": 1796307333320,
             "pre": false,
-            "adds": 24,
-            "down": 5,
+            "adds": 25,
+            "down": 6,
             "sl": null,
             "tp": null
           },
@@ -44553,7 +44552,7 @@
           }
         },
         "init": true,
-        "acct": 2165008,
+        "acct": 2294581,
         "since": 1793566542138,
         "name": "T11",
         "ft": [
@@ -45517,7 +45516,7 @@
           }
         },
         "init": true,
-        "acct": 160803,
+        "acct": 141678,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
@@ -46086,7 +46085,7 @@
           }
         },
         "init": true,
-        "acct": 22717,
+        "acct": 25414,
         "since": 1795515333112,
         "name": "T39",
         "ft": [
@@ -46525,24 +46524,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-        "c": "APT",
-        "d": 1,
-        "e": 0.459,
-        "x": 0.455,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1794842140246,
-        "t1": 1794843043950,
-        "p": -0.941,
-        "imp": 0,
-        "lev": 10,
-        "adds": 0,
-        "down": 0,
-        "pre": false
-      },
       {
         "a": "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36",
         "c": "NEAR",
@@ -64523,6 +64504,24 @@
         "lev": 3,
         "adds": 12,
         "down": 7,
+        "pre": false
+      },
+      {
+        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+        "c": "HYPE",
+        "d": 1,
+        "e": 61.735,
+        "x": 62.7405,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1797458448655,
+        "t1": 1797459337904,
+        "p": 1.559,
+        "imp": 0,
+        "lev": 3,
+        "adds": 0,
+        "down": 0,
         "pre": false
       }
     ],
