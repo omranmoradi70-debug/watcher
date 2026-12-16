@@ -24964,7 +24964,7 @@
         }
       },
       "openedAt": 1797407136516,
-      "lastPx": 0.11736,
+      "lastPx": 0.1174,
       "mfe": 1.462,
       "lastT": 1797440400000
     },
@@ -31115,8 +31115,8 @@
       "lastAlert": "2026-10-19T00:58:27.800Z"
     },
     "XSOXL": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-15T04:45:33.355Z"
     },
     "PYTH": {
@@ -31948,19 +31948,19 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-16T18:00:46.737Z",
-    "universe": 34,
-    "analyzed": 18,
+    "t": "2026-12-16T18:15:32.213Z",
+    "universe": 37,
+    "analyzed": 20,
     "signals": [
-      "EVAA (فروش)",
-      "DOGE (فروش)",
       "UNI (فروش)",
-      "SUI (فروش)",
+      "DOGE (فروش)",
       "ADA (فروش)",
+      "GRAM (فروش)",
+      "ARB (فروش)",
       "XAUT (فروش)"
     ]
   },
-  "lastFull": "2026-12-16T18:00:46.737Z",
+  "lastFull": "2026-12-16T18:15:32.213Z",
   "lastDaily": "2026-12-16",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -46005,7 +46005,7 @@
           }
         },
         "init": true,
-        "acct": 1292749,
+        "acct": 1359118,
         "since": 1795515333112,
         "name": "T38",
         "ft": [],
