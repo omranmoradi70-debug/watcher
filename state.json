@@ -31555,7 +31555,7 @@
       "lastAlert": "2026-12-14T09:00:51.658Z"
     },
     "OKB": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-03T21:00:48.928Z"
     },
@@ -32223,12 +32223,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-17T12:15:32.510Z",
+    "t": "2026-12-17T12:30:51.551Z",
     "universe": 38,
-    "analyzed": 19,
+    "analyzed": 20,
     "signals": []
   },
-  "lastFull": "2026-12-17T12:15:32.510Z",
+  "lastFull": "2026-12-17T12:30:51.551Z",
   "lastDaily": "2026-12-17",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39018,7 +39018,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 4269511,
+        "acct": 3752748,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -39841,8 +39841,8 @@
           "XRP": {
             "dir": -1,
             "entry": 0.739088,
-            "szi": 826720,
-            "usd": 625182,
+            "szi": 698307,
+            "usd": 535294,
             "maxUsd": 796201,
             "lev": 10,
             "t": 1797364851365,
@@ -46150,15 +46150,15 @@
           },
           "ENA": {
             "dir": -1,
-            "entry": 0.108328,
-            "szi": 556949,
-            "usd": 63058,
-            "maxUsd": 63058,
+            "entry": 0.109311,
+            "szi": 698210,
+            "usd": 79170,
+            "maxUsd": 79170,
             "lev": 10,
             "t": 1797339650533,
             "pre": false,
-            "adds": 7,
-            "down": 5,
+            "adds": 8,
+            "down": 6,
             "sl": null,
             "tp": null
           },
@@ -46674,7 +46674,7 @@
           }
         },
         "init": true,
-        "acct": 49221,
+        "acct": 46066,
         "since": 1795515333112,
         "name": "T46",
         "ft": [
