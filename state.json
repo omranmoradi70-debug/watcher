@@ -25350,7 +25350,8 @@
           "tp2": 0.21615,
           "t": 1797523250547,
           "validUntil": 1798128050547,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797523250547
         },
         "1.5": {
           "dir": 1,
@@ -25361,9 +25362,12 @@
           "tp2": 0.21615,
           "t": 1797523250547,
           "validUntil": 1798128050547,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797523250547
         }
-      }
+      },
+      "openedAt": 1797523250547,
+      "lastPx": 0.14078
     }
   ],
   "outlooks": [
@@ -31450,8 +31454,8 @@
       "lastAlert": "2026-12-09T10:00:47.507Z"
     },
     "XCRCL": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-11T04:30:40.194Z"
     },
     "TRUMP": {
@@ -31555,8 +31559,8 @@
       "lastAlert": "2026-12-15T09:15:41.204Z"
     },
     "PUMP": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-11T16:00:50.759Z"
     },
     "OP": {
@@ -32228,6 +32232,11 @@
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "NOT": {
+      "decision": "wait",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -32253,14 +32262,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-17T16:00:50.547Z",
-    "universe": 38,
-    "analyzed": 19,
-    "signals": [
-      "POWER (خرید)"
-    ]
+    "t": "2026-12-17T16:15:55.102Z",
+    "universe": 39,
+    "analyzed": 20,
+    "signals": []
   },
-  "lastFull": "2026-12-17T16:00:50.547Z",
+  "lastFull": "2026-12-17T16:15:55.102Z",
   "lastDaily": "2026-12-17",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39635,8 +39642,8 @@
           "BTC": {
             "dir": 1,
             "entry": 45453,
-            "szi": 25.05462,
-            "usd": 1140283,
+            "szi": 19.61669,
+            "usd": 893285,
             "maxUsd": 1140283,
             "lev": 20,
             "t": 1797523250547,
@@ -39915,8 +39922,8 @@
           "WLD": {
             "dir": -1,
             "entry": 0.21688,
-            "szi": 434660,
-            "usd": 98946,
+            "szi": 30371.7,
+            "usd": 7127,
             "maxUsd": 688086,
             "lev": 10,
             "t": 1793566542138,
@@ -40111,8 +40118,8 @@
           "STRK": {
             "dir": 1,
             "entry": 0.03911,
-            "szi": 634858.7,
-            "usd": 26505,
+            "szi": 562979.5,
+            "usd": 24512,
             "maxUsd": 488108,
             "lev": 3,
             "t": 1796329840429,
@@ -40600,14 +40607,14 @@
           },
           "ASTER": {
             "dir": -1,
-            "entry": 0.439705,
-            "szi": 933864,
-            "usd": 364907,
+            "entry": 0.434936,
+            "szi": 1030501,
+            "usd": 410768,
             "maxUsd": 627483,
             "lev": 3,
             "t": 1794777392897,
             "pre": false,
-            "adds": 12,
+            "adds": 13,
             "down": 1,
             "sl": null,
             "tp": null
@@ -40796,15 +40803,15 @@
           },
           "AAVE": {
             "dir": -1,
-            "entry": 89.6179,
-            "szi": 32.53,
-            "usd": 3038,
+            "entry": 90.8201,
+            "szi": 40.48,
+            "usd": 3759,
             "maxUsd": 189026,
             "lev": 10,
             "t": 1797057047847,
             "pre": false,
-            "adds": 31,
-            "down": 23,
+            "adds": 32,
+            "down": 24,
             "sl": null,
             "tp": null
           }
@@ -43857,8 +43864,8 @@
           "KAITO": {
             "dir": 1,
             "entry": 0.104878,
-            "szi": 26935,
-            "usd": 2827,
+            "szi": 24215,
+            "usd": 2689,
             "maxUsd": 2827,
             "lev": 5,
             "t": 1797481842113,
@@ -44487,8 +44494,8 @@
           "DASH": {
             "dir": 1,
             "entry": 27.2891,
-            "szi": 1643.52,
-            "usd": 45854,
+            "szi": 1441.26,
+            "usd": 40576,
             "maxUsd": 49002,
             "lev": 5,
             "t": 1796737529889,
@@ -46288,7 +46295,7 @@
           }
         },
         "init": true,
-        "acct": 33092,
+        "acct": 37382,
         "since": 1795515333112,
         "name": "T39",
         "ft": [
