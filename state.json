@@ -31380,8 +31380,8 @@
       "lastAlert": null
     },
     "STRK": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-17T00:00:55.703Z"
     },
     "TIA": {
@@ -32223,12 +32223,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-17T13:30:41.340Z",
+    "t": "2026-12-17T13:45:30.239Z",
     "universe": 38,
     "analyzed": 20,
-    "signals": []
+    "signals": [
+      "POWER (خرید)"
+    ]
   },
-  "lastFull": "2026-12-17T13:30:41.340Z",
+  "lastFull": "2026-12-17T13:45:30.239Z",
   "lastDaily": "2026-12-17",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39603,8 +39605,8 @@
           "BTC": {
             "dir": -1,
             "entry": 45697,
-            "szi": 49.73872,
-            "usd": 2264853,
+            "szi": 39.08969,
+            "usd": 1776666,
             "maxUsd": 6798526,
             "lev": 20,
             "t": 1797504338966,
@@ -39840,15 +39842,15 @@
           },
           "XRP": {
             "dir": -1,
-            "entry": 0.739088,
-            "szi": 624114,
-            "usd": 477753,
+            "entry": 0.747366,
+            "szi": 689991,
+            "usd": 526042,
             "maxUsd": 796201,
             "lev": 10,
             "t": 1797364851365,
             "pre": false,
-            "adds": 26,
-            "down": 10,
+            "adds": 27,
+            "down": 11,
             "sl": null,
             "tp": null
           },
@@ -40275,8 +40277,8 @@
           "HYPE": {
             "dir": -1,
             "entry": 64.218,
-            "szi": 47032.67,
-            "usd": 3063285,
+            "szi": 35848.24,
+            "usd": 2330028,
             "maxUsd": 5381780,
             "lev": 3,
             "t": 1797459337904,
@@ -42292,15 +42294,15 @@
           },
           "ENA": {
             "dir": -1,
-            "entry": 0.112474,
-            "szi": 138215,
-            "usd": 15613,
-            "maxUsd": 15613,
+            "entry": 0.112698,
+            "szi": 158215,
+            "usd": 17959,
+            "maxUsd": 17959,
             "lev": 10,
             "t": 1797500732626,
             "pre": false,
-            "adds": 4,
-            "down": 4,
+            "adds": 5,
+            "down": 5,
             "sl": null,
             "tp": null
           },
