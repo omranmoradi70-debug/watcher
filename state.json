@@ -31995,8 +31995,8 @@
       "lastAlert": "2026-12-03T16:30:44.890Z"
     },
     "EVAA": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-14T00:01:03.692Z"
     },
     "ELIZAOS": {
@@ -32223,12 +32223,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-17T12:30:51.551Z",
-    "universe": 38,
+    "t": "2026-12-17T12:45:34.593Z",
+    "universe": 37,
     "analyzed": 20,
     "signals": []
   },
-  "lastFull": "2026-12-17T12:30:51.551Z",
+  "lastFull": "2026-12-17T12:45:34.593Z",
   "lastDaily": "2026-12-17",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39602,14 +39602,14 @@
         "pos": {
           "BTC": {
             "dir": -1,
-            "entry": 45673.2,
-            "szi": 130.36975,
-            "usd": 5967545,
-            "maxUsd": 5967545,
+            "entry": 45697,
+            "szi": 148.82611,
+            "usd": 6798526,
+            "maxUsd": 6798526,
             "lev": 20,
             "t": 1797504338966,
             "pre": false,
-            "adds": 4,
+            "adds": 5,
             "down": 4,
             "sl": null,
             "tp": null
@@ -39686,15 +39686,15 @@
           },
           "LTC": {
             "dir": -1,
-            "entry": 41.0814,
-            "szi": 17633.77,
-            "usd": 720498,
+            "entry": 41.1169,
+            "szi": 20001.85,
+            "usd": 830557,
             "maxUsd": 839752,
             "lev": 10,
             "t": 1793566542138,
             "pre": true,
-            "adds": 52,
-            "down": 27,
+            "adds": 53,
+            "down": 28,
             "sl": null,
             "tp": null
           },
@@ -40079,8 +40079,8 @@
           "STRK": {
             "dir": 1,
             "entry": 0.03911,
-            "szi": 1476086.3,
-            "usd": 58158,
+            "szi": 1326452.8,
+            "usd": 54663,
             "maxUsd": 488108,
             "lev": 3,
             "t": 1796329840429,
@@ -40386,14 +40386,14 @@
           },
           "MORPHO": {
             "dir": 1,
-            "entry": 1.29687,
-            "szi": 43137.6,
-            "usd": 61299,
+            "entry": 1.32937,
+            "szi": 47580.1,
+            "usd": 68169,
             "maxUsd": 124850,
             "lev": 5,
             "t": 1796931041725,
             "pre": false,
-            "adds": 11,
+            "adds": 12,
             "down": 8,
             "sl": null,
             "tp": null
@@ -40653,8 +40653,8 @@
           "MON": {
             "dir": 1,
             "entry": 0.007904,
-            "szi": 2190515,
-            "usd": 16346,
+            "szi": 1572401,
+            "usd": 11618,
             "maxUsd": 332227,
             "lev": 3,
             "t": 1795846528509,
@@ -41052,15 +41052,15 @@
           },
           "ZEC": {
             "dir": -1,
-            "entry": 667.6719,
-            "szi": 29.42,
-            "usd": 19643,
-            "maxUsd": 19643,
+            "entry": 667.8618,
+            "szi": 33.31,
+            "usd": 22340,
+            "maxUsd": 22340,
             "lev": 10,
             "t": 1797509732510,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           }
@@ -42705,8 +42705,8 @@
           "AAVE": {
             "dir": 1,
             "entry": 87.5697,
-            "szi": 298.05,
-            "usd": 27500,
+            "szi": 246.41,
+            "usd": 22661,
             "maxUsd": 31922,
             "lev": 10,
             "t": 1797408053086,
@@ -45465,7 +45465,7 @@
           }
         },
         "init": true,
-        "acct": 289,
+        "acct": 306,
         "since": 1793566542138,
         "name": "T24",
         "ft": [
@@ -45716,7 +45716,7 @@
           }
         },
         "init": true,
-        "acct": 141698,
+        "acct": 155638,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
@@ -46150,15 +46150,15 @@
           },
           "ENA": {
             "dir": -1,
-            "entry": 0.109311,
-            "szi": 698210,
-            "usd": 79170,
-            "maxUsd": 79170,
+            "entry": 0.109692,
+            "szi": 771034,
+            "usd": 87320,
+            "maxUsd": 87320,
             "lev": 10,
             "t": 1797339650533,
             "pre": false,
-            "adds": 8,
-            "down": 6,
+            "adds": 9,
+            "down": 7,
             "sl": null,
             "tp": null
           },
