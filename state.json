@@ -10,7 +10,7 @@
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-14T12:00:58.533Z",
-      "nearAlert": "2026-12-18T03:01:04.019Z"
+      "nearAlert": "2026-12-18T09:15:35.643Z"
     },
     "SOL": {
       "decision": "short",
@@ -31901,7 +31901,7 @@
       "lastAlert": null
     },
     "DOGE": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-14T09:00:51.658Z"
     },
@@ -32584,7 +32584,7 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-18T09:00:52.855Z",
+    "t": "2026-12-18T09:15:35.643Z",
     "universe": 36,
     "analyzed": 19,
     "signals": [
@@ -32592,7 +32592,7 @@
       "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-18T09:00:52.855Z",
+  "lastFull": "2026-12-18T09:15:35.643Z",
   "lastDaily": "2026-12-18",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39382,7 +39382,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 6711833,
+        "acct": 7272445,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40470,15 +40470,15 @@
           },
           "kFLOKI": {
             "dir": 1,
-            "entry": 0.016048,
-            "szi": 2024940,
-            "usd": 31306,
-            "maxUsd": 31306,
+            "entry": 0.015977,
+            "szi": 2247402,
+            "usd": 34779,
+            "maxUsd": 34779,
             "lev": 5,
             "t": 1797582645251,
             "pre": false,
-            "adds": 1,
-            "down": 1,
+            "adds": 2,
+            "down": 2,
             "sl": null,
             "tp": null
           },
@@ -41416,15 +41416,15 @@
           },
           "ZEC": {
             "dir": 1,
-            "entry": 643.7684,
-            "szi": 470.48,
-            "usd": 300438,
-            "maxUsd": 300438,
+            "entry": 642.3242,
+            "szi": 616.94,
+            "usd": 394580,
+            "maxUsd": 394580,
             "lev": 10,
             "t": 1797561949561,
             "pre": false,
-            "adds": 8,
-            "down": 4,
+            "adds": 9,
+            "down": 5,
             "sl": null,
             "tp": null
           }
@@ -43221,8 +43221,8 @@
           "TIA": {
             "dir": -1,
             "entry": 0.22854,
-            "szi": 38468.4,
-            "usd": 9772,
+            "szi": 34369.4,
+            "usd": 8386,
             "maxUsd": 13663,
             "lev": 5,
             "t": 1796378445082,
@@ -44018,14 +44018,14 @@
           },
           "PENGU": {
             "dir": 1,
-            "entry": 0.003119,
-            "szi": 16502446,
-            "usd": 53336,
-            "maxUsd": 53336,
+            "entry": 0.003132,
+            "szi": 18198449,
+            "usd": 59163,
+            "maxUsd": 59163,
             "lev": 5,
             "t": 1796897730022,
             "pre": false,
-            "adds": 31,
+            "adds": 32,
             "down": 17,
             "sl": null,
             "tp": null
@@ -45055,8 +45055,8 @@
           "INJ": {
             "dir": -1,
             "entry": 4.76432,
-            "szi": 223.8,
-            "usd": 1066,
+            "szi": 198.5,
+            "usd": 940,
             "maxUsd": 1066,
             "lev": 5,
             "t": 1797566458278,
@@ -46883,7 +46883,7 @@
           }
         },
         "init": true,
-        "acct": 62238,
+        "acct": 65353,
         "since": 1795515333112,
         "name": "T42",
         "ft": [
