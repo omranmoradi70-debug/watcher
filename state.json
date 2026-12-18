@@ -25548,7 +25548,7 @@
         }
       },
       "openedAt": 1797573651606,
-      "lastPx": 667.1,
+      "lastPx": 667.04,
       "mfe": 0.433,
       "lastT": 1797609600000
     },
@@ -31750,8 +31750,8 @@
       "lastAlert": null
     },
     "ZEC": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-18T06:00:51.606Z"
     },
     "PONS": {
@@ -32588,12 +32588,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-18T17:30:47.172Z",
-    "universe": 37,
-    "analyzed": 19,
-    "signals": []
+    "t": "2026-12-18T17:45:36.103Z",
+    "universe": 35,
+    "analyzed": 20,
+    "signals": [
+      "XAUT (فروش)"
+    ]
   },
-  "lastFull": "2026-12-18T17:30:47.172Z",
+  "lastFull": "2026-12-18T17:45:36.103Z",
   "lastDaily": "2026-12-18",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39383,7 +39385,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 4839115,
+        "acct": 3892324,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -39949,7 +39951,7 @@
           }
         },
         "init": true,
-        "acct": 16137137,
+        "acct": 18454414,
         "since": 1793566542138,
         "name": "T4",
         "ft": [],
@@ -40009,15 +40011,15 @@
           },
           "SOL": {
             "dir": -1,
-            "entry": 56.3243,
-            "szi": 279201.27,
-            "usd": 15624941,
+            "entry": 56.3362,
+            "szi": 307606.57,
+            "usd": 17665845,
             "maxUsd": 23782265,
             "lev": 20,
             "t": 1793566542138,
             "pre": true,
-            "adds": 62,
-            "down": 21,
+            "adds": 63,
+            "down": 22,
             "sl": null,
             "tp": null
           },
@@ -40163,14 +40165,14 @@
           },
           "LINK": {
             "dir": 1,
-            "entry": 7.72264,
-            "szi": 267.7,
-            "usd": 2062,
-            "maxUsd": 2062,
+            "entry": 7.72655,
+            "szi": 911,
+            "usd": 7044,
+            "maxUsd": 7044,
             "lev": 10,
             "t": 1797615047172,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -40443,15 +40445,15 @@
           },
           "STRK": {
             "dir": -1,
-            "entry": 0.04325,
-            "szi": 332373.1,
-            "usd": 14392,
-            "maxUsd": 14392,
+            "entry": 0.04334,
+            "szi": 417621,
+            "usd": 18229,
+            "maxUsd": 18229,
             "lev": 3,
             "t": 1797614142829,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -40751,14 +40753,14 @@
           },
           "MORPHO": {
             "dir": 1,
-            "entry": 1.32937,
-            "szi": 31444.5,
-            "usd": 45238,
+            "entry": 1.39797,
+            "szi": 34818.1,
+            "usd": 51329,
             "maxUsd": 124850,
             "lev": 5,
             "t": 1796931041725,
             "pre": false,
-            "adds": 12,
+            "adds": 13,
             "down": 8,
             "sl": null,
             "tp": null
@@ -41045,15 +41047,15 @@
           },
           "LIT": {
             "dir": -1,
-            "entry": 2.461917,
-            "szi": 7956,
-            "usd": 19658,
+            "entry": 2.470331,
+            "szi": 12462,
+            "usd": 30974,
             "maxUsd": 34706,
             "lev": 3,
             "t": 1797606943369,
             "pre": false,
-            "adds": 3,
-            "down": 3,
+            "adds": 4,
+            "down": 4,
             "sl": null,
             "tp": null
           },
@@ -44454,8 +44456,8 @@
           "HEMI": {
             "dir": -1,
             "entry": 0.002656,
-            "szi": 1743796,
-            "usd": 3552,
+            "szi": 1306896,
+            "usd": 2904,
             "maxUsd": 12400,
             "lev": 3,
             "t": 1794709336897,
@@ -44984,16 +44986,16 @@
             "tp": null
           },
           "BANANA": {
-            "dir": -1,
-            "entry": 2.26268,
-            "szi": 3.3,
-            "usd": 7,
-            "maxUsd": 42,
+            "dir": 1,
+            "entry": 2.3288,
+            "szi": 1.7,
+            "usd": 4,
+            "maxUsd": 4,
             "lev": 3,
-            "t": 1797266734712,
+            "t": 1797615936103,
             "pre": false,
-            "adds": 3,
-            "down": 1,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -45115,7 +45117,7 @@
           }
         },
         "init": true,
-        "acct": 3266576,
+        "acct": 3493580,
         "since": 1793566542138,
         "name": "T11",
         "ft": [
@@ -46247,7 +46249,7 @@
           }
         },
         "init": true,
-        "acct": 2907301,
+        "acct": 2647871,
         "since": 1795515333112,
         "name": "T33",
         "ft": [
@@ -46628,7 +46630,7 @@
           }
         },
         "init": true,
-        "acct": 28960,
+        "acct": 33077,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
@@ -47051,24 +47053,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36",
-        "c": "SOL",
-        "d": -1,
-        "e": 91.4214,
-        "x": 71.2195,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1793566542138,
-        "t1": 1794857443866,
-        "p": 22.028,
-        "imp": 127.908,
-        "lev": 5,
-        "adds": 0,
-        "down": 0,
-        "pre": true
-      },
       {
         "a": "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36",
         "c": "AVAX",
@@ -65049,6 +65033,24 @@
         "lev": 10,
         "adds": 9,
         "down": 9,
+        "pre": false
+      },
+      {
+        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+        "c": "BANANA",
+        "d": -1,
+        "e": 2.26268,
+        "x": 2.3327,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1797266734712,
+        "t1": 1797615936103,
+        "p": -3.165,
+        "imp": 0,
+        "lev": 3,
+        "adds": 3,
+        "down": 1,
         "pre": false
       }
     ],
