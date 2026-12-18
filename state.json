@@ -32429,7 +32429,7 @@
       "lastAlert": null
     },
     "MUG": {
-      "decision": "long",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
     },
@@ -32512,15 +32512,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-18T05:15:29.979Z",
-    "universe": 40,
+    "t": "2026-12-18T05:30:41.673Z",
+    "universe": 39,
     "analyzed": 19,
     "signals": [
       "JELLYJELLY (خرید)",
       "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-18T05:15:29.979Z",
+  "lastFull": "2026-12-18T05:30:41.673Z",
   "lastDaily": "2026-12-18",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39908,14 +39908,14 @@
           },
           "ETH": {
             "dir": -1,
-            "entry": 1431.21,
-            "szi": 2669.4205,
-            "usd": 3815937,
+            "entry": 1430.44,
+            "szi": 3064.5931,
+            "usd": 4359506,
             "maxUsd": 40359857,
             "lev": 15,
             "t": 1796471129139,
             "pre": false,
-            "adds": 87,
+            "adds": 88,
             "down": 47,
             "sl": null,
             "tp": null
@@ -40721,8 +40721,8 @@
           "VVV": {
             "dir": -1,
             "entry": 24.6953,
-            "szi": 49399.88,
-            "usd": 1291412,
+            "szi": 43227.69,
+            "usd": 1119467,
             "maxUsd": 2172022,
             "lev": 3,
             "t": 1793566542138,
@@ -46555,7 +46555,7 @@
           }
         },
         "init": true,
-        "acct": 24608,
+        "acct": 22708,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
