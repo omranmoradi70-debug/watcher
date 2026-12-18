@@ -25531,7 +25531,8 @@
           "validUntil": 1798171258278,
           "status": "pending"
         }
-      }
+      },
+      "lastPx": 0.07038
     }
   ],
   "outlooks": [
@@ -32431,14 +32432,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-18T04:00:58.278Z",
+    "t": "2026-12-18T04:15:36.440Z",
     "universe": 40,
     "analyzed": 19,
     "signals": [
       "JELLYJELLY (خرید)"
     ]
   },
-  "lastFull": "2026-12-18T04:00:58.278Z",
+  "lastFull": "2026-12-18T04:15:36.440Z",
   "lastDaily": "2026-12-17",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39826,14 +39827,14 @@
           },
           "ETH": {
             "dir": -1,
-            "entry": 1432.77,
-            "szi": 2316.4506,
-            "usd": 3288410,
+            "entry": 1431.21,
+            "szi": 2669.4205,
+            "usd": 3815937,
             "maxUsd": 40359857,
             "lev": 15,
             "t": 1796471129139,
             "pre": false,
-            "adds": 86,
+            "adds": 87,
             "down": 47,
             "sl": null,
             "tp": null
@@ -40554,15 +40555,15 @@
           },
           "FARTCOIN": {
             "dir": -1,
-            "entry": 0.06069,
-            "szi": 387089.9,
-            "usd": 25800,
+            "entry": 0.06335,
+            "szi": 434337.6,
+            "usd": 29300,
             "maxUsd": 190595,
             "lev": 3,
             "t": 1796838329975,
             "pre": false,
-            "adds": 27,
-            "down": 19,
+            "adds": 28,
+            "down": 20,
             "sl": null,
             "tp": null
           },
@@ -44900,14 +44901,14 @@
           },
           "INJ": {
             "dir": -1,
-            "entry": 4.7668,
-            "szi": 4.8,
-            "usd": 23,
-            "maxUsd": 23,
+            "entry": 4.76046,
+            "szi": 135.1,
+            "usd": 643,
+            "maxUsd": 643,
             "lev": 5,
             "t": 1797566458278,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
