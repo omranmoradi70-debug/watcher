@@ -32696,14 +32696,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-19T07:15:33.998Z",
-    "universe": 33,
+    "t": "2026-12-19T07:30:42.427Z",
+    "universe": 34,
     "analyzed": 20,
     "signals": [
       "JELLYJELLY (خرید)"
     ]
   },
-  "lastFull": "2026-12-19T07:15:33.998Z",
+  "lastFull": "2026-12-19T07:30:42.427Z",
   "lastDaily": "2026-12-19",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -40315,15 +40315,15 @@
           },
           "XRP": {
             "dir": -1,
-            "entry": 0.7747,
-            "szi": 579866,
-            "usd": 458958,
+            "entry": 0.78166,
+            "szi": 645091,
+            "usd": 511460,
             "maxUsd": 796201,
             "lev": 10,
             "t": 1797364851365,
             "pre": false,
-            "adds": 38,
-            "down": 19,
+            "adds": 39,
+            "down": 20,
             "sl": null,
             "tp": null
           },
@@ -40344,8 +40344,8 @@
           "APT": {
             "dir": 1,
             "entry": 0.3378,
-            "szi": 77004.75,
-            "usd": 29031,
+            "szi": 68318.26,
+            "usd": 25694,
             "maxUsd": 48241,
             "lev": 10,
             "t": 1797474643796,
@@ -40539,14 +40539,14 @@
           },
           "ONDO": {
             "dir": -1,
-            "entry": 0.224815,
-            "szi": 13336,
-            "usd": 3008,
-            "maxUsd": 3008,
+            "entry": 0.224813,
+            "szi": 20097,
+            "usd": 4512,
+            "maxUsd": 4512,
             "lev": 10,
             "t": 1797662733265,
             "pre": false,
-            "adds": 1,
+            "adds": 2,
             "down": 1,
             "sl": null,
             "tp": null
@@ -41225,14 +41225,14 @@
           },
           "USELESS": {
             "dir": 1,
-            "entry": 0.095545,
-            "szi": 21856,
-            "usd": 2181,
+            "entry": 0.095927,
+            "szi": 24892,
+            "usd": 2455,
             "maxUsd": 48113,
             "lev": 3,
             "t": 1797338734896,
             "pre": false,
-            "adds": 14,
+            "adds": 15,
             "down": 3,
             "sl": null,
             "tp": null
