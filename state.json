@@ -32741,14 +32741,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-19T15:00:57.449Z",
+    "t": "2026-12-19T15:15:37.120Z",
     "universe": 29,
     "analyzed": 20,
     "signals": [
-      "STRK (خرید)"
+      "ZEC (فروش)"
     ]
   },
-  "lastFull": "2026-12-19T15:00:57.449Z",
+  "lastFull": "2026-12-19T15:15:37.120Z",
   "lastDaily": "2026-12-19",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39538,7 +39538,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 236786,
+        "acct": 152934,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -41172,15 +41172,15 @@
           },
           "MON": {
             "dir": 1,
-            "entry": 0.009049,
-            "szi": 5907544,
-            "usd": 52246,
-            "maxUsd": 52246,
+            "entry": 0.009032,
+            "szi": 6559927,
+            "usd": 57714,
+            "maxUsd": 57714,
             "lev": 3,
             "t": 1797654643131,
             "pre": false,
-            "adds": 7,
-            "down": 4,
+            "adds": 8,
+            "down": 5,
             "sl": null,
             "tp": null
           },
@@ -43348,14 +43348,14 @@
           },
           "KAS": {
             "dir": 1,
-            "entry": 0.022041,
-            "szi": 122837,
-            "usd": 2785,
-            "maxUsd": 2785,
+            "entry": 0.022136,
+            "szi": 136979,
+            "usd": 3093,
+            "maxUsd": 3093,
             "lev": 3,
             "t": 1797478243020,
             "pre": false,
-            "adds": 8,
+            "adds": 9,
             "down": 3,
             "sl": null,
             "tp": null
