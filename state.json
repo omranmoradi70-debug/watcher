@@ -32676,6 +32676,11 @@
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "VIRTUAL": {
+      "decision": "wait",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -32701,12 +32706,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-19T12:15:54.930Z",
-    "universe": 33,
+    "t": "2026-12-19T12:31:09.472Z",
+    "universe": 40,
     "analyzed": 20,
     "signals": []
   },
-  "lastFull": "2026-12-19T12:15:54.930Z",
+  "lastFull": "2026-12-19T12:31:09.472Z",
   "lastDaily": "2026-12-19",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39496,7 +39501,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 303330,
+        "acct": 614488,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40081,8 +40086,8 @@
           "BTC": {
             "dir": -1,
             "entry": 47093.3,
-            "szi": 247.82508,
-            "usd": 11698831,
+            "szi": 215.17855,
+            "usd": 10140074,
             "maxUsd": 22127307,
             "lev": 20,
             "t": 1797604240562,
@@ -40346,14 +40351,14 @@
           },
           "APT": {
             "dir": -1,
-            "entry": 0.3814,
-            "szi": 18460.37,
-            "usd": 7004,
-            "maxUsd": 7004,
+            "entry": 0.3811,
+            "szi": 20520.01,
+            "usd": 7750,
+            "maxUsd": 7750,
             "lev": 10,
             "t": 1797678050644,
             "pre": false,
-            "adds": 3,
+            "adds": 4,
             "down": 1,
             "sl": null,
             "tp": null
@@ -40430,14 +40435,14 @@
           },
           "ZRO": {
             "dir": 1,
-            "entry": 0.70513,
-            "szi": 42310.1,
-            "usd": 31492,
+            "entry": 0.71311,
+            "szi": 54976.6,
+            "usd": 40081,
             "maxUsd": 98163,
             "lev": 5,
             "t": 1796970642782,
             "pre": false,
-            "adds": 20,
+            "adds": 21,
             "down": 8,
             "sl": null,
             "tp": null
@@ -40753,8 +40758,8 @@
           "HYPE": {
             "dir": -1,
             "entry": 66.1956,
-            "szi": 14205.96,
-            "usd": 942324,
+            "szi": 12320.58,
+            "usd": 812404,
             "maxUsd": 942324,
             "lev": 3,
             "t": 1797654643131,
@@ -40794,15 +40799,15 @@
           },
           "PENGU": {
             "dir": -1,
-            "entry": 0.003313,
-            "szi": 27445477,
-            "usd": 94659,
-            "maxUsd": 94659,
+            "entry": 0.003329,
+            "szi": 31454935,
+            "usd": 107010,
+            "maxUsd": 107010,
             "lev": 5,
             "t": 1797339650533,
             "pre": false,
-            "adds": 37,
-            "down": 24,
+            "adds": 38,
+            "down": 25,
             "sl": null,
             "tp": null
           },
@@ -41256,7 +41261,7 @@
           }
         },
         "init": true,
-        "acct": 37460141,
+        "acct": 34486582,
         "since": 1793566542138,
         "name": "T5",
         "ft": [],
@@ -44174,14 +44179,14 @@
           },
           "BIO": {
             "dir": -1,
-            "entry": 0.019981,
-            "szi": 702022,
-            "usd": 8642,
-            "maxUsd": 9189,
+            "entry": 0.018428,
+            "szi": 772566,
+            "usd": 10434,
+            "maxUsd": 10434,
             "lev": 3,
             "t": 1793566542138,
             "pre": true,
-            "adds": 6,
+            "adds": 7,
             "down": 0,
             "sl": null,
             "tp": null
@@ -46200,7 +46205,7 @@
           }
         },
         "init": true,
-        "acct": 129668,
+        "acct": 136366,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
@@ -46743,7 +46748,7 @@
           }
         },
         "init": true,
-        "acct": 38309,
+        "acct": 35184,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
