@@ -25560,7 +25560,7 @@
         }
       },
       "openedAt": 1797638454647,
-      "lastPx": 0.04662,
+      "lastPx": 0.04663,
       "mfe": 1.364,
       "lastT": 1797685200000,
       "R": 1.3064733583347938,
@@ -32078,7 +32078,7 @@
       "lastAlert": "2026-11-30T09:15:31.775Z"
     },
     "XLM": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-10T13:45:31.730Z"
     },
@@ -32741,14 +32741,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-19T14:30:44.617Z",
-    "universe": 29,
+    "t": "2026-12-19T14:45:34.908Z",
+    "universe": 30,
     "analyzed": 20,
     "signals": [
       "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-19T14:30:44.617Z",
+  "lastFull": "2026-12-19T14:45:34.908Z",
   "lastDaily": "2026-12-19",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39538,7 +39538,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 258083,
+        "acct": 139200,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -42985,8 +42985,8 @@
           "BNB": {
             "dir": -1,
             "entry": 654.225,
-            "szi": 25.706,
-            "usd": 11574,
+            "szi": 19.876,
+            "usd": 9085,
             "maxUsd": 141709,
             "lev": 10,
             "t": 1793566542138,
@@ -44342,14 +44342,14 @@
           },
           "KAITO": {
             "dir": 1,
-            "entry": 0.110455,
-            "szi": 174953,
-            "usd": 19831,
-            "maxUsd": 19831,
+            "entry": 0.110676,
+            "szi": 193487,
+            "usd": 21765,
+            "maxUsd": 21765,
             "lev": 5,
             "t": 1797481842113,
             "pre": false,
-            "adds": 18,
+            "adds": 19,
             "down": 1,
             "sl": null,
             "tp": null
