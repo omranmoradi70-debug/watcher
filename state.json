@@ -39496,7 +39496,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 1208,
+        "acct": 2448,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40346,14 +40346,14 @@
           },
           "APT": {
             "dir": -1,
-            "entry": 0.3814,
-            "szi": 1197.91,
-            "usd": 457,
-            "maxUsd": 457,
+            "entry": 0.3816,
+            "szi": 13073.88,
+            "usd": 4989,
+            "maxUsd": 4989,
             "lev": 10,
             "t": 1797678050644,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
