@@ -32800,14 +32800,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-20T00:15:35.697Z",
+    "t": "2026-12-20T00:30:42.181Z",
     "universe": 29,
     "analyzed": 20,
     "signals": [
-      "MMT (خرید)"
+      "MMT (خرید)",
+      "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-20T00:15:35.697Z",
+  "lastFull": "2026-12-20T00:30:42.181Z",
   "lastDaily": "2026-12-19",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39597,7 +39598,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 13572,
+        "acct": 16067,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40251,15 +40252,15 @@
           },
           "BNB": {
             "dir": -1,
-            "entry": 449.105,
-            "szi": 233.707,
-            "usd": 104969,
+            "entry": 449.543,
+            "szi": 257.234,
+            "usd": 116581,
             "maxUsd": 165279,
             "lev": 5,
             "t": 1797450332645,
             "pre": false,
-            "adds": 11,
-            "down": 11,
+            "adds": 12,
+            "down": 12,
             "sl": null,
             "tp": null
           },
@@ -41315,15 +41316,15 @@
           },
           "PONS": {
             "dir": -1,
-            "entry": 0.147212,
-            "szi": 499087,
-            "usd": 79110,
+            "entry": 0.1515,
+            "szi": 570688,
+            "usd": 89946,
             "maxUsd": 168600,
             "lev": 3,
             "t": 1793705445851,
             "pre": false,
-            "adds": 213,
-            "down": 84,
+            "adds": 214,
+            "down": 85,
             "sl": null,
             "tp": null
           },
@@ -41591,14 +41592,14 @@
           },
           "HYPE": {
             "dir": 1,
-            "entry": 66.5174,
-            "szi": 375.05,
-            "usd": 24915,
-            "maxUsd": 24915,
+            "entry": 66.4689,
+            "szi": 475.05,
+            "usd": 31704,
+            "maxUsd": 31704,
             "lev": 5,
             "t": 1797715861238,
             "pre": false,
-            "adds": 1,
+            "adds": 2,
             "down": 1,
             "sl": null,
             "tp": null
@@ -44013,14 +44014,14 @@
           },
           "BRETT": {
             "dir": 1,
-            "entry": 0.002659,
-            "szi": 1214,
-            "usd": 3,
-            "maxUsd": 3,
+            "entry": 0.00271,
+            "szi": 5622,
+            "usd": 15,
+            "maxUsd": 15,
             "lev": 3,
             "t": 1797641135818,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -44825,14 +44826,14 @@
           },
           "CHIP": {
             "dir": -1,
-            "entry": 0.022551,
-            "szi": 253553,
-            "usd": 4700,
+            "entry": 0.021811,
+            "szi": 310629,
+            "usd": 5771,
             "maxUsd": 25559,
             "lev": 3,
             "t": 1793566542138,
             "pre": true,
-            "adds": 16,
+            "adds": 17,
             "down": 0,
             "sl": null,
             "tp": null
@@ -46830,7 +46831,7 @@
           }
         },
         "init": true,
-        "acct": 32285,
+        "acct": 34481,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
