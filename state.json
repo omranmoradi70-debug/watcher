@@ -25713,7 +25713,7 @@
         }
       },
       "openedAt": 1797752739392,
-      "lastPx": 0.08423,
+      "lastPx": 0.08439,
       "lastT": 1797775200000,
       "mfe": 0.627
     },
@@ -32909,6 +32909,16 @@
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "USELESS": {
+      "decision": "long",
+      "lastAlertedDecision": null,
+      "lastAlert": null
+    },
+    "CYS": {
+      "decision": "wait",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -32934,15 +32944,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-20T15:30:52.592Z",
-    "universe": 32,
+    "t": "2026-12-20T15:45:32.103Z",
+    "universe": 34,
     "analyzed": 20,
     "signals": [
-      "EVAA (فروش)",
-      "NEAR (فروش)"
+      "EVAA (فروش)"
     ]
   },
-  "lastFull": "2026-12-20T15:30:52.592Z",
+  "lastFull": "2026-12-20T15:45:32.103Z",
   "lastDaily": "2026-12-20",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39732,7 +39741,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 2372731,
+        "acct": 2518009,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40317,8 +40326,8 @@
           "BTC": {
             "dir": -1,
             "entry": 46682,
-            "szi": 14.94418,
-            "usd": 692737,
+            "szi": 8.43876,
+            "usd": 390993,
             "maxUsd": 20001490,
             "lev": 20,
             "t": 1797772551078,
@@ -40583,8 +40592,8 @@
           "APT": {
             "dir": 1,
             "entry": 0.3647,
-            "szi": 40465.39,
-            "usd": 14640,
+            "szi": 35666.64,
+            "usd": 12815,
             "maxUsd": 27394,
             "lev": 10,
             "t": 1797733845824,
@@ -41464,14 +41473,14 @@
           },
           "USELESS": {
             "dir": -1,
-            "entry": 0.136025,
-            "szi": 20906,
-            "usd": 2784,
+            "entry": 0.135665,
+            "szi": 24770,
+            "usd": 3317,
             "maxUsd": 3709,
             "lev": 3,
             "t": 1797777042226,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -43533,8 +43542,8 @@
           "KAS": {
             "dir": 1,
             "entry": 0.02219,
-            "szi": 78644,
-            "usd": 1695,
+            "szi": 49155,
+            "usd": 1058,
             "maxUsd": 3819,
             "lev": 3,
             "t": 1797478243020,
@@ -44400,14 +44409,14 @@
           },
           "BIO": {
             "dir": -1,
-            "entry": 0.016168,
-            "szi": 1389213,
-            "usd": 18492,
-            "maxUsd": 18492,
+            "entry": 0.015847,
+            "szi": 1530788,
+            "usd": 19058,
+            "maxUsd": 19058,
             "lev": 3,
             "t": 1793566542138,
             "pre": true,
-            "adds": 12,
+            "adds": 13,
             "down": 0,
             "sl": null,
             "tp": null
