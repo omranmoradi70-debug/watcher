@@ -25529,7 +25529,7 @@
         }
       },
       "openedAt": 1797717667787,
-      "lastPx": 0.1545,
+      "lastPx": 0.1542,
       "mfe": 0.9,
       "lastT": 1797757200000
     },
@@ -32919,15 +32919,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-20T10:15:33.777Z",
-    "universe": 27,
+    "t": "2026-12-20T10:31:06.660Z",
+    "universe": 28,
     "analyzed": 20,
     "signals": [
-      "EVAA (فروش)",
-      "PEPE (خرید)"
+      "EVAA (فروش)"
     ]
   },
-  "lastFull": "2026-12-20T10:15:33.777Z",
+  "lastFull": "2026-12-20T10:31:06.660Z",
   "lastDaily": "2026-12-20",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39717,7 +39716,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 1473986,
+        "acct": 1995384,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40301,14 +40300,14 @@
         "pos": {
           "BTC": {
             "dir": 1,
-            "entry": 46368,
-            "szi": 144.66653,
-            "usd": 6709055,
-            "maxUsd": 6709055,
+            "entry": 46342.6,
+            "szi": 232.5679,
+            "usd": 10784150,
+            "maxUsd": 10784150,
             "lev": 20,
             "t": 1797761733777,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -41449,14 +41448,14 @@
           },
           "USELESS": {
             "dir": 1,
-            "entry": 0.117413,
-            "szi": 19666,
-            "usd": 2310,
-            "maxUsd": 2310,
+            "entry": 0.117341,
+            "szi": 23185,
+            "usd": 2736,
+            "maxUsd": 2736,
             "lev": 3,
             "t": 1797758133028,
             "pre": false,
-            "adds": 2,
+            "adds": 3,
             "down": 0,
             "sl": null,
             "tp": null
