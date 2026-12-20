@@ -25529,7 +25529,7 @@
         }
       },
       "openedAt": 1797717667787,
-      "lastPx": 0.1542,
+      "lastPx": 0.1545,
       "mfe": 0.9,
       "lastT": 1797757200000
     },
@@ -32894,6 +32894,11 @@
       "decision": "long",
       "lastAlertedDecision": "long",
       "lastAlert": "2026-12-20T04:00:49.425Z"
+    },
+    "RESOLV": {
+      "decision": "wait",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -32919,14 +32924,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-20T10:31:06.660Z",
-    "universe": 28,
-    "analyzed": 20,
-    "signals": [
-      "EVAA (فروش)"
-    ]
+    "t": "2026-12-20T10:45:34.470Z",
+    "universe": 24,
+    "analyzed": 19,
+    "signals": []
   },
-  "lastFull": "2026-12-20T10:31:06.660Z",
+  "lastFull": "2026-12-20T10:45:34.470Z",
   "lastDaily": "2026-12-20",
   "lastWeekly": "2026-12-14",
   "replay": {
