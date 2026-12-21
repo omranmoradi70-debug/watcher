@@ -25791,7 +25791,7 @@
         }
       },
       "openedAt": 1797825649966,
-      "lastPx": 79.26
+      "lastPx": 79.3
     }
   ],
   "outlooks": [
@@ -32763,7 +32763,7 @@
       "lastAlert": null
     },
     "ALGO": {
-      "decision": "wait",
+      "decision": "long",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-12T00:00:49.732Z"
     },
@@ -33041,16 +33041,17 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-21T04:30:43.205Z",
-    "universe": 31,
+    "t": "2026-12-21T04:45:33.893Z",
+    "universe": 29,
     "analyzed": 20,
     "signals": [
-      "EVAA (فروش)",
       "FET (فروش)",
+      "HYPE (خرید)",
+      "OKB (فروش)",
       "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-21T04:30:43.205Z",
+  "lastFull": "2026-12-21T04:45:33.893Z",
   "lastDaily": "2026-12-21",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -41418,14 +41419,14 @@
           },
           "STBL": {
             "dir": -1,
-            "entry": 0.013999,
-            "szi": 410085,
-            "usd": 5489,
+            "entry": 0.013928,
+            "szi": 479898,
+            "usd": 6505,
             "maxUsd": 8114,
             "lev": 3,
             "t": 1797749136970,
             "pre": false,
-            "adds": 5,
+            "adds": 6,
             "down": 0,
             "sl": null,
             "tp": null
@@ -43289,8 +43290,8 @@
           "APE": {
             "dir": 1,
             "entry": 0.05228,
-            "szi": 23697,
-            "usd": 1220,
+            "szi": 17883,
+            "usd": 924,
             "maxUsd": 2676,
             "lev": 5,
             "t": 1797617737343,
@@ -45039,8 +45040,8 @@
           "AXS": {
             "dir": -1,
             "entry": 0.63094,
-            "szi": 4542.1,
-            "usd": 2385,
+            "szi": 3677.6,
+            "usd": 1933,
             "maxUsd": 21649,
             "lev": 5,
             "t": 1793566542138,
@@ -46430,7 +46431,7 @@
           }
         },
         "init": true,
-        "acct": 45058,
+        "acct": 42332,
         "since": 1793566542138,
         "name": "T28",
         "ft": [
