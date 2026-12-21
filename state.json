@@ -25216,7 +25216,7 @@
         }
       },
       "openedAt": 1797752739392,
-      "lastPx": 0.079,
+      "lastPx": 0.07838,
       "lastT": 1797847200000,
       "mfe": 1.454,
       "R": 1.2063415281078271,
@@ -25523,7 +25523,7 @@
         }
       },
       "openedAt": 1797817537596,
-      "lastPx": 30.16,
+      "lastPx": 30.188,
       "mfe": 0.31,
       "lastT": 1797847200000
     },
@@ -25582,7 +25582,7 @@
         }
       },
       "openedAt": 1797823845142,
-      "lastPx": 66,
+      "lastPx": 65.997,
       "mfe": 0.131,
       "lastT": 1797847200000
     },
@@ -25700,7 +25700,7 @@
         }
       },
       "openedAt": 1797825649966,
-      "lastPx": 78.49,
+      "lastPx": 78.56,
       "mfe": 0.345,
       "lastT": 1797847200000
     },
@@ -32281,7 +32281,7 @@
       "lastAlert": null
     },
     "ADA": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-16T07:45:36.516Z"
     },
@@ -32456,7 +32456,7 @@
       "lastAlert": "2026-10-22T12:59:08.675Z"
     },
     "AAVE": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-15T11:00:53.391Z"
     },
@@ -33074,17 +33074,16 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-21T11:15:36.864Z",
-    "universe": 30,
-    "analyzed": 20,
+    "t": "2026-12-21T11:30:48.968Z",
+    "universe": 33,
+    "analyzed": 19,
     "signals": [
-      "NEAR (فروش)",
-      "TRUMP (فروش)",
-      "OKB (فروش)",
-      "STRK (خرید)"
+      "FET (فروش)",
+      "EVAA (فروش)",
+      "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-21T11:15:36.864Z",
+  "lastFull": "2026-12-21T11:30:48.968Z",
   "lastDaily": "2026-12-21",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -39874,7 +39873,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 6370283,
+        "acct": 5727956,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40459,8 +40458,8 @@
           "BTC": {
             "dir": 1,
             "entry": 45728,
-            "szi": 142.53862,
-            "usd": 6428919,
+            "szi": 103.91945,
+            "usd": 4680740,
             "maxUsd": 30555737,
             "lev": 20,
             "t": 1797806737890,
@@ -41620,15 +41619,15 @@
           },
           "CASHCAT": {
             "dir": 1,
-            "entry": 0.047165,
-            "szi": 76092,
-            "usd": 3579,
-            "maxUsd": 3579,
+            "entry": 0.047077,
+            "szi": 255456,
+            "usd": 12017,
+            "maxUsd": 12017,
             "lev": 3,
             "t": 1797851736864,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           }
@@ -41778,7 +41777,7 @@
           }
         },
         "init": true,
-        "acct": 2052937,
+        "acct": 2610083,
         "since": 1793566542138,
         "name": "T6",
         "ft": [
@@ -43715,8 +43714,8 @@
           "BSV": {
             "dir": 1,
             "entry": 13.9635,
-            "szi": 142.08,
-            "usd": 1959,
+            "szi": 127.68,
+            "usd": 1756,
             "maxUsd": 2234,
             "lev": 3,
             "t": 1796555730194,
@@ -43728,15 +43727,15 @@
           },
           "ADA": {
             "dir": 1,
-            "entry": 0.133778,
-            "szi": 3465481,
-            "usd": 443318,
-            "maxUsd": 457754,
+            "entry": 0.133157,
+            "szi": 3826535,
+            "usd": 485855,
+            "maxUsd": 485855,
             "lev": 10,
             "t": 1793566542138,
             "pre": true,
-            "adds": 35,
-            "down": 32,
+            "adds": 36,
+            "down": 33,
             "sl": null,
             "tp": null
           },
@@ -43882,15 +43881,15 @@
           },
           "SUPER": {
             "dir": 1,
-            "entry": 0.092592,
-            "szi": 236958,
-            "usd": 21005,
-            "maxUsd": 21005,
+            "entry": 0.092418,
+            "szi": 261491,
+            "usd": 22741,
+            "maxUsd": 22741,
             "lev": 3,
             "t": 1796625038744,
             "pre": false,
-            "adds": 29,
-            "down": 25,
+            "adds": 30,
+            "down": 26,
             "sl": null,
             "tp": null
           },
@@ -45085,16 +45084,16 @@
             "tp": null
           },
           "AZTEC": {
-            "dir": 1,
-            "entry": 0.008718,
-            "szi": 15121,
-            "usd": 116,
-            "maxUsd": 2266,
+            "dir": -1,
+            "entry": 0.00769,
+            "szi": 55816,
+            "usd": 429,
+            "maxUsd": 429,
             "lev": 3,
-            "t": 1796989531867,
+            "t": 1797852648968,
             "pre": false,
-            "adds": 3,
-            "down": 2,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -45240,15 +45239,15 @@
           },
           "MOODENG": {
             "dir": 1,
-            "entry": 0.023197,
-            "szi": 7179,
-            "usd": 166,
+            "entry": 0.023188,
+            "szi": 11501,
+            "usd": 266,
             "maxUsd": 3379,
             "lev": 3,
             "t": 1795622449462,
             "pre": false,
-            "adds": 16,
-            "down": 14,
+            "adds": 17,
+            "down": 15,
             "sl": null,
             "tp": null
           },
@@ -45534,14 +45533,14 @@
           },
           "INJ": {
             "dir": -1,
-            "entry": 4.95197,
-            "szi": 345.9,
-            "usd": 1702,
-            "maxUsd": 1702,
+            "entry": 4.93821,
+            "szi": 715.6,
+            "usd": 3525,
+            "maxUsd": 3525,
             "lev": 5,
             "t": 1797812134343,
             "pre": false,
-            "adds": 5,
+            "adds": 6,
             "down": 2,
             "sl": null,
             "tp": null
@@ -45622,7 +45621,7 @@
           }
         },
         "init": true,
-        "acct": 3814730,
+        "acct": 3589275,
         "since": 1793566542138,
         "name": "T11",
         "ft": [
@@ -46636,7 +46635,7 @@
           }
         },
         "init": true,
-        "acct": 11647936,
+        "acct": 12261492,
         "since": 1795515333112,
         "name": "T32",
         "ft": [],
@@ -47133,7 +47132,7 @@
           }
         },
         "init": true,
-        "acct": 24203,
+        "acct": 22699,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
@@ -47570,24 +47569,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
-        "c": "W",
-        "d": 1,
-        "e": 0.00889,
-        "x": 0.00906,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1794994242882,
-        "t1": 1795065330333,
-        "p": 1.842,
-        "imp": 0,
-        "lev": 5,
-        "adds": 0,
-        "down": 0,
-        "pre": false
-      },
       {
         "a": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
         "c": "ONDO",
@@ -65567,6 +65548,24 @@
         "imp": 0,
         "lev": 3,
         "adds": 2,
+        "down": 2,
+        "pre": false
+      },
+      {
+        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+        "c": "AZTEC",
+        "d": 1,
+        "e": 0.008718,
+        "x": 0.007684,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1796989531867,
+        "t1": 1797852648968,
+        "p": -11.931,
+        "imp": -0.002,
+        "lev": 3,
+        "adds": 3,
         "down": 2,
         "pre": false
       }
