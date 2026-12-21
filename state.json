@@ -25512,7 +25512,7 @@
         }
       },
       "openedAt": 1797805839597,
-      "lastPx": 0.12471,
+      "lastPx": 0.1247,
       "mfe": 0.703,
       "lastT": 1797822000000
     },
@@ -25630,7 +25630,7 @@
         }
       },
       "openedAt": 1797817537596,
-      "lastPx": 30.6,
+      "lastPx": 30.592,
       "mfe": 0.102,
       "lastT": 1797822000000
     },
@@ -25721,7 +25721,8 @@
           "tp2": 428.42,
           "t": 1797825649966,
           "validUntil": 1798430449966,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797825649966
         },
         "1.5": {
           "dir": -1,
@@ -25732,9 +25733,12 @@
           "tp2": 428.42,
           "t": 1797825649966,
           "validUntil": 1798430449966,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797825649966
         }
-      }
+      },
+      "openedAt": 1797825649966,
+      "lastPx": 445.16
     },
     {
       "id": "OKB|1797825649966",
@@ -25770,7 +25774,8 @@
           "tp2": 65.3325,
           "t": 1797825649966,
           "validUntil": 1798430449966,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797825649966
         },
         "1.5": {
           "dir": -1,
@@ -25781,92 +25786,15 @@
           "tp2": 65.3325,
           "t": 1797825649966,
           "validUntil": 1798430449966,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797825649966
         }
-      }
+      },
+      "openedAt": 1797825649966,
+      "lastPx": 79.26
     }
   ],
   "outlooks": [
-    {
-      "id": "BTC|day|2026-10-16",
-      "sym": "BTC",
-      "hz": "day",
-      "bias": "flat",
-      "strength": null,
-      "price": 81713,
-      "t": 1792185299900,
-      "due": 1792271699900,
-      "s1": 80977.56666666667,
-      "r1": 82594.02500000001,
-      "done": true,
-      "price1": 81616.3,
-      "movePct": -0.12,
-      "correct": true
-    },
-    {
-      "id": "ETH|day|2026-10-16",
-      "sym": "ETH",
-      "hz": "day",
-      "bias": "down",
-      "strength": "weak",
-      "price": 2417.48,
-      "t": 1792185299900,
-      "due": 1792271699900,
-      "s1": 2398.209230769231,
-      "r1": 2436.014,
-      "done": true,
-      "price1": 2421.34,
-      "movePct": 0.16,
-      "correct": false
-    },
-    {
-      "id": "SOL|day|2026-10-16",
-      "sym": "SOL",
-      "hz": "day",
-      "bias": "down",
-      "strength": "weak",
-      "price": 104.28,
-      "t": 1792185299900,
-      "due": 1792271699900,
-      "s1": 101.87666666666667,
-      "r1": 105.71900000000001,
-      "done": true,
-      "price1": 103.93,
-      "movePct": -0.34,
-      "correct": true
-    },
-    {
-      "id": "BNB|day|2026-10-16",
-      "sym": "BNB",
-      "hz": "day",
-      "bias": "down",
-      "strength": "medium",
-      "price": 722.3,
-      "t": 1792185299900,
-      "due": 1792271699900,
-      "s1": 715.05,
-      "r1": 732.9749999999999,
-      "done": true,
-      "price1": 720.4,
-      "movePct": -0.26,
-      "correct": true
-    },
-    {
-      "id": "XRP|day|2026-10-16",
-      "sym": "XRP",
-      "hz": "day",
-      "bias": "down",
-      "strength": "strong",
-      "price": 1.3044,
-      "t": 1792185299900,
-      "due": 1792271699900,
-      "s1": 1.2949400000000002,
-      "r1": 1.3149000000000002,
-      "done": true,
-      "price1": 1.3017,
-      "movePct": -0.21,
-      "correct": true
-    },
     {
       "id": "BTC|week|2026-10-16",
       "sym": "BTC",
@@ -31543,7 +31471,10 @@
       "due": 1797827441228,
       "s1": 40440.976,
       "r1": 51100.1,
-      "done": false
+      "done": true,
+      "price1": 45604.7,
+      "movePct": -3.51,
+      "correct": true
     },
     {
       "id": "ETH|week|2026-12-14",
@@ -31556,7 +31487,10 @@
       "due": 1797827441228,
       "s1": 1455.9614285714288,
       "r1": 1523.7525,
-      "done": false
+      "done": true,
+      "price1": 1508.17,
+      "movePct": 2.5,
+      "correct": false
     },
     {
       "id": "SOL|week|2026-12-14",
@@ -31569,7 +31503,10 @@
       "due": 1797827441228,
       "s1": 51.9,
       "r1": 59.52883333333333,
-      "done": false
+      "done": true,
+      "price1": 59.13,
+      "movePct": 2.12,
+      "correct": false
     },
     {
       "id": "BNB|week|2026-12-14",
@@ -31582,7 +31519,10 @@
       "due": 1797827441228,
       "s1": 398.81750000000005,
       "r1": 480.9936833333333,
-      "done": false
+      "done": true,
+      "price1": 445.5,
+      "movePct": 0.06,
+      "correct": false
     },
     {
       "id": "XRP|week|2026-12-14",
@@ -31595,7 +31535,10 @@
       "due": 1797827441228,
       "s1": 0.69358,
       "r1": 0.847,
-      "done": false
+      "done": true,
+      "price1": 0.7686,
+      "movePct": -2.06,
+      "correct": true
     },
     {
       "id": "BTC|day|2026-12-15",
@@ -32008,7 +31951,10 @@
       "due": 1797827441626,
       "s1": 46294.36666666666,
       "r1": 47478.1,
-      "done": false
+      "done": true,
+      "price1": 45604.7,
+      "movePct": -1.79,
+      "correct": false
     },
     {
       "id": "ETH|day|2026-12-20",
@@ -32021,7 +31967,10 @@
       "due": 1797827441626,
       "s1": 1539.2849999999999,
       "r1": 1605.256666666667,
-      "done": false
+      "done": true,
+      "price1": 1508.17,
+      "movePct": -2.46,
+      "correct": false
     },
     {
       "id": "SOL|day|2026-12-20",
@@ -32034,7 +31983,10 @@
       "due": 1797827441626,
       "s1": 58.528,
       "r1": 60.11,
-      "done": false
+      "done": true,
+      "price1": 59.13,
+      "movePct": -0.34,
+      "correct": true
     },
     {
       "id": "BNB|day|2026-12-20",
@@ -32047,7 +31999,10 @@
       "due": 1797827441626,
       "s1": 447.92499999999995,
       "r1": 459.26666666666665,
-      "done": false
+      "done": true,
+      "price1": 445.5,
+      "movePct": -0.98,
+      "correct": false
     },
     {
       "id": "XRP|day|2026-12-20",
@@ -32060,6 +32015,139 @@
       "due": 1797827441626,
       "s1": 0.7778,
       "r1": 0.7922250000000001,
+      "done": true,
+      "price1": 0.7686,
+      "movePct": -1.73,
+      "correct": false
+    },
+    {
+      "id": "BTC|day|2026-12-21",
+      "sym": "BTC",
+      "hz": "day",
+      "bias": "down",
+      "strength": "strong",
+      "price": 45604.7,
+      "t": 1797827443205,
+      "due": 1797913843205,
+      "s1": 43752.2,
+      "r1": 46294.36666666666,
+      "done": false
+    },
+    {
+      "id": "ETH|day|2026-12-21",
+      "sym": "ETH",
+      "hz": "day",
+      "bias": "flat",
+      "strength": null,
+      "price": 1508.17,
+      "t": 1797827443205,
+      "due": 1797913843205,
+      "s1": 1486.6775,
+      "r1": 1525.7288888888888,
+      "done": false
+    },
+    {
+      "id": "SOL|day|2026-12-21",
+      "sym": "SOL",
+      "hz": "day",
+      "bias": "flat",
+      "strength": null,
+      "price": 59.13,
+      "t": 1797827443205,
+      "due": 1797913843205,
+      "s1": 58.58833333333333,
+      "r1": 60.11,
+      "done": false
+    },
+    {
+      "id": "BNB|day|2026-12-21",
+      "sym": "BNB",
+      "hz": "day",
+      "bias": "down",
+      "strength": "medium",
+      "price": 445.5,
+      "t": 1797827443205,
+      "due": 1797913843205,
+      "s1": 444.15,
+      "r1": 447.92499999999995,
+      "done": false
+    },
+    {
+      "id": "XRP|day|2026-12-21",
+      "sym": "XRP",
+      "hz": "day",
+      "bias": "down",
+      "strength": "medium",
+      "price": 0.7686,
+      "t": 1797827443205,
+      "due": 1797913843205,
+      "s1": 0.76125,
+      "r1": 0.7778,
+      "done": false
+    },
+    {
+      "id": "BTC|week|2026-12-21",
+      "sym": "BTC",
+      "hz": "week",
+      "bias": "down",
+      "strength": "strong",
+      "price": 45600.1,
+      "t": 1797827443205,
+      "due": 1798432243205,
+      "s1": 42511.6,
+      "r1": 47339.166,
+      "done": false
+    },
+    {
+      "id": "ETH|week|2026-12-21",
+      "sym": "ETH",
+      "hz": "week",
+      "bias": "down",
+      "strength": "medium",
+      "price": 1508.17,
+      "t": 1797827443205,
+      "due": 1798432243205,
+      "s1": 1455.9614285714288,
+      "r1": 1523.7525,
+      "done": false
+    },
+    {
+      "id": "SOL|week|2026-12-21",
+      "sym": "SOL",
+      "hz": "week",
+      "bias": "down",
+      "strength": "medium",
+      "price": 59.13,
+      "t": 1797827443205,
+      "due": 1798432243205,
+      "s1": 52.435,
+      "r1": 64.4975,
+      "done": false
+    },
+    {
+      "id": "BNB|week|2026-12-21",
+      "sym": "BNB",
+      "hz": "week",
+      "bias": "down",
+      "strength": "strong",
+      "price": 445.5,
+      "t": 1797827443205,
+      "due": 1798432243205,
+      "s1": 416.1,
+      "r1": 460.06,
+      "done": false
+    },
+    {
+      "id": "XRP|week|2026-12-21",
+      "sym": "XRP",
+      "hz": "week",
+      "bias": "down",
+      "strength": "strong",
+      "price": 0.7686,
+      "t": 1797827443205,
+      "due": 1798432243205,
+      "s1": 0.6971999999999999,
+      "r1": 0.8343,
       "done": false
     }
   ],
@@ -32335,7 +32423,7 @@
       "lastAlert": "2026-10-22T12:59:08.675Z"
     },
     "AAVE": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-15T11:00:53.391Z"
     },
@@ -32953,19 +33041,18 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-21T04:00:49.966Z",
-    "universe": 28,
+    "t": "2026-12-21T04:30:43.205Z",
+    "universe": 31,
     "analyzed": 20,
     "signals": [
+      "EVAA (فروش)",
       "FET (فروش)",
-      "NEAR (فروش)",
-      "OKB (فروش)",
-      "HYPE (خرید)"
+      "NEAR (فروش)"
     ]
   },
-  "lastFull": "2026-12-21T04:00:49.966Z",
-  "lastDaily": "2026-12-20",
-  "lastWeekly": "2026-12-14",
+  "lastFull": "2026-12-21T04:30:43.205Z",
+  "lastDaily": "2026-12-21",
+  "lastWeekly": "2026-12-21",
   "replay": {
     "t": "2026-12-12T09:45:28.692Z",
     "nCoins": 20,
@@ -39753,7 +39840,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 4887797,
+        "acct": 5390318,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40337,28 +40424,28 @@
         "pos": {
           "BTC": {
             "dir": 1,
-            "entry": 45724.5,
-            "szi": 518.12258,
-            "usd": 23641933,
+            "entry": 45638.8,
+            "szi": 628.92555,
+            "usd": 28663282,
             "maxUsd": 30555737,
             "lev": 20,
             "t": 1797806737890,
             "pre": false,
-            "adds": 4,
-            "down": 2,
+            "adds": 5,
+            "down": 3,
             "sl": null,
             "tp": null
           },
           "ETH": {
             "dir": -1,
-            "entry": 1541.18,
-            "szi": 14239.9505,
-            "usd": 21308520,
+            "entry": 1531.75,
+            "szi": 16260.9037,
+            "usd": 24516565,
             "maxUsd": 51632416,
             "lev": 15,
             "t": 1796471129139,
             "pre": false,
-            "adds": 103,
+            "adds": 104,
             "down": 59,
             "sl": null,
             "tp": null
@@ -40604,8 +40691,8 @@
           "APT": {
             "dir": -1,
             "entry": 0.3584,
-            "szi": 27168.22,
-            "usd": 9685,
+            "szi": 24272.09,
+            "usd": 8675,
             "maxUsd": 9685,
             "lev": 10,
             "t": 1797785133076,
@@ -40673,14 +40760,14 @@
           },
           "SEI": {
             "dir": -1,
-            "entry": 0.031454,
-            "szi": 3029455,
-            "usd": 93534,
+            "entry": 0.031325,
+            "szi": 3384682,
+            "usd": 103108,
             "maxUsd": 262837,
             "lev": 5,
             "t": 1793566542138,
             "pre": true,
-            "adds": 14,
+            "adds": 15,
             "down": 0,
             "sl": null,
             "tp": null
@@ -41009,15 +41096,15 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 67.2422,
-            "szi": 128823.96,
-            "usd": 8724216,
-            "maxUsd": 8724216,
+            "entry": 67.2903,
+            "szi": 145486.1,
+            "usd": 9839516,
+            "maxUsd": 9839516,
             "lev": 3,
             "t": 1797810333580,
             "pre": false,
-            "adds": 5,
-            "down": 5,
+            "adds": 6,
+            "down": 6,
             "sl": null,
             "tp": null
           },
@@ -41163,15 +41250,15 @@
           },
           "VVV": {
             "dir": -1,
-            "entry": 30.6526,
-            "szi": 7765.14,
-            "usd": 238064,
+            "entry": 30.6773,
+            "szi": 9231.9,
+            "usd": 285561,
             "maxUsd": 2172022,
             "lev": 3,
             "t": 1793566542138,
             "pre": true,
-            "adds": 71,
-            "down": 27,
+            "adds": 72,
+            "down": 28,
             "sl": null,
             "tp": null
           },
@@ -41331,14 +41418,14 @@
           },
           "STBL": {
             "dir": -1,
-            "entry": 0.014183,
-            "szi": 368829,
-            "usd": 4943,
+            "entry": 0.013999,
+            "szi": 410085,
+            "usd": 5489,
             "maxUsd": 8114,
             "lev": 3,
             "t": 1797749136970,
             "pre": false,
-            "adds": 4,
+            "adds": 5,
             "down": 0,
             "sl": null,
             "tp": null
@@ -41513,7 +41600,7 @@
           }
         },
         "init": true,
-        "acct": 30668800,
+        "acct": 34914629,
         "since": 1793566542138,
         "name": "T5",
         "ft": [],
@@ -43202,8 +43289,8 @@
           "APE": {
             "dir": 1,
             "entry": 0.05228,
-            "szi": 38301,
-            "usd": 1930,
+            "szi": 23697,
+            "usd": 1220,
             "maxUsd": 2676,
             "lev": 5,
             "t": 1797617737343,
@@ -43550,16 +43637,16 @@
             "tp": null
           },
           "KAS": {
-            "dir": 1,
-            "entry": 0.02219,
-            "szi": 2084,
-            "usd": 44,
-            "maxUsd": 3819,
+            "dir": -1,
+            "entry": 0.021337,
+            "szi": 2596,
+            "usd": 56,
+            "maxUsd": 56,
             "lev": 3,
-            "t": 1797478243020,
+            "t": 1797827443205,
             "pre": false,
-            "adds": 11,
-            "down": 3,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -44952,8 +45039,8 @@
           "AXS": {
             "dir": -1,
             "entry": 0.63094,
-            "szi": 5452.8,
-            "usd": 2859,
+            "szi": 4542.1,
+            "usd": 2385,
             "maxUsd": 21649,
             "lev": 5,
             "t": 1793566542138,
@@ -46469,7 +46556,7 @@
           }
         },
         "init": true,
-        "acct": 112534,
+        "acct": 101835,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
@@ -47012,7 +47099,7 @@
           }
         },
         "init": true,
-        "acct": 16785,
+        "acct": 18381,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
@@ -47428,7 +47515,7 @@
           }
         },
         "init": true,
-        "acct": 61723,
+        "acct": 58538,
         "since": 1795515333112,
         "name": "T46",
         "ft": [
@@ -47449,24 +47536,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-        "c": "ARB",
-        "d": -1,
-        "e": 0.12751,
-        "x": 0.12808,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1795023043049,
-        "t1": 1795023932769,
-        "p": -0.517,
-        "imp": 0,
-        "lev": 10,
-        "adds": 0,
-        "down": 0,
-        "pre": false
-      },
       {
         "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
         "c": "BTC",
@@ -65447,6 +65516,24 @@
         "lev": 10,
         "adds": 8,
         "down": 7,
+        "pre": false
+      },
+      {
+        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+        "c": "KAS",
+        "d": 1,
+        "e": 0.02219,
+        "x": 0.021406,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1797478243020,
+        "t1": 1797827443205,
+        "p": -3.603,
+        "imp": -0.001,
+        "lev": 3,
+        "adds": 11,
+        "down": 3,
         "pre": false
       }
     ],
