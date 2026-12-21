@@ -33,33 +33,6 @@
   },
   "signals": [
     {
-      "id": "RE|1793443475499",
-      "sym": "RE",
-      "src": "scan",
-      "dir": -1,
-      "strength": "strong",
-      "mode": "now",
-      "entry": 0.3538,
-      "zoneLo": 0.3538,
-      "zoneHi": 0.3616562337737766,
-      "stop": 0.3723881136416436,
-      "tp1": 0.33095,
-      "tp2": 0.307329715895891,
-      "rr1": 1.2292801970399148,
-      "rr2": 2.5000000000000004,
-      "t": 1793443475499,
-      "validUntil": 1794048275499,
-      "status": "stop",
-      "alerted": true,
-      "patChk": true,
-      "pat": null,
-      "openedAt": 1793443475499,
-      "lastT": 1793462400000,
-      "R": -1,
-      "closedAt": 1793462400000,
-      "bg": -1
-    },
-    {
       "id": "ZEC|1793448010833",
       "sym": "ZEC",
       "src": "scan",
@@ -25357,7 +25330,7 @@
         }
       },
       "openedAt": 1797733845824,
-      "lastPx": 0.0000040176,
+      "lastPx": 0.000004017,
       "mfe": 0.623,
       "lastT": 1797818400000
     },
@@ -25779,6 +25752,55 @@
       "lastPx": 30.344,
       "mfe": 0.077,
       "lastT": 1797818400000
+    },
+    {
+      "id": "HYPE|1797823845142",
+      "sym": "HYPE",
+      "src": "scan",
+      "dir": 1,
+      "strength": "medium",
+      "mode": "now",
+      "entry": 67.486,
+      "zoneLo": 66.72101384372081,
+      "zoneHi": 67.486,
+      "stop": 64.41290969060455,
+      "tp1": 72.35,
+      "tp2": 74.45185714285715,
+      "rr1": 1.58277157854071,
+      "rr2": 2.2667271188094382,
+      "t": 1797823845142,
+      "validUntil": 1798428645142,
+      "status": "open",
+      "alerted": true,
+      "patChk": true,
+      "pat": null,
+      "bg": -1,
+      "m1": true,
+      "al": "3/3",
+      "sh": {
+        "2": {
+          "dir": 1,
+          "mode": "now",
+          "entry": 67.486,
+          "stop": 61.3398193812091,
+          "tp1": 72.35,
+          "tp2": 74.45185714285715,
+          "t": 1797823845142,
+          "validUntil": 1798428645142,
+          "status": "open"
+        },
+        "1.5": {
+          "dir": 1,
+          "mode": "now",
+          "entry": 67.486,
+          "stop": 62.87636453590682,
+          "tp1": 72.35,
+          "tp2": 74.45185714285715,
+          "t": 1797823845142,
+          "validUntil": 1798428645142,
+          "status": "open"
+        }
+      }
     }
   ],
   "outlooks": [
@@ -32161,8 +32183,8 @@
     },
     "HYPE": {
       "decision": "long",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-12-15T07:45:30.900Z"
+      "lastAlertedDecision": "long",
+      "lastAlert": "2026-12-21T03:30:45.142Z"
     },
     "INJ": {
       "decision": "short",
@@ -32948,15 +32970,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-21T03:00:48.537Z",
-    "universe": 32,
+    "t": "2026-12-21T03:30:45.142Z",
+    "universe": 28,
     "analyzed": 20,
     "signals": [
-      "EVAA (فروش)",
-      "NEAR (فروش)"
+      "NEAR (فروش)",
+      "HYPE (خرید)"
     ]
   },
-  "lastFull": "2026-12-21T03:00:48.537Z",
+  "lastFull": "2026-12-21T03:30:45.142Z",
   "lastDaily": "2026-12-20",
   "lastWeekly": "2026-12-14",
   "replay": {
@@ -39746,7 +39768,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 4238694,
+        "acct": 4610245,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40526,15 +40548,15 @@
           },
           "LINK": {
             "dir": 1,
-            "entry": 7.85608,
-            "szi": 5678.7,
-            "usd": 44748,
-            "maxUsd": 48619,
+            "entry": 7.85793,
+            "szi": 6252.9,
+            "usd": 48689,
+            "maxUsd": 48689,
             "lev": 10,
             "t": 1797615047172,
             "pre": false,
-            "adds": 11,
-            "down": 3,
+            "adds": 12,
+            "down": 4,
             "sl": null,
             "tp": null
           },
@@ -46462,7 +46484,7 @@
           }
         },
         "init": true,
-        "acct": 95360,
+        "acct": 105119,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
