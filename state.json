@@ -25466,7 +25466,7 @@
         }
       },
       "openedAt": 1797817537596,
-      "lastPx": 30.268,
+      "lastPx": 30.31,
       "mfe": 0.31,
       "lastT": 1797854400000
     },
@@ -25643,7 +25643,7 @@
         }
       },
       "openedAt": 1797825649966,
-      "lastPx": 78.88,
+      "lastPx": 78.85,
       "mfe": 0.345,
       "lastT": 1797854400000
     },
@@ -32302,7 +32302,7 @@
       "lastAlert": "2026-12-10T14:45:31.755Z"
     },
     "ARB": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-09T12:45:34.685Z"
     },
@@ -32357,7 +32357,7 @@
       "lastAlert": null
     },
     "DOGE": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-14T09:00:51.658Z"
     },
@@ -33070,18 +33070,19 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-21T13:00:54.680Z",
-    "universe": 32,
-    "analyzed": 19,
+    "t": "2026-12-21T13:15:35.489Z",
+    "universe": 30,
+    "analyzed": 20,
     "signals": [
-      "SKYAI (خرید)",
-      "EVAA (فروش)",
       "FET (فروش)",
       "NEAR (فروش)",
-      "STRK (خرید)"
+      "OKB (فروش)",
+      "STRK (خرید)",
+      "TRUMP (فروش)",
+      "VVV (خرید)"
     ]
   },
-  "lastFull": "2026-12-21T13:00:54.680Z",
+  "lastFull": "2026-12-21T13:15:35.489Z",
   "lastDaily": "2026-12-21",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40526,8 +40527,8 @@
           "BNB": {
             "dir": -1,
             "entry": 449.72,
-            "szi": 285.457,
-            "usd": 130237,
+            "szi": 248.269,
+            "usd": 109097,
             "maxUsd": 165279,
             "lev": 5,
             "t": 1797450332645,
@@ -41590,8 +41591,8 @@
           "USELESS": {
             "dir": -1,
             "entry": 0.125603,
-            "szi": 52137,
-            "usd": 6291,
+            "szi": 41882,
+            "usd": 5029,
             "maxUsd": 17417,
             "lev": 3,
             "t": 1797777042226,
@@ -45083,14 +45084,14 @@
           },
           "AZTEC": {
             "dir": -1,
-            "entry": 0.007653,
-            "szi": 490664,
-            "usd": 3742,
-            "maxUsd": 3742,
+            "entry": 0.007651,
+            "szi": 551880,
+            "usd": 4210,
+            "maxUsd": 4210,
             "lev": 3,
             "t": 1797852648968,
             "pre": false,
-            "adds": 4,
+            "adds": 5,
             "down": 1,
             "sl": null,
             "tp": null
@@ -45653,7 +45654,7 @@
           }
         },
         "init": true,
-        "acct": 89086,
+        "acct": 84562,
         "since": 1793566542138,
         "name": "T12",
         "ft": [
@@ -47130,7 +47131,7 @@
           }
         },
         "init": true,
-        "acct": 22699,
+        "acct": 21092,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
