@@ -33054,7 +33054,7 @@
       "lastAlert": null
     },
     "QQQG": {
-      "decision": "long",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
     },
@@ -33122,15 +33122,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-22T09:30:44.037Z",
-    "universe": 35,
+    "t": "2026-12-22T09:45:34.639Z",
+    "universe": 37,
     "analyzed": 19,
     "signals": [
       "ZEC (فروش)",
       "SUI (فروش)"
     ]
   },
-  "lastFull": "2026-12-22T09:30:44.037Z",
+  "lastFull": "2026-12-22T09:45:34.639Z",
   "lastDaily": "2026-12-22",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -39920,7 +39920,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 32737,
+        "acct": 252292,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40505,8 +40505,8 @@
           "BTC": {
             "dir": -1,
             "entry": 45562.5,
-            "szi": 86.1849,
-            "usd": 3928687,
+            "szi": 2.08591,
+            "usd": 94755,
             "maxUsd": 3928687,
             "lev": 20,
             "t": 1797929132217,
@@ -40546,14 +40546,14 @@
           },
           "SOL": {
             "dir": -1,
-            "entry": 57.9462,
-            "szi": 275117.8,
-            "usd": 15824226,
+            "entry": 57.8702,
+            "szi": 302926.6,
+            "usd": 17392228,
             "maxUsd": 23782265,
             "lev": 20,
             "t": 1793566542138,
             "pre": true,
-            "adds": 64,
+            "adds": 65,
             "down": 22,
             "sl": null,
             "tp": null
@@ -40743,8 +40743,8 @@
           "XRP": {
             "dir": -1,
             "entry": 0.7558,
-            "szi": 343408,
-            "usd": 253476,
+            "szi": 243365,
+            "usd": 181867,
             "maxUsd": 796201,
             "lev": 10,
             "t": 1797364851365,
@@ -41638,15 +41638,15 @@
           },
           "USELESS": {
             "dir": 1,
-            "entry": 0.113242,
-            "szi": 273598,
-            "usd": 30312,
-            "maxUsd": 30312,
+            "entry": 0.112498,
+            "szi": 316637,
+            "usd": 34520,
+            "maxUsd": 34520,
             "lev": 3,
             "t": 1797885936390,
             "pre": false,
-            "adds": 9,
-            "down": 5,
+            "adds": 10,
+            "down": 6,
             "sl": null,
             "tp": null
           },
@@ -44045,8 +44045,8 @@
           "ENS": {
             "dir": -1,
             "entry": 4.6868,
-            "szi": 9637.6,
-            "usd": 27323,
+            "szi": 8466.7,
+            "usd": 23988,
             "maxUsd": 77924,
             "lev": 5,
             "t": 1793566542138,
@@ -44575,16 +44575,16 @@
             "tp": null
           },
           "AIXBT": {
-            "dir": -1,
-            "entry": 0.010662,
-            "szi": 12539,
-            "usd": 133,
-            "maxUsd": 3502,
+            "dir": 1,
+            "entry": 0.00998,
+            "szi": 951,
+            "usd": 9,
+            "maxUsd": 9,
             "lev": 3,
-            "t": 1793566542138,
-            "pre": true,
-            "adds": 20,
-            "down": 4,
+            "t": 1797932734639,
+            "pre": false,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -46790,7 +46790,7 @@
           }
         },
         "init": true,
-        "acct": 3868997,
+        "acct": 2885999,
         "since": 1795515333112,
         "name": "T33",
         "ft": [
@@ -47607,24 +47607,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-        "c": "BTC",
-        "d": -1,
-        "e": 62295.6,
-        "x": 62009.5,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1795133733589,
-        "t1": 1795139129505,
-        "p": 0.389,
-        "imp": 0.068,
-        "lev": 20,
-        "adds": 2,
-        "down": 1,
-        "pre": false
-      },
       {
         "a": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
         "c": "SOL",
@@ -65606,6 +65588,24 @@
         "adds": 5,
         "down": 5,
         "pre": false
+      },
+      {
+        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+        "c": "AIXBT",
+        "d": -1,
+        "e": 0.010662,
+        "x": 0.00997,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1793566542138,
+        "t1": 1797932734639,
+        "p": 6.42,
+        "imp": 0.002,
+        "lev": 3,
+        "adds": 20,
+        "down": 4,
+        "pre": true
       }
     ],
     "disc": "2026-12-08T10:30:42.629Z",
