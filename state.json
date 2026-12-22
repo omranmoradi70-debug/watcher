@@ -25860,7 +25860,8 @@
           "tp2": 4.457999999999999,
           "t": 1797958855706,
           "validUntil": 1798563655706,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797958855706
         },
         "1.5": {
           "dir": -1,
@@ -25871,9 +25872,12 @@
           "tp2": 4.457999999999999,
           "t": 1797958855706,
           "validUntil": 1798563655706,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797958855706
         }
-      }
+      },
+      "openedAt": 1797958855706,
+      "lastPx": 4.817
     }
   ],
   "outlooks": [
@@ -32280,7 +32284,7 @@
       "lastAlert": "2026-12-20T04:00:49.425Z"
     },
     "XCRCL": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-11T04:30:40.194Z"
     },
@@ -32420,7 +32424,7 @@
       "lastAlert": "2026-12-21T04:00:49.966Z"
     },
     "TRX": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-11-25T18:45:32.150Z"
     },
@@ -33133,15 +33137,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-22T17:00:55.706Z",
-    "universe": 35,
-    "analyzed": 19,
+    "t": "2026-12-22T17:15:35.281Z",
+    "universe": 23,
+    "analyzed": 18,
     "signals": [
       "DOGE (فروش)",
-      "INJ (فروش)"
+      "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-22T17:00:55.706Z",
+  "lastFull": "2026-12-22T17:15:35.281Z",
   "lastDaily": "2026-12-22",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -39931,7 +39935,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 1058062,
+        "acct": 1854615,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40497,7 +40501,7 @@
           }
         },
         "init": true,
-        "acct": 14381733,
+        "acct": 17961937,
         "since": 1793566542138,
         "name": "T4",
         "ft": [],
@@ -40515,15 +40519,15 @@
         "pos": {
           "BTC": {
             "dir": 1,
-            "entry": 45309.1,
-            "szi": 192.78167,
-            "usd": 8739950,
-            "maxUsd": 8739950,
+            "entry": 45291.6,
+            "szi": 241.77754,
+            "usd": 10919641,
+            "maxUsd": 10919641,
             "lev": 20,
             "t": 1797948050885,
             "pre": false,
-            "adds": 2,
-            "down": 0,
+            "adds": 3,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -40544,8 +40548,8 @@
           "ATOM": {
             "dir": -1,
             "entry": 0.9124,
-            "szi": 859.52,
-            "usd": 782,
+            "szi": 429.67,
+            "usd": 391,
             "maxUsd": 782,
             "lev": 5,
             "t": 1797956501098,
@@ -40711,15 +40715,15 @@
           },
           "LINK": {
             "dir": 1,
-            "entry": 7.81007,
-            "szi": 7836.9,
-            "usd": 60123,
-            "maxUsd": 60123,
+            "entry": 7.78454,
+            "szi": 8681.3,
+            "usd": 65520,
+            "maxUsd": 65520,
             "lev": 10,
             "t": 1797615047172,
             "pre": false,
-            "adds": 14,
-            "down": 6,
+            "adds": 15,
+            "down": 7,
             "sl": null,
             "tp": null
           },
@@ -40754,8 +40758,8 @@
           "XRP": {
             "dir": -1,
             "entry": 0.740757,
-            "szi": 56490,
-            "usd": 41716,
+            "szi": 38828,
+            "usd": 28647,
             "maxUsd": 41716,
             "lev": 10,
             "t": 1797955268065,
@@ -43180,8 +43184,8 @@
           "ENA": {
             "dir": 1,
             "entry": 0.118793,
-            "szi": 578181,
-            "usd": 67404,
+            "szi": 509525,
+            "usd": 59299,
             "maxUsd": 77093,
             "lev": 10,
             "t": 1797914733683,
@@ -47154,7 +47158,7 @@
           }
         },
         "init": true,
-        "acct": 17388,
+        "acct": 16385,
         "since": 1795515333112,
         "name": "T39",
         "ft": [],
