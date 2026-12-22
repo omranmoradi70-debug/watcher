@@ -32329,7 +32329,7 @@
       "lastAlert": "2026-12-16T07:45:36.516Z"
     },
     "HYPE": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-21T03:30:45.142Z"
     },
@@ -33122,14 +33122,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-22T03:15:32.183Z",
+    "t": "2026-12-22T03:30:40.933Z",
     "universe": 34,
     "analyzed": 19,
-    "signals": [
-      "ZEC (فروش)"
-    ]
+    "signals": []
   },
-  "lastFull": "2026-12-22T03:15:32.183Z",
+  "lastFull": "2026-12-22T03:30:40.933Z",
   "lastDaily": "2026-12-21",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40503,15 +40501,15 @@
         "pos": {
           "BTC": {
             "dir": -1,
-            "entry": 45640.3,
-            "szi": 161.24455,
-            "usd": 7378389,
-            "maxUsd": 7378389,
+            "entry": 45641.6,
+            "szi": 177.58838,
+            "usd": 8115434,
+            "maxUsd": 8115434,
             "lev": 20,
             "t": 1797907542686,
             "pre": false,
-            "adds": 2,
-            "down": 1,
+            "adds": 3,
+            "down": 2,
             "sl": null,
             "tp": null
           },
@@ -41637,29 +41635,29 @@
           },
           "USELESS": {
             "dir": 1,
-            "entry": 0.115274,
-            "szi": 41801,
-            "usd": 4939,
-            "maxUsd": 5407,
+            "entry": 0.115902,
+            "szi": 62050,
+            "usd": 7220,
+            "maxUsd": 7220,
             "lev": 3,
             "t": 1797885936390,
             "pre": false,
-            "adds": 1,
+            "adds": 2,
             "down": 0,
             "sl": null,
             "tp": null
           },
           "AAVE": {
             "dir": -1,
-            "entry": 92.3245,
-            "szi": 177.17,
-            "usd": 16426,
+            "entry": 92.6124,
+            "szi": 227.78,
+            "usd": 21219,
             "maxUsd": 24998,
             "lev": 10,
             "t": 1797906643357,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -44086,8 +44084,8 @@
           "ONDO": {
             "dir": 1,
             "entry": 0.202641,
-            "szi": 860841,
-            "usd": 139887,
+            "szi": 773869,
+            "usd": 120801,
             "maxUsd": 194979,
             "lev": 10,
             "t": 1796922052378,
@@ -45023,14 +45021,14 @@
           },
           "MON": {
             "dir": -1,
-            "entry": 0.010635,
-            "szi": 47783461,
-            "usd": 358854,
+            "entry": 0.010346,
+            "szi": 52566873,
+            "usd": 395986,
             "maxUsd": 449761,
             "lev": 5,
             "t": 1793566542138,
             "pre": true,
-            "adds": 11,
+            "adds": 12,
             "down": 0,
             "sl": null,
             "tp": null
