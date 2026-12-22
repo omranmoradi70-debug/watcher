@@ -25130,7 +25130,7 @@
         }
       },
       "openedAt": 1797805839597,
-      "lastPx": 0.12147,
+      "lastPx": 0.12152,
       "mfe": 0.808,
       "lastT": 1797904800000
     },
@@ -25257,7 +25257,7 @@
         }
       },
       "openedAt": 1797817537596,
-      "lastPx": 30.118,
+      "lastPx": 30.16,
       "mfe": 0.31,
       "lastT": 1797904800000
     },
@@ -25436,7 +25436,7 @@
         }
       },
       "openedAt": 1797825649966,
-      "lastPx": 79.34,
+      "lastPx": 79.3,
       "mfe": 0.654,
       "lastT": 1797904800000
     },
@@ -32329,12 +32329,12 @@
       "lastAlert": "2026-12-16T07:45:36.516Z"
     },
     "HYPE": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-21T03:30:45.142Z"
     },
     "INJ": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-10T21:30:44.101Z"
     },
@@ -33092,6 +33092,11 @@
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "MSFTG": {
+      "decision": "wait",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -33117,15 +33122,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-22T03:00:52.863Z",
-    "universe": 26,
+    "t": "2026-12-22T03:15:32.183Z",
+    "universe": 34,
     "analyzed": 19,
     "signals": [
-      "ZEC (فروش)",
-      "SUI (فروش)"
+      "ZEC (فروش)"
     ]
   },
-  "lastFull": "2026-12-22T03:00:52.863Z",
+  "lastFull": "2026-12-22T03:15:32.183Z",
   "lastDaily": "2026-12-21",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40481,7 +40485,7 @@
           }
         },
         "init": true,
-        "acct": 14629564,
+        "acct": 13892402,
         "since": 1793566542138,
         "name": "T4",
         "ft": [],
@@ -40499,29 +40503,29 @@
         "pos": {
           "BTC": {
             "dir": -1,
-            "entry": 45512.9,
-            "szi": 29.49352,
-            "usd": 1340598,
-            "maxUsd": 1340598,
+            "entry": 45640.3,
+            "szi": 161.24455,
+            "usd": 7378389,
+            "maxUsd": 7378389,
             "lev": 20,
             "t": 1797907542686,
             "pre": false,
-            "adds": 1,
-            "down": 0,
+            "adds": 2,
+            "down": 1,
             "sl": null,
             "tp": null
           },
           "ETH": {
             "dir": -1,
-            "entry": 1500.52,
-            "szi": 12491.2582,
-            "usd": 18492558,
+            "entry": 1498.51,
+            "szi": 13932.9845,
+            "usd": 21073639,
             "maxUsd": 51632416,
             "lev": 15,
             "t": 1796471129139,
             "pre": false,
-            "adds": 107,
-            "down": 59,
+            "adds": 108,
+            "down": 60,
             "sl": null,
             "tp": null
           },
@@ -41130,8 +41134,8 @@
           "GRASS": {
             "dir": 1,
             "entry": 0.30443,
-            "szi": 90766.6,
-            "usd": 26836,
+            "szi": 80892,
+            "usd": 24720,
             "maxUsd": 58161,
             "lev": 3,
             "t": 1797197440235,
@@ -41910,8 +41914,8 @@
           "HYPE": {
             "dir": 1,
             "entry": 66.0874,
-            "szi": 17190.97,
-            "usd": 1117055,
+            "szi": 15310.46,
+            "usd": 1002299,
             "maxUsd": 2235270,
             "lev": 5,
             "t": 1797715861238,
@@ -45370,8 +45374,8 @@
           "ICP": {
             "dir": 1,
             "entry": 1.42179,
-            "szi": 746.4,
-            "usd": 1067,
+            "szi": 641.4,
+            "usd": 925,
             "maxUsd": 34862,
             "lev": 5,
             "t": 1797398134837,
@@ -45669,7 +45673,7 @@
           }
         },
         "init": true,
-        "acct": 3575837,
+        "acct": 3785723,
         "since": 1793566542138,
         "name": "T11",
         "ft": [
@@ -46669,7 +46673,7 @@
           }
         },
         "init": true,
-        "acct": 12261492,
+        "acct": 11477383,
         "since": 1795515333112,
         "name": "T32",
         "ft": [],
@@ -47134,7 +47138,7 @@
           }
         },
         "init": true,
-        "acct": 2221101,
+        "acct": 2107807,
         "since": 1795515333112,
         "name": "T38",
         "ft": [],
