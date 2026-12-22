@@ -25066,7 +25066,7 @@
         }
       },
       "openedAt": 1797805839597,
-      "lastPx": 0.11959,
+      "lastPx": 0.11962,
       "mfe": 0.808,
       "lastT": 1797912000000
     },
@@ -25193,7 +25193,7 @@
         }
       },
       "openedAt": 1797817537596,
-      "lastPx": 29.43,
+      "lastPx": 29.423,
       "mfe": 0.31,
       "lastT": 1797912000000
     },
@@ -25742,7 +25742,7 @@
         }
       },
       "openedAt": 1797886854746,
-      "lastPx": 0.04794,
+      "lastPx": 0.04795,
       "lastT": 1797912000000,
       "mfe": 0.124
     },
@@ -32233,7 +32233,7 @@
       "lastAlert": "2026-10-19T00:58:27.800Z"
     },
     "XSOXL": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-15T04:45:33.355Z"
     },
@@ -33111,14 +33111,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-22T05:00:50.379Z",
-    "universe": 33,
+    "t": "2026-12-22T05:15:54.088Z",
+    "universe": 26,
     "analyzed": 19,
     "signals": [
       "SUI (فروش)"
     ]
   },
-  "lastFull": "2026-12-22T05:00:50.379Z",
+  "lastFull": "2026-12-22T05:15:54.088Z",
   "lastDaily": "2026-12-22",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -39908,7 +39908,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 68,
+        "acct": 214,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40520,15 +40520,15 @@
           },
           "ATOM": {
             "dir": -1,
-            "entry": 0.896,
-            "szi": 5918.63,
-            "usd": 5283,
-            "maxUsd": 5283,
+            "entry": 0.8976,
+            "szi": 6959.25,
+            "usd": 6255,
+            "maxUsd": 6255,
             "lev": 5,
             "t": 1797881443816,
             "pre": false,
-            "adds": 5,
-            "down": 3,
+            "adds": 6,
+            "down": 4,
             "sl": null,
             "tp": null
           },
@@ -40745,8 +40745,8 @@
           "BCH": {
             "dir": -1,
             "entry": 183.545,
-            "szi": 609.876,
-            "usd": 113132,
+            "szi": 539.766,
+            "usd": 97573,
             "maxUsd": 212922,
             "lev": 10,
             "t": 1794928532198,
@@ -43170,14 +43170,14 @@
           },
           "ENA": {
             "dir": 1,
-            "entry": 0.11976,
-            "szi": 73164,
-            "usd": 8774,
-            "maxUsd": 8774,
+            "entry": 0.119014,
+            "szi": 368222,
+            "usd": 43984,
+            "maxUsd": 43984,
             "lev": 10,
             "t": 1797914733683,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -43360,14 +43360,14 @@
           },
           "APE": {
             "dir": -1,
-            "entry": 0.04923,
-            "szi": 87462.8,
-            "usd": 4288,
-            "maxUsd": 4288,
+            "entry": 0.04918,
+            "szi": 96484.3,
+            "usd": 4687,
+            "maxUsd": 4687,
             "lev": 5,
             "t": 1797857137355,
             "pre": false,
-            "adds": 6,
+            "adds": 7,
             "down": 1,
             "sl": null,
             "tp": null
@@ -44788,15 +44788,15 @@
           },
           "INIT": {
             "dir": 1,
-            "entry": 0.231843,
-            "szi": 244699,
-            "usd": 51699,
+            "entry": 0.221312,
+            "szi": 272861,
+            "usd": 38962,
             "maxUsd": 240591,
             "lev": 3,
             "t": 1796614237154,
             "pre": false,
-            "adds": 37,
-            "down": 9,
+            "adds": 38,
+            "down": 10,
             "sl": null,
             "tp": null
           },
