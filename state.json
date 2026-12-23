@@ -25734,7 +25734,7 @@
         }
       },
       "openedAt": 1798007444062,
-      "lastPx": 163.09,
+      "lastPx": 163.1,
       "mfe": 0.228,
       "lastT": 1798020000000
     },
@@ -32696,8 +32696,8 @@
       "lastAlert": "2026-11-23T01:45:31.561Z"
     },
     "WLFI": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-15T02:00:49.270Z"
     },
     "MON": {
@@ -33164,15 +33164,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-23T11:15:34.670Z",
-    "universe": 38,
-    "analyzed": 19,
+    "t": "2026-12-23T11:30:43.246Z",
+    "universe": 37,
+    "analyzed": 20,
     "signals": [
       "STRK (خرید)",
-      "HYPE (خرید)"
+      "XGOOGL (خرید)"
     ]
   },
-  "lastFull": "2026-12-23T11:15:34.670Z",
+  "lastFull": "2026-12-23T11:30:43.246Z",
   "lastDaily": "2026-12-23",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40444,14 +40444,14 @@
           },
           "ZEC": {
             "dir": -1,
-            "entry": 712.4549,
-            "szi": 929.98,
-            "usd": 661718,
-            "maxUsd": 661718,
+            "entry": 712.1081,
+            "szi": 1066.51,
+            "usd": 753159,
+            "maxUsd": 753159,
             "lev": 5,
             "t": 1798020069880,
             "pre": false,
-            "adds": 5,
+            "adds": 6,
             "down": 1,
             "sl": null,
             "tp": null
@@ -41913,8 +41913,8 @@
           "ETH": {
             "dir": -1,
             "entry": 1530.56,
-            "szi": 91.4652,
-            "usd": 139576,
+            "szi": 71.4652,
+            "usd": 108169,
             "maxUsd": 4671513,
             "lev": 20,
             "t": 1797639347509,
@@ -45316,8 +45316,8 @@
           "MOODENG": {
             "dir": 1,
             "entry": 0.023043,
-            "szi": 16288,
-            "usd": 386,
+            "szi": 13117,
+            "usd": 309,
             "maxUsd": 3379,
             "lev": 3,
             "t": 1795622449462,
@@ -46470,7 +46470,7 @@
           }
         },
         "init": true,
-        "acct": 46138,
+        "acct": 48634,
         "since": 1793566542138,
         "name": "T28",
         "ft": [
@@ -46596,7 +46596,7 @@
           }
         },
         "init": true,
-        "acct": 189746,
+        "acct": 202222,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
@@ -47093,15 +47093,15 @@
           },
           "XMR": {
             "dir": -1,
-            "entry": 340.819,
-            "szi": 13391.841,
-            "usd": 4745667,
-            "maxUsd": 4745667,
+            "entry": 342.415,
+            "szi": 14733.989,
+            "usd": 5192346,
+            "maxUsd": 5192346,
             "lev": 5,
             "t": 1796985044171,
             "pre": false,
-            "adds": 22,
-            "down": 9,
+            "adds": 23,
+            "down": 10,
             "sl": null,
             "tp": null
           }
@@ -47259,21 +47259,21 @@
         "pos": {
           "HYPE": {
             "dir": -1,
-            "entry": 66.5797,
-            "szi": 71290.32,
-            "usd": 4752926,
-            "maxUsd": 4752926,
+            "entry": 66.5914,
+            "szi": 85000,
+            "usd": 5635670,
+            "maxUsd": 5635670,
             "lev": 10,
             "t": 1798022733344,
             "pre": false,
-            "adds": 2,
+            "adds": 3,
             "down": 2,
             "sl": null,
             "tp": null
           }
         },
         "init": true,
-        "acct": 474508,
+        "acct": 568897,
         "since": 1795515333112,
         "name": "T41",
         "ft": [
