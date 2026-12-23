@@ -25558,7 +25558,7 @@
         }
       },
       "openedAt": 1797998446812,
-      "lastPx": 90.94,
+      "lastPx": 90.9,
       "lastT": 1798020000000
     },
     {
@@ -25849,7 +25849,7 @@
         }
       },
       "openedAt": 1798011932526,
-      "lastPx": 2.206,
+      "lastPx": 2.2053,
       "mfe": 0.378,
       "lastT": 1798020000000
     },
@@ -32416,7 +32416,7 @@
       "lastAlert": "2026-12-15T09:15:41.204Z"
     },
     "PUMP": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-23T06:30:44.062Z"
     },
@@ -33164,16 +33164,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-23T11:01:10.275Z",
-    "universe": 36,
-    "analyzed": 20,
+    "t": "2026-12-23T11:15:34.670Z",
+    "universe": 38,
+    "analyzed": 19,
     "signals": [
       "STRK (خرید)",
-      "XGOOGL (خرید)",
       "HYPE (خرید)"
     ]
   },
-  "lastFull": "2026-12-23T11:01:10.275Z",
+  "lastFull": "2026-12-23T11:15:34.670Z",
   "lastDaily": "2026-12-23",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40445,14 +40444,14 @@
           },
           "ZEC": {
             "dir": -1,
-            "entry": 712.4329,
-            "szi": 719.22,
-            "usd": 512135,
-            "maxUsd": 512135,
+            "entry": 712.4549,
+            "szi": 929.98,
+            "usd": 661718,
+            "maxUsd": 661718,
             "lev": 5,
             "t": 1798020069880,
             "pre": false,
-            "adds": 4,
+            "adds": 5,
             "down": 1,
             "sl": null,
             "tp": null
@@ -43224,8 +43223,8 @@
           "ENA": {
             "dir": -1,
             "entry": 0.123565,
-            "szi": 111126,
-            "usd": 13340,
+            "szi": 81216,
+            "usd": 9745,
             "maxUsd": 56386,
             "lev": 10,
             "t": 1797975041565,
@@ -47260,21 +47259,21 @@
         "pos": {
           "HYPE": {
             "dir": -1,
-            "entry": 66.5551,
-            "szi": 47213.11,
-            "usd": 3148878,
-            "maxUsd": 3148878,
+            "entry": 66.5797,
+            "szi": 71290.32,
+            "usd": 4752926,
+            "maxUsd": 4752926,
             "lev": 10,
             "t": 1798022733344,
             "pre": false,
-            "adds": 1,
-            "down": 1,
+            "adds": 2,
+            "down": 2,
             "sl": null,
             "tp": null
           }
         },
         "init": true,
-        "acct": 315199,
+        "acct": 474508,
         "since": 1795515333112,
         "name": "T41",
         "ft": [
