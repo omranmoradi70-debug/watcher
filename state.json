@@ -32384,7 +32384,7 @@
       "lastAlert": null
     },
     "ADA": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-16T07:45:36.516Z"
     },
@@ -33187,14 +33187,16 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-23T22:30:42.867Z",
-    "universe": 31,
-    "analyzed": 20,
+    "t": "2026-12-23T22:45:33.262Z",
+    "universe": 39,
+    "analyzed": 19,
     "signals": [
+      "SKYAI (خرید)",
+      "FF (فروش)",
       "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-23T22:30:42.867Z",
+  "lastFull": "2026-12-23T22:45:33.262Z",
   "lastDaily": "2026-12-23",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -39984,7 +39986,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 1131,
+        "acct": 54107,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40666,14 +40668,14 @@
           },
           "ARB": {
             "dir": 1,
-            "entry": 0.105,
-            "szi": 347149.7,
-            "usd": 37711,
+            "entry": 0.10552,
+            "szi": 388836.5,
+            "usd": 41963,
             "maxUsd": 337782,
             "lev": 10,
             "t": 1796775327623,
             "pre": false,
-            "adds": 33,
+            "adds": 34,
             "down": 24,
             "sl": null,
             "tp": null
@@ -40960,14 +40962,14 @@
           },
           "NEAR": {
             "dir": 1,
-            "entry": 2.19881,
-            "szi": 19793.1,
-            "usd": 43953,
-            "maxUsd": 43953,
+            "entry": 2.20517,
+            "szi": 30318.9,
+            "usd": 67032,
+            "maxUsd": 67032,
             "lev": 10,
             "t": 1798061443686,
             "pre": false,
-            "adds": 3,
+            "adds": 4,
             "down": 1,
             "sl": null,
             "tp": null
@@ -41044,15 +41046,15 @@
           },
           "STRK": {
             "dir": -1,
-            "entry": 0.05426,
-            "szi": 2223896.9,
-            "usd": 125517,
+            "entry": 0.0544,
+            "szi": 2465631.3,
+            "usd": 137163,
             "maxUsd": 326422,
             "lev": 3,
             "t": 1797614142829,
             "pre": false,
-            "adds": 36,
-            "down": 29,
+            "adds": 37,
+            "down": 30,
             "sl": null,
             "tp": null
           },
@@ -47099,7 +47101,7 @@
           }
         },
         "init": true,
-        "acct": 1352009,
+        "acct": 1457576,
         "since": 1795515333112,
         "name": "T38",
         "ft": [],
@@ -47532,7 +47534,7 @@
           }
         },
         "init": true,
-        "acct": 30334,
+        "acct": 33034,
         "since": 1795515333112,
         "name": "T46",
         "ft": [
