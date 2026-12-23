@@ -25700,7 +25700,7 @@
           "lastT": 1797994800000
         }
       },
-      "lastPx": 0.1542,
+      "lastPx": 0.15417,
       "lastT": 1797994800000
     },
     {
@@ -25867,7 +25867,8 @@
           "validUntil": 1798603246812,
           "status": "pending"
         }
-      }
+      },
+      "lastPx": 0.12813
     },
     {
       "id": "AAVE|1797998446812",
@@ -25903,7 +25904,8 @@
           "tp2": 83.11500000000001,
           "t": 1797998446812,
           "validUntil": 1798603246812,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797998446812
         },
         "1.5": {
           "dir": -1,
@@ -25914,9 +25916,12 @@
           "tp2": 83.11500000000001,
           "t": 1797998446812,
           "validUntil": 1798603246812,
-          "status": "open"
+          "status": "open",
+          "openedAt": 1797998446812
         }
-      }
+      },
+      "openedAt": 1797998446812,
+      "lastPx": 89.82
     }
   ],
   "outlooks": [
@@ -32393,7 +32398,7 @@
       "lastAlert": "2026-10-24T02:25:39.147Z"
     },
     "LTC": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-10T14:45:31.755Z"
     },
@@ -32563,7 +32568,7 @@
       "lastAlert": "2026-11-16T05:15:28.968Z"
     },
     "BCH": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-10T16:00:56.021Z"
     },
@@ -32728,7 +32733,7 @@
       "lastAlert": "2026-11-05T05:29:37.942Z"
     },
     "XNVDA": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-11T01:00:45.282Z"
     },
@@ -33176,16 +33181,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-23T04:00:46.812Z",
-    "universe": 40,
+    "t": "2026-12-23T04:15:31.553Z",
+    "universe": 37,
     "analyzed": 20,
     "signals": [
-      "SKYAI (خرید)",
-      "STRK (خرید)",
-      "AAVE (فروش)"
+      "ALGO (خرید)",
+      "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-23T04:00:46.812Z",
+  "lastFull": "2026-12-23T04:15:31.553Z",
   "lastDaily": "2026-12-22",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -39975,7 +39979,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 133904,
+        "acct": 100853,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40574,8 +40578,8 @@
           "ETH": {
             "dir": -1,
             "entry": 1518.88,
-            "szi": 4468.3086,
-            "usd": 6771275,
+            "szi": 4013.464,
+            "usd": 6078793,
             "maxUsd": 51632416,
             "lev": 15,
             "t": 1796471129139,
@@ -41344,8 +41348,8 @@
           "MORPHO": {
             "dir": 1,
             "entry": 1.64394,
-            "szi": 33601.6,
-            "usd": 51884,
+            "szi": 29763.1,
+            "usd": 45386,
             "maxUsd": 196115,
             "lev": 5,
             "t": 1796931041725,
@@ -41595,14 +41599,14 @@
           },
           "ZEC": {
             "dir": -1,
-            "entry": 722.4928,
-            "szi": 1718.79,
-            "usd": 1235965,
-            "maxUsd": 1235965,
+            "entry": 722.7025,
+            "szi": 2318.89,
+            "usd": 1671641,
+            "maxUsd": 1671641,
             "lev": 5,
             "t": 1797994847956,
             "pre": false,
-            "adds": 3,
+            "adds": 4,
             "down": 0,
             "sl": null,
             "tp": null
@@ -44026,15 +44030,15 @@
           },
           "GALA": {
             "dir": 1,
-            "entry": 0.000942,
-            "szi": 100056308,
-            "usd": 79845,
-            "maxUsd": 79845,
+            "entry": 0.000923,
+            "szi": 113301935,
+            "usd": 91435,
+            "maxUsd": 91435,
             "lev": 3,
             "t": 1796972444731,
             "pre": false,
-            "adds": 30,
-            "down": 25,
+            "adds": 31,
+            "down": 26,
             "sl": null,
             "tp": null
           },
