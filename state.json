@@ -25083,7 +25083,7 @@
           "lastT": 1798092000000
         }
       },
-      "lastPx": 0.16553,
+      "lastPx": 0.1655,
       "lastT": 1798092000000
     },
     {
@@ -25202,7 +25202,7 @@
         }
       },
       "openedAt": 1797988544354,
-      "lastPx": 0.10901,
+      "lastPx": 0.109,
       "mfe": 0.076,
       "lastT": 1798092000000
     },
@@ -25439,7 +25439,7 @@
         }
       },
       "openedAt": 1798005648893,
-      "lastPx": 0.5724,
+      "lastPx": 0.5722,
       "mfe": 0.394,
       "lastT": 1798092000000
     },
@@ -32349,7 +32349,7 @@
       "lastAlert": "2026-12-15T09:30:44.786Z"
     },
     "LIT": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-23T07:45:32.526Z"
     },
@@ -32454,7 +32454,7 @@
       "lastAlert": null
     },
     "AVAX": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-11-14T08:07:07.258Z"
     },
@@ -33197,14 +33197,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-24T07:15:34.414Z",
-    "universe": 35,
+    "t": "2026-12-24T07:30:44.075Z",
+    "universe": 36,
     "analyzed": 19,
     "signals": [
-      "ONDO (فروش)"
+      "ONDO (فروش)",
+      "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-24T07:15:34.414Z",
+  "lastFull": "2026-12-24T07:30:44.075Z",
   "lastDaily": "2026-12-24",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -39994,7 +39995,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 3634,
+        "acct": 5304,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -44871,8 +44872,8 @@
           "INIT": {
             "dir": 1,
             "entry": 0.20049,
-            "szi": 82324,
-            "usd": 16219,
+            "szi": 46049,
+            "usd": 9081,
             "maxUsd": 240591,
             "lev": 3,
             "t": 1796614237154,
@@ -47095,7 +47096,7 @@
           }
         },
         "init": true,
-        "acct": 1422271,
+        "acct": 1344243,
         "since": 1795515333112,
         "name": "T38",
         "ft": [],
