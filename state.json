@@ -25145,7 +25145,7 @@
           "lastT": 1798074000000
         }
       },
-      "lastPx": 0.1627,
+      "lastPx": 0.16257,
       "lastT": 1798074000000
     },
     {
@@ -32375,7 +32375,7 @@
       "lastAlert": "2026-12-23T00:00:52.997Z"
     },
     "PEPE": {
-      "decision": "wait",
+      "decision": "long",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-20T02:30:45.824Z"
     },
@@ -33193,14 +33193,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-24T02:30:41.580Z",
-    "universe": 36,
-    "analyzed": 19,
+    "t": "2026-12-24T02:45:43.958Z",
+    "universe": 29,
+    "analyzed": 20,
     "signals": [
-      "ONDO (فروش)"
+      "ONDO (فروش)",
+      "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-24T02:30:41.580Z",
+  "lastFull": "2026-12-24T02:45:43.958Z",
   "lastDaily": "2026-12-23",
   "lastWeekly": "2026-12-21",
   "replay": {
