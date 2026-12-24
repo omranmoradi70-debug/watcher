@@ -25501,7 +25501,7 @@
         }
       },
       "openedAt": 1798005648893,
-      "lastPx": 0.5735,
+      "lastPx": 0.5734,
       "mfe": 0.394,
       "lastT": 1798066800000
     },
@@ -33157,6 +33157,11 @@
       "decision": "long",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "AMDG": {
+      "decision": "long",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -33182,15 +33187,17 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-24T00:30:42.422Z",
-    "universe": 30,
-    "analyzed": 20,
+    "t": "2026-12-24T00:45:31.112Z",
+    "universe": 36,
+    "analyzed": 19,
     "signals": [
       "ONDO (فروش)",
-      "STRK (خرید)"
+      "DGAI (فروش)",
+      "STRK (خرید)",
+      "FF (فروش)"
     ]
   },
-  "lastFull": "2026-12-24T00:30:42.422Z",
+  "lastFull": "2026-12-24T00:45:31.112Z",
   "lastDaily": "2026-12-23",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -39980,7 +39987,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 2478,
+        "acct": 9201,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40071,8 +40078,8 @@
           "ETH": {
             "dir": -1,
             "entry": 1473.98,
-            "szi": 5081.4192,
-            "usd": 7582494,
+            "szi": 4563.5575,
+            "usd": 6967640,
             "maxUsd": 43844509,
             "lev": 25,
             "t": 1795750237783,
@@ -40463,8 +40470,8 @@
           "ZEC": {
             "dir": -1,
             "entry": 720.353,
-            "szi": 2015.76,
-            "usd": 1429859,
+            "szi": 1685.75,
+            "usd": 1192887,
             "maxUsd": 3995930,
             "lev": 5,
             "t": 1798020069880,
@@ -40802,15 +40809,15 @@
           },
           "XRP": {
             "dir": -1,
-            "entry": 0.769746,
-            "szi": 563916,
-            "usd": 438010,
+            "entry": 0.771253,
+            "szi": 627827,
+            "usd": 485342,
             "maxUsd": 717764,
             "lev": 10,
             "t": 1797962452708,
             "pre": false,
-            "adds": 22,
-            "down": 18,
+            "adds": 23,
+            "down": 19,
             "sl": null,
             "tp": null
           },
@@ -41236,15 +41243,15 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 67.524,
-            "szi": 44719.98,
-            "usd": 3060144,
+            "entry": 67.6594,
+            "szi": 49626.06,
+            "usd": 3385887,
             "maxUsd": 9839516,
             "lev": 3,
             "t": 1797810333580,
             "pre": false,
-            "adds": 16,
-            "down": 12,
+            "adds": 17,
+            "down": 13,
             "sl": null,
             "tp": null
           },
