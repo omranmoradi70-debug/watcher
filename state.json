@@ -32468,7 +32468,7 @@
       "lastAlert": "2026-12-03T20:00:48.676Z"
     },
     "SUI": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-23T06:00:48.893Z"
     },
@@ -33241,14 +33241,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-24T21:01:00.114Z",
+    "t": "2026-12-24T21:15:32.407Z",
     "universe": 36,
     "analyzed": 20,
     "signals": [
       "AGT (خرید)"
     ]
   },
-  "lastFull": "2026-12-24T21:01:00.114Z",
+  "lastFull": "2026-12-24T21:15:32.407Z",
   "lastDaily": "2026-12-24",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40548,15 +40548,15 @@
           },
           "LIT": {
             "dir": 1,
-            "entry": 2.495741,
-            "szi": 475049,
-            "usd": 1186910,
-            "maxUsd": 1186910,
+            "entry": 2.490593,
+            "szi": 522668,
+            "usd": 1268829,
+            "maxUsd": 1268829,
             "lev": 5,
             "t": 1795536930020,
             "pre": false,
-            "adds": 31,
-            "down": 12,
+            "adds": 32,
+            "down": 13,
             "sl": null,
             "tp": null
           },
@@ -40861,8 +40861,8 @@
           "XRP": {
             "dir": 1,
             "entry": 0.793019,
-            "szi": 25460,
-            "usd": 20348,
+            "szi": 6205,
+            "usd": 4955,
             "maxUsd": 143626,
             "lev": 10,
             "t": 1798143332634,
@@ -41126,14 +41126,14 @@
           },
           "kFLOKI": {
             "dir": -1,
-            "entry": 0.015279,
-            "szi": 2847761,
-            "usd": 43511,
-            "maxUsd": 43511,
+            "entry": 0.015265,
+            "szi": 4354073,
+            "usd": 66395,
+            "maxUsd": 66395,
             "lev": 5,
             "t": 1798139731618,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -47244,7 +47244,7 @@
           }
         },
         "init": true,
-        "acct": 450199,
+        "acct": 427642,
         "since": 1795515333112,
         "name": "T40",
         "ft": [],
