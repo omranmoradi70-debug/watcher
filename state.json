@@ -25154,7 +25154,7 @@
         }
       },
       "openedAt": 1797988544354,
-      "lastPx": 0.11102,
+      "lastPx": 0.11103,
       "mfe": 0.842,
       "lastT": 1798167600000
     },
@@ -25974,86 +25974,6 @@
     }
   ],
   "outlooks": [
-    {
-      "id": "BTC|day|2026-10-18",
-      "sym": "BTC",
-      "hz": "day",
-      "bias": "flat",
-      "strength": null,
-      "price": 81800.9,
-      "t": 1792298999694,
-      "due": 1792385399694,
-      "s1": 81032.8,
-      "r1": 82270.74285714285,
-      "done": true,
-      "price1": 82746.8,
-      "movePct": 1.16,
-      "correct": false
-    },
-    {
-      "id": "ETH|day|2026-10-18",
-      "sym": "ETH",
-      "hz": "day",
-      "bias": "flat",
-      "strength": null,
-      "price": 2418.1,
-      "t": 1792298999694,
-      "due": 1792385399694,
-      "s1": 2395.711333333333,
-      "r1": 2436.9949999999994,
-      "done": true,
-      "price1": 2431.44,
-      "movePct": 0.55,
-      "correct": true
-    },
-    {
-      "id": "SOL|day|2026-10-18",
-      "sym": "SOL",
-      "hz": "day",
-      "bias": "flat",
-      "strength": null,
-      "price": 103.97,
-      "t": 1792298999694,
-      "due": 1792385399694,
-      "s1": 101.95,
-      "r1": 105.65900000000002,
-      "done": true,
-      "price1": 105.7,
-      "movePct": 1.66,
-      "correct": false
-    },
-    {
-      "id": "BNB|day|2026-10-18",
-      "sym": "BNB",
-      "hz": "day",
-      "bias": "flat",
-      "strength": null,
-      "price": 720.4,
-      "t": 1792298999694,
-      "due": 1792385399694,
-      "s1": 717.75,
-      "r1": 722.85,
-      "done": true,
-      "price1": 727.7,
-      "movePct": 1.01,
-      "correct": false
-    },
-    {
-      "id": "XRP|day|2026-10-18",
-      "sym": "XRP",
-      "hz": "day",
-      "bias": "down",
-      "strength": "medium",
-      "price": 1.2967,
-      "t": 1792298999694,
-      "due": 1792385399694,
-      "s1": 1.2945875,
-      "r1": 1.3149000000000002,
-      "done": true,
-      "price1": 1.313,
-      "movePct": 1.26,
-      "correct": false
-    },
     {
       "id": "BTC|day|2026-10-19",
       "sym": "BTC",
@@ -32275,7 +32195,10 @@
       "due": 1798173041746,
       "s1": 46497.2,
       "r1": 47461.6,
-      "done": false
+      "done": true,
+      "price1": 49336.9,
+      "movePct": 4.48,
+      "correct": false
     },
     {
       "id": "ETH|day|2026-12-24",
@@ -32288,7 +32211,10 @@
       "due": 1798173041746,
       "s1": 1516.85,
       "r1": 1536.5633333333335,
-      "done": false
+      "done": true,
+      "price1": 1566.13,
+      "movePct": 2.18,
+      "correct": false
     },
     {
       "id": "SOL|day|2026-12-24",
@@ -32301,7 +32227,10 @@
       "due": 1798173041746,
       "s1": 58.4725,
       "r1": 60.11,
-      "done": false
+      "done": true,
+      "price1": 61.52,
+      "movePct": 3.94,
+      "correct": false
     },
     {
       "id": "BNB|day|2026-12-24",
@@ -32314,7 +32243,10 @@
       "due": 1798173041746,
       "s1": 446.60999999999996,
       "r1": 458.82,
-      "done": false
+      "done": true,
+      "price1": 464.91,
+      "movePct": 2.39,
+      "correct": false
     },
     {
       "id": "XRP|day|2026-12-24",
@@ -32327,6 +32259,74 @@
       "due": 1798173041746,
       "s1": 0.7778,
       "r1": 0.7922250000000001,
+      "done": true,
+      "price1": 0.8127,
+      "movePct": 3.81,
+      "correct": false
+    },
+    {
+      "id": "BTC|day|2026-12-25",
+      "sym": "BTC",
+      "hz": "day",
+      "bias": "flat",
+      "strength": null,
+      "price": 49336.9,
+      "t": 1798173042132,
+      "due": 1798259442132,
+      "s1": 48497.525,
+      "r1": 49599.9,
+      "done": false
+    },
+    {
+      "id": "ETH|day|2026-12-25",
+      "sym": "ETH",
+      "hz": "day",
+      "bias": "flat",
+      "strength": null,
+      "price": 1566.13,
+      "t": 1798173042132,
+      "due": 1798259442132,
+      "s1": 1536.5633333333335,
+      "r1": 1597.458888888889,
+      "done": false
+    },
+    {
+      "id": "SOL|day|2026-12-25",
+      "sym": "SOL",
+      "hz": "day",
+      "bias": "up",
+      "strength": "weak",
+      "price": 61.52,
+      "t": 1798173042132,
+      "due": 1798259442132,
+      "s1": 61.14000000000001,
+      "r1": 62.71666666666666,
+      "done": false
+    },
+    {
+      "id": "BNB|day|2026-12-25",
+      "sym": "BNB",
+      "hz": "day",
+      "bias": "flat",
+      "strength": null,
+      "price": 464.91,
+      "t": 1798173042132,
+      "due": 1798259442132,
+      "s1": 458.82,
+      "r1": 467.86,
+      "done": false
+    },
+    {
+      "id": "XRP|day|2026-12-25",
+      "sym": "XRP",
+      "hz": "day",
+      "bias": "flat",
+      "strength": null,
+      "price": 0.8127,
+      "t": 1798173042132,
+      "due": 1798259442132,
+      "s1": 0.8029999999999999,
+      "r1": 0.8161,
       "done": false
     }
   ],
@@ -33240,18 +33240,17 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-25T04:15:35.536Z",
+    "t": "2026-12-25T04:30:42.132Z",
     "universe": 33,
     "analyzed": 20,
     "signals": [
       "AGT (خرید)",
       "HYPE (خرید)",
-      "VVV (خرید)",
-      "ONDO (فروش)"
+      "VVV (خرید)"
     ]
   },
-  "lastFull": "2026-12-25T04:15:35.536Z",
-  "lastDaily": "2026-12-24",
+  "lastFull": "2026-12-25T04:30:42.132Z",
+  "lastDaily": "2026-12-25",
   "lastWeekly": "2026-12-21",
   "replay": {
     "t": "2026-12-12T09:45:28.692Z",
@@ -40040,7 +40039,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 7227,
+        "acct": 12539,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40522,15 +40521,15 @@
           },
           "ZEC": {
             "dir": -1,
-            "entry": 805.3274,
-            "szi": 1461.68,
-            "usd": 1182134,
-            "maxUsd": 1182134,
+            "entry": 806.0989,
+            "szi": 1637.41,
+            "usd": 1334244,
+            "maxUsd": 1334244,
             "lev": 5,
             "t": 1798152336838,
             "pre": false,
-            "adds": 5,
-            "down": 4,
+            "adds": 6,
+            "down": 5,
             "sl": null,
             "tp": null
           },
@@ -43615,8 +43614,8 @@
           "STX": {
             "dir": 1,
             "entry": 0.26768,
-            "szi": 43036.8,
-            "usd": 8024,
+            "szi": 37918.8,
+            "usd": 7079,
             "maxUsd": 22435,
             "lev": 5,
             "t": 1794214658748,
@@ -45616,14 +45615,14 @@
           },
           "XTEN": {
             "dir": -1,
-            "entry": 0.183935,
-            "szi": 19717,
-            "usd": 3568,
-            "maxUsd": 3568,
+            "entry": 0.18314,
+            "szi": 22640,
+            "usd": 4018,
+            "maxUsd": 4018,
             "lev": 3,
             "t": 1797975931811,
             "pre": false,
-            "adds": 19,
+            "adds": 20,
             "down": 14,
             "sl": null,
             "tp": null
