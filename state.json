@@ -40057,7 +40057,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 15303,
+        "acct": 11380,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -44989,14 +44989,14 @@
           },
           "PROVE": {
             "dir": -1,
-            "entry": 0.105045,
-            "szi": 34384,
-            "usd": 3481,
-            "maxUsd": 3481,
+            "entry": 0.104695,
+            "szi": 37940,
+            "usd": 3851,
+            "maxUsd": 3851,
             "lev": 3,
             "t": 1797829255067,
             "pre": false,
-            "adds": 7,
+            "adds": 8,
             "down": 1,
             "sl": null,
             "tp": null
@@ -47591,7 +47591,7 @@
           }
         },
         "init": true,
-        "acct": 51952,
+        "acct": 49109,
         "since": 1795515333112,
         "name": "T46",
         "ft": [
