@@ -32951,8 +32951,8 @@
       "lastAlert": "2026-12-03T16:30:44.890Z"
     },
     "EVAA": {
-      "decision": "short",
-      "lastAlertedDecision": "short",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-20T08:00:52.648Z"
     },
     "ELIZAOS": {
@@ -33239,15 +33239,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-25T08:00:48.077Z",
-    "universe": 29,
+    "t": "2026-12-25T08:15:33.015Z",
+    "universe": 33,
     "analyzed": 20,
     "signals": [
-      "XSOXL (فروش)",
-      "ONDO (فروش)"
+      "DGAI (فروش)",
+      "AGT (خرید)"
     ]
   },
-  "lastFull": "2026-12-25T08:00:48.077Z",
+  "lastFull": "2026-12-25T08:15:33.015Z",
   "lastDaily": "2026-12-25",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40650,8 +40650,8 @@
           "ATOM": {
             "dir": 1,
             "entry": 0.9557,
-            "szi": 2073.27,
-            "usd": 1993,
+            "szi": 1445.55,
+            "usd": 1402,
             "maxUsd": 22834,
             "lev": 5,
             "t": 1797980449712,
@@ -41028,8 +41028,8 @@
           "PYTH": {
             "dir": -1,
             "entry": 0.042697,
-            "szi": 219175,
-            "usd": 9135,
+            "szi": 110574,
+            "usd": 4618,
             "maxUsd": 206493,
             "lev": 5,
             "t": 1797339650533,
@@ -41616,8 +41616,8 @@
           "STBL": {
             "dir": -1,
             "entry": 0.014128,
-            "szi": 65548,
-            "usd": 942,
+            "szi": 16341,
+            "usd": 235,
             "maxUsd": 8114,
             "lev": 3,
             "t": 1797749136970,
@@ -41976,8 +41976,8 @@
           "BTC": {
             "dir": 1,
             "entry": 50054.3,
-            "szi": 1.09264,
-            "usd": 54338,
+            "szi": 0.38348,
+            "usd": 19089,
             "maxUsd": 54338,
             "lev": 20,
             "t": 1798185648077,
@@ -43313,14 +43313,14 @@
           },
           "XLM": {
             "dir": -1,
-            "entry": 0.121052,
-            "szi": 188080,
-            "usd": 22775,
-            "maxUsd": 22775,
+            "entry": 0.121076,
+            "szi": 238815,
+            "usd": 28758,
+            "maxUsd": 28758,
             "lev": 5,
             "t": 1798183849198,
             "pre": false,
-            "adds": 2,
+            "adds": 3,
             "down": 1,
             "sl": null,
             "tp": null
@@ -43610,16 +43610,16 @@
             "tp": null
           },
           "STX": {
-            "dir": 1,
-            "entry": 0.26768,
-            "szi": 47.6,
-            "usd": 9,
-            "maxUsd": 22435,
+            "dir": -1,
+            "entry": 0.1881,
+            "szi": 590.4,
+            "usd": 111,
+            "maxUsd": 111,
             "lev": 5,
-            "t": 1794214658748,
+            "t": 1798186533015,
             "pre": false,
-            "adds": 11,
-            "down": 9,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -44815,14 +44815,14 @@
           },
           "KAITO": {
             "dir": 1,
-            "entry": 0.110853,
-            "szi": 148091,
-            "usd": 16691,
+            "entry": 0.111055,
+            "szi": 163100,
+            "usd": 18556,
             "maxUsd": 28748,
             "lev": 5,
             "t": 1797481842113,
             "pre": false,
-            "adds": 27,
+            "adds": 28,
             "down": 4,
             "sl": null,
             "tp": null
@@ -44899,14 +44899,14 @@
           },
           "INIT": {
             "dir": 1,
-            "entry": 0.212081,
-            "szi": 81200,
-            "usd": 19052,
+            "entry": 0.220875,
+            "szi": 121131,
+            "usd": 27803,
             "maxUsd": 240591,
             "lev": 3,
             "t": 1796614237154,
             "pre": false,
-            "adds": 65,
+            "adds": 66,
             "down": 26,
             "sl": null,
             "tp": null
@@ -48003,24 +48003,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
-        "c": "ACE",
-        "d": -1,
-        "e": 0.0756,
-        "x": 0.0735,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1795443331945,
-        "t1": 1795509932390,
-        "p": 2.708,
-        "imp": 0.001,
-        "lev": 3,
-        "adds": 4,
-        "down": 4,
-        "pre": false
-      },
       {
         "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
         "c": "NEAR",
@@ -66001,6 +65983,24 @@
         "lev": 20,
         "adds": 34,
         "down": 20,
+        "pre": false
+      },
+      {
+        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+        "c": "STX",
+        "d": 1,
+        "e": 0.26768,
+        "x": 0.1881,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1794214658748,
+        "t1": 1798186533015,
+        "p": -29.8,
+        "imp": -0.048,
+        "lev": 5,
+        "adds": 11,
+        "down": 9,
         "pre": false
       }
     ],
