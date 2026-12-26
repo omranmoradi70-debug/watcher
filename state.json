@@ -33261,14 +33261,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-26T23:15:31.717Z",
+    "t": "2026-12-26T23:30:42.282Z",
     "universe": 19,
     "analyzed": 13,
     "signals": [
       "SKYAI (خرید)"
     ]
   },
-  "lastFull": "2026-12-26T23:15:31.717Z",
+  "lastFull": "2026-12-26T23:30:42.282Z",
   "lastDaily": "2026-12-26",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40058,7 +40058,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 3182,
+        "acct": 7423,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -41035,13 +41035,13 @@
           "NEAR": {
             "dir": -1,
             "entry": 2.25105,
-            "szi": 4958.4,
-            "usd": 11181,
-            "maxUsd": 11181,
+            "szi": 8448.2,
+            "usd": 19009,
+            "maxUsd": 19009,
             "lev": 10,
             "t": 1798326054267,
             "pre": false,
-            "adds": 1,
+            "adds": 2,
             "down": 1,
             "sl": null,
             "tp": null
