@@ -33259,12 +33259,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-26T03:30:44.251Z",
+    "t": "2026-12-26T03:45:32.438Z",
     "universe": 27,
     "analyzed": 20,
     "signals": []
   },
-  "lastFull": "2026-12-26T03:30:44.251Z",
+  "lastFull": "2026-12-26T03:45:32.438Z",
   "lastDaily": "2026-12-25",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40054,7 +40054,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 710826,
+        "acct": 634854,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40144,14 +40144,14 @@
           },
           "ETH": {
             "dir": 1,
-            "entry": 1575.44,
-            "szi": 530.0092,
-            "usd": 833031,
-            "maxUsd": 833031,
+            "entry": 1574.75,
+            "szi": 620.202,
+            "usd": 976694,
+            "maxUsd": 976694,
             "lev": 25,
             "t": 1798234257490,
             "pre": false,
-            "adds": 5,
+            "adds": 6,
             "down": 3,
             "sl": null,
             "tp": null
@@ -40639,16 +40639,16 @@
         "auto": true,
         "pos": {
           "BTC": {
-            "dir": -1,
-            "entry": 49955.1,
-            "szi": 3.45741,
-            "usd": 170844,
-            "maxUsd": 9172095,
+            "dir": 1,
+            "entry": 49455.1,
+            "szi": 2.30678,
+            "usd": 114152,
+            "maxUsd": 114152,
             "lev": 20,
-            "t": 1798217132669,
+            "t": 1798256732438,
             "pre": false,
-            "adds": 13,
-            "down": 6,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -40738,15 +40738,15 @@
           },
           "ARB": {
             "dir": -1,
-            "entry": 0.10757,
-            "szi": 62609.1,
-            "usd": 6810,
+            "entry": 0.10766,
+            "szi": 69099.5,
+            "usd": 7497,
             "maxUsd": 9492,
             "lev": 10,
             "t": 1798206331750,
             "pre": false,
-            "adds": 10,
-            "down": 6,
+            "adds": 11,
+            "down": 7,
             "sl": null,
             "tp": null
           },
@@ -44524,14 +44524,14 @@
           },
           "RENDER": {
             "dir": 1,
-            "entry": 1.0422,
-            "szi": 1824,
-            "usd": 1859,
+            "entry": 1.04052,
+            "szi": 2669.7,
+            "usd": 2783,
             "maxUsd": 4086,
             "lev": 5,
             "t": 1797836448074,
             "pre": false,
-            "adds": 3,
+            "adds": 4,
             "down": 3,
             "sl": null,
             "tp": null
@@ -48031,24 +48031,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-        "c": "HYPE",
-        "d": -1,
-        "e": 62.0786,
-        "x": 59.5035,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1795280453480,
-        "t1": 1795553134145,
-        "p": 4.078,
-        "imp": 1.002,
-        "lev": 5,
-        "adds": 11,
-        "down": 8,
-        "pre": false
-      },
       {
         "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
         "c": "MON",
@@ -66029,6 +66011,24 @@
         "lev": 3,
         "adds": 0,
         "down": 0,
+        "pre": false
+      },
+      {
+        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+        "c": "BTC",
+        "d": -1,
+        "e": 49955.1,
+        "x": 49487.5,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1798217132669,
+        "t1": 1798256732438,
+        "p": 0.866,
+        "imp": 0.274,
+        "lev": 20,
+        "adds": 13,
+        "down": 6,
         "pre": false
       }
     ],
