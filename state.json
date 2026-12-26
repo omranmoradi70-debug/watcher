@@ -32381,7 +32381,7 @@
       "lastAlert": "2026-12-11T00:15:29.222Z"
     },
     "NEAR": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-20T04:00:49.425Z"
     },
@@ -33259,7 +33259,7 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-26T00:15:33.648Z",
+    "t": "2026-12-26T00:30:55.659Z",
     "universe": 29,
     "analyzed": 20,
     "signals": [
@@ -33267,7 +33267,7 @@
       "AGT (خرید)"
     ]
   },
-  "lastFull": "2026-12-26T00:15:33.648Z",
+  "lastFull": "2026-12-26T00:30:55.659Z",
   "lastDaily": "2026-12-25",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40147,14 +40147,14 @@
           },
           "ETH": {
             "dir": 1,
-            "entry": 1582.98,
-            "szi": 147.6206,
-            "usd": 233713,
-            "maxUsd": 233713,
+            "entry": 1582.52,
+            "szi": 199.1374,
+            "usd": 315653,
+            "maxUsd": 315653,
             "lev": 25,
             "t": 1798234257490,
             "pre": false,
-            "adds": 1,
+            "adds": 2,
             "down": 0,
             "sl": null,
             "tp": null
@@ -40671,15 +40671,15 @@
           },
           "ATOM": {
             "dir": -1,
-            "entry": 0.959,
-            "szi": 15724.68,
-            "usd": 15143,
-            "maxUsd": 15143,
+            "entry": 0.9596,
+            "szi": 18134.99,
+            "usd": 17466,
+            "maxUsd": 17466,
             "lev": 5,
             "t": 1798193733372,
             "pre": false,
-            "adds": 15,
-            "down": 2,
+            "adds": 16,
+            "down": 3,
             "sl": null,
             "tp": null
           },
@@ -41426,16 +41426,16 @@
             "tp": null
           },
           "MORPHO": {
-            "dir": 1,
-            "entry": 1.55219,
-            "szi": 1295.9,
-            "usd": 2043,
-            "maxUsd": 196115,
+            "dir": -1,
+            "entry": 1.58386,
+            "szi": 1020.8,
+            "usd": 1620,
+            "maxUsd": 1620,
             "lev": 5,
-            "t": 1796931041725,
+            "t": 1798245055659,
             "pre": false,
-            "adds": 38,
-            "down": 23,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -44668,8 +44668,8 @@
           "MOVE": {
             "dir": 1,
             "entry": 0.004992,
-            "szi": 4359654,
-            "usd": 15747,
+            "szi": 3819744,
+            "usd": 14679,
             "maxUsd": 22780,
             "lev": 3,
             "t": 1795847440607,
@@ -45964,7 +45964,7 @@
           }
         },
         "init": true,
-        "acct": 45603,
+        "acct": 42987,
         "since": 1793566542138,
         "name": "T16",
         "ft": [
@@ -48034,24 +48034,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-        "c": "SUI",
-        "d": -1,
-        "e": 0.68104,
-        "x": 0.64868,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1795422648395,
-        "t1": 1795545929081,
-        "p": 4.682,
-        "imp": 0.051,
-        "lev": 10,
-        "adds": 14,
-        "down": 8,
-        "pre": false
-      },
       {
         "a": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
         "c": "HYPE",
@@ -66032,6 +66014,24 @@
         "lev": 20,
         "adds": 1,
         "down": 0,
+        "pre": false
+      },
+      {
+        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+        "c": "MORPHO",
+        "d": 1,
+        "e": 1.55219,
+        "x": 1.5864,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1796931041725,
+        "t1": 1798245055659,
+        "p": 2.134,
+        "imp": 0.014,
+        "lev": 5,
+        "adds": 38,
+        "down": 23,
         "pre": false
       }
     ],
