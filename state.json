@@ -32952,7 +32952,7 @@
       "lastAlert": "2026-12-03T16:30:44.890Z"
     },
     "EVAA": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-20T08:00:52.648Z"
     },
@@ -33255,15 +33255,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-26T06:30:53.618Z",
-    "universe": 23,
-    "analyzed": 18,
+    "t": "2026-12-26T06:45:32.666Z",
+    "universe": 27,
+    "analyzed": 20,
     "signals": [
-      "STRK (خرید)",
-      "RLUSD (فروش)"
+      "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-26T06:30:53.618Z",
+  "lastFull": "2026-12-26T06:45:32.666Z",
   "lastDaily": "2026-12-26",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40053,7 +40052,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 1894547,
+        "acct": 1778151,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40535,15 +40534,15 @@
           },
           "ZEC": {
             "dir": 1,
-            "entry": 799.0704,
-            "szi": 5460.76,
-            "usd": 4335871,
-            "maxUsd": 4335871,
+            "entry": 798.6626,
+            "szi": 6045.4,
+            "usd": 4818728,
+            "maxUsd": 4818728,
             "lev": 5,
             "t": 1798213533584,
             "pre": false,
-            "adds": 17,
-            "down": 5,
+            "adds": 18,
+            "down": 6,
             "sl": null,
             "tp": null
           },
@@ -40709,15 +40708,15 @@
           },
           "BNB": {
             "dir": -1,
-            "entry": 461.273,
-            "szi": 127.313,
-            "usd": 58530,
+            "entry": 461.483,
+            "szi": 141.83,
+            "usd": 65568,
             "maxUsd": 165279,
             "lev": 5,
             "t": 1797450332645,
             "pre": false,
-            "adds": 24,
-            "down": 20,
+            "adds": 25,
+            "down": 21,
             "sl": null,
             "tp": null
           },
@@ -41116,8 +41115,8 @@
           "STRK": {
             "dir": -1,
             "entry": 0.05986,
-            "szi": 66444.8,
-            "usd": 4138,
+            "szi": 45386.6,
+            "usd": 2862,
             "maxUsd": 326422,
             "lev": 3,
             "t": 1797614142829,
@@ -41423,14 +41422,14 @@
           },
           "MORPHO": {
             "dir": -1,
-            "entry": 1.5792,
-            "szi": 6725.7,
-            "usd": 10489,
-            "maxUsd": 10489,
+            "entry": 1.57669,
+            "szi": 7408.2,
+            "usd": 11550,
+            "maxUsd": 11550,
             "lev": 5,
             "t": 1798245055659,
             "pre": false,
-            "adds": 8,
+            "adds": 9,
             "down": 4,
             "sl": null,
             "tp": null
@@ -41661,14 +41660,14 @@
           },
           "2Z": {
             "dir": 1,
-            "entry": 0.01417,
-            "szi": 206178,
-            "usd": 2944,
-            "maxUsd": 2944,
+            "entry": 0.014162,
+            "szi": 266996,
+            "usd": 3799,
+            "maxUsd": 3799,
             "lev": 3,
             "t": 1798264868681,
             "pre": false,
-            "adds": 2,
+            "adds": 3,
             "down": 0,
             "sl": null,
             "tp": null
@@ -41676,8 +41675,8 @@
           "ZEC": {
             "dir": 1,
             "entry": 791.0712,
-            "szi": 27.39,
-            "usd": 21757,
+            "szi": 17.99,
+            "usd": 14340,
             "maxUsd": 169648,
             "lev": 5,
             "t": 1798259443070,
@@ -41773,14 +41772,14 @@
           },
           "USELESS": {
             "dir": 1,
-            "entry": 0.129168,
-            "szi": 21609,
-            "usd": 2770,
+            "entry": 0.128988,
+            "szi": 27082,
+            "usd": 3493,
             "maxUsd": 50057,
             "lev": 3,
             "t": 1797885936390,
             "pre": false,
-            "adds": 23,
+            "adds": 24,
             "down": 11,
             "sl": null,
             "tp": null
@@ -44300,8 +44299,8 @@
           "STRK": {
             "dir": -1,
             "entry": 0.04455,
-            "szi": 4804535.5,
-            "usd": 301100,
+            "szi": 4180770.2,
+            "usd": 263598,
             "maxUsd": 392435,
             "lev": 5,
             "t": 1793566542138,
