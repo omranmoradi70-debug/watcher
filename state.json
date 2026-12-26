@@ -33260,14 +33260,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-26T15:00:50.143Z",
+    "t": "2026-12-26T15:15:34.755Z",
     "universe": 23,
     "analyzed": 17,
     "signals": [
       "SKYAI (خرید)"
     ]
   },
-  "lastFull": "2026-12-26T15:00:50.143Z",
+  "lastFull": "2026-12-26T15:15:34.755Z",
   "lastDaily": "2026-12-26",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40057,7 +40057,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 13240,
+        "acct": 5294,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -41049,15 +41049,15 @@
           },
           "PYTH": {
             "dir": 1,
-            "entry": 0.040988,
-            "szi": 8568,
-            "usd": 351,
-            "maxUsd": 351,
+            "entry": 0.040968,
+            "szi": 9832,
+            "usd": 403,
+            "maxUsd": 403,
             "lev": 5,
             "t": 1798292752533,
             "pre": false,
-            "adds": 1,
-            "down": 1,
+            "adds": 2,
+            "down": 2,
             "sl": null,
             "tp": null
           },
@@ -41357,15 +41357,15 @@
           },
           "PENGU": {
             "dir": -1,
-            "entry": 0.00329,
-            "szi": 49070211,
-            "usd": 160999,
+            "entry": 0.003299,
+            "szi": 54982080,
+            "usd": 181771,
             "maxUsd": 233509,
             "lev": 5,
             "t": 1797339650533,
             "pre": false,
-            "adds": 49,
-            "down": 32,
+            "adds": 50,
+            "down": 33,
             "sl": null,
             "tp": null
           },
@@ -41693,14 +41693,14 @@
           },
           "MON": {
             "dir": 1,
-            "entry": 0.008722,
-            "szi": 10347815,
-            "usd": 88329,
-            "maxUsd": 90976,
+            "entry": 0.008754,
+            "szi": 12115218,
+            "usd": 112175,
+            "maxUsd": 112175,
             "lev": 3,
             "t": 1797654643131,
             "pre": false,
-            "adds": 15,
+            "adds": 16,
             "down": 11,
             "sl": null,
             "tp": null
@@ -45255,14 +45255,14 @@
           },
           "2Z": {
             "dir": -1,
-            "entry": 0.013681,
-            "szi": 156288,
-            "usd": 2121,
-            "maxUsd": 2121,
+            "entry": 0.013633,
+            "szi": 244218,
+            "usd": 3312,
+            "maxUsd": 3312,
             "lev": 3,
             "t": 1798290932460,
             "pre": false,
-            "adds": 3,
+            "adds": 4,
             "down": 2,
             "sl": null,
             "tp": null
@@ -46406,7 +46406,7 @@
           }
         },
         "init": true,
-        "acct": 134244,
+        "acct": 127073,
         "since": 1795515333112,
         "name": "T31",
         "ft": [],
