@@ -33260,14 +33260,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-26T16:30:47.062Z",
-    "universe": 22,
-    "analyzed": 16,
+    "t": "2026-12-26T16:45:33.713Z",
+    "universe": 23,
+    "analyzed": 17,
     "signals": [
       "SKYAI (خرید)"
     ]
   },
-  "lastFull": "2026-12-26T16:30:47.062Z",
+  "lastFull": "2026-12-26T16:45:33.713Z",
   "lastDaily": "2026-12-26",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -43281,15 +43281,15 @@
           },
           "APE": {
             "dir": -1,
-            "entry": 0.04875,
-            "szi": 526807.1,
-            "usd": 26019,
-            "maxUsd": 26019,
+            "entry": 0.04881,
+            "szi": 580068.2,
+            "usd": 28545,
+            "maxUsd": 28545,
             "lev": 5,
             "t": 1797857137355,
             "pre": false,
-            "adds": 17,
-            "down": 5,
+            "adds": 18,
+            "down": 6,
             "sl": null,
             "tp": null
           },
