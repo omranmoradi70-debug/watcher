@@ -32512,7 +32512,7 @@
       "lastAlert": "2026-12-22T13:15:34.345Z"
     },
     "OKB": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-21T04:00:49.966Z"
     },
@@ -33222,6 +33222,11 @@
       "lastAlert": null
     },
     "CC": {
+      "decision": "long",
+      "lastAlertedDecision": null,
+      "lastAlert": null
+    },
+    "CORE": {
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
@@ -33250,14 +33255,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-26T06:15:39.824Z",
-    "universe": 28,
-    "analyzed": 20,
+    "t": "2026-12-26T06:30:53.618Z",
+    "universe": 23,
+    "analyzed": 18,
     "signals": [
-      "STRK (خرید)"
+      "STRK (خرید)",
+      "RLUSD (فروش)"
     ]
   },
-  "lastFull": "2026-12-26T06:15:39.824Z",
+  "lastFull": "2026-12-26T06:30:53.618Z",
   "lastDaily": "2026-12-26",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40731,14 +40737,14 @@
           },
           "ARB": {
             "dir": -1,
-            "entry": 0.10766,
-            "szi": 51625.7,
-            "usd": 5510,
+            "entry": 0.10753,
+            "szi": 74762.2,
+            "usd": 8009,
             "maxUsd": 9492,
             "lev": 10,
             "t": 1798206331750,
             "pre": false,
-            "adds": 11,
+            "adds": 12,
             "down": 7,
             "sl": null,
             "tp": null
@@ -40900,8 +40906,8 @@
           "APT": {
             "dir": 1,
             "entry": 0.3523,
-            "szi": 14769.84,
-            "usd": 5226,
+            "szi": 11670.29,
+            "usd": 4060,
             "maxUsd": 17781,
             "lev": 10,
             "t": 1798119046426,
@@ -41389,15 +41395,15 @@
           },
           "AIXBT": {
             "dir": -1,
-            "entry": 0.010761,
-            "szi": 1355386,
-            "usd": 14987,
+            "entry": 0.010828,
+            "szi": 1665495,
+            "usd": 18502,
             "maxUsd": 22552,
             "lev": 3,
             "t": 1796253330018,
             "pre": false,
-            "adds": 79,
-            "down": 36,
+            "adds": 80,
+            "down": 37,
             "sl": null,
             "tp": null
           },
@@ -41586,8 +41592,8 @@
           "WLFI": {
             "dir": -1,
             "entry": 0.006497,
-            "szi": 9907398,
-            "usd": 64884,
+            "szi": 7791961,
+            "usd": 51606,
             "maxUsd": 396663,
             "lev": 5,
             "t": 1796961646371,
@@ -41655,14 +41661,14 @@
           },
           "2Z": {
             "dir": 1,
-            "entry": 0.014067,
-            "szi": 91992,
-            "usd": 1302,
-            "maxUsd": 1302,
+            "entry": 0.01417,
+            "szi": 206178,
+            "usd": 2944,
+            "maxUsd": 2944,
             "lev": 3,
             "t": 1798264868681,
             "pre": false,
-            "adds": 1,
+            "adds": 2,
             "down": 0,
             "sl": null,
             "tp": null
@@ -41670,8 +41676,8 @@
           "ZEC": {
             "dir": 1,
             "entry": 791.0712,
-            "szi": 54.95,
-            "usd": 43595,
+            "szi": 27.39,
+            "usd": 21757,
             "maxUsd": 169648,
             "lev": 5,
             "t": 1798259443070,
@@ -41767,15 +41773,15 @@
           },
           "USELESS": {
             "dir": 1,
-            "entry": 0.129581,
-            "szi": 15929,
-            "usd": 2086,
+            "entry": 0.129168,
+            "szi": 21609,
+            "usd": 2770,
             "maxUsd": 50057,
             "lev": 3,
             "t": 1797885936390,
             "pre": false,
-            "adds": 22,
-            "down": 10,
+            "adds": 23,
+            "down": 11,
             "sl": null,
             "tp": null
           },
@@ -44517,15 +44523,15 @@
           },
           "RENDER": {
             "dir": 1,
-            "entry": 1.03505,
-            "szi": 6162.6,
-            "usd": 6352,
-            "maxUsd": 6352,
+            "entry": 1.03476,
+            "szi": 7034.9,
+            "usd": 7270,
+            "maxUsd": 7270,
             "lev": 5,
             "t": 1797836448074,
             "pre": false,
-            "adds": 7,
-            "down": 6,
+            "adds": 8,
+            "down": 7,
             "sl": null,
             "tp": null
           },
@@ -44616,8 +44622,8 @@
           "ALGO": {
             "dir": -1,
             "entry": 0.100496,
-            "szi": 341541,
-            "usd": 36603,
+            "szi": 307335,
+            "usd": 33048,
             "maxUsd": 74914,
             "lev": 5,
             "t": 1797734732370,
