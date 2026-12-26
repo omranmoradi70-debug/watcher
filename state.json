@@ -33260,14 +33260,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-26T14:15:33.354Z",
+    "t": "2026-12-26T14:30:42.472Z",
     "universe": 24,
     "analyzed": 18,
     "signals": [
       "SKYAI (خرید)"
     ]
   },
-  "lastFull": "2026-12-26T14:15:33.354Z",
+  "lastFull": "2026-12-26T14:30:42.472Z",
   "lastDaily": "2026-12-26",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40057,7 +40057,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 11365,
+        "acct": 13240,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -41118,16 +41118,16 @@
             "tp": null
           },
           "STRK": {
-            "dir": -1,
-            "entry": 0.06077,
-            "szi": 12307.9,
-            "usd": 737,
-            "maxUsd": 326422,
+            "dir": 1,
+            "entry": 0.05994,
+            "szi": 5032.9,
+            "usd": 302,
+            "maxUsd": 302,
             "lev": 3,
-            "t": 1797614142829,
+            "t": 1798295442472,
             "pre": false,
-            "adds": 43,
-            "down": 33,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -41777,15 +41777,15 @@
           },
           "USELESS": {
             "dir": 1,
-            "entry": 0.127824,
-            "szi": 60832,
-            "usd": 7717,
+            "entry": 0.127616,
+            "szi": 67278,
+            "usd": 8400,
             "maxUsd": 50057,
             "lev": 3,
             "t": 1797885936390,
             "pre": false,
-            "adds": 30,
-            "down": 16,
+            "adds": 31,
+            "down": 17,
             "sl": null,
             "tp": null
           },
@@ -44248,8 +44248,8 @@
           "BRETT": {
             "dir": 1,
             "entry": 0.002679,
-            "szi": 38928,
-            "usd": 104,
+            "szi": 1566,
+            "usd": 4,
             "maxUsd": 104,
             "lev": 3,
             "t": 1797641135818,
@@ -47781,24 +47781,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0x16c08fa5f066be951ad1aa2727ef4eee1ccd927a",
-        "c": "ZEC",
-        "d": -1,
-        "e": 758.4029,
-        "x": 764.875,
-        "sl": 768,
-        "tp": null,
-        "why": "manual",
-        "t0": 1795638640308,
-        "t1": 1795642241378,
-        "p": -0.923,
-        "imp": -6.756,
-        "lev": 10,
-        "adds": 0,
-        "down": 0,
-        "pre": false
-      },
       {
         "a": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
         "c": "NEAR",
@@ -65779,6 +65761,24 @@
         "lev": 5,
         "adds": 8,
         "down": 5,
+        "pre": false
+      },
+      {
+        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+        "c": "STRK",
+        "d": -1,
+        "e": 0.06077,
+        "x": 0.05995,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1797614142829,
+        "t1": 1798295442472,
+        "p": 1.279,
+        "imp": 0.014,
+        "lev": 3,
+        "adds": 43,
+        "down": 33,
         "pre": false
       }
     ],
