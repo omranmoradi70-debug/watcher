@@ -32401,8 +32401,8 @@
     },
     "LIT": {
       "decision": "long",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-12-25T05:15:32.780Z"
+      "lastAlertedDecision": "long",
+      "lastAlert": "2026-12-27T00:30:41.319Z"
     },
     "UNI": {
       "decision": "wait",
@@ -33263,15 +33263,16 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-27T00:15:33.399Z",
+    "t": "2026-12-27T00:30:41.319Z",
     "universe": 20,
     "analyzed": 14,
     "signals": [
       "SKYAI (خرید)",
-      "DGAI (فروش)"
+      "DGAI (فروش)",
+      "LIT (خرید)"
     ]
   },
-  "lastFull": "2026-12-27T00:15:33.399Z",
+  "lastFull": "2026-12-27T00:30:41.319Z",
   "lastDaily": "2026-12-26",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40061,7 +40062,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 2798,
+        "acct": 3700,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40715,15 +40716,15 @@
           },
           "BNB": {
             "dir": -1,
-            "entry": 462.642,
-            "szi": 155.298,
-            "usd": 72502,
+            "entry": 463.146,
+            "szi": 172.37,
+            "usd": 80628,
             "maxUsd": 165279,
             "lev": 5,
             "t": 1797450332645,
             "pre": false,
-            "adds": 27,
-            "down": 23,
+            "adds": 28,
+            "down": 24,
             "sl": null,
             "tp": null
           },
@@ -41597,15 +41598,15 @@
           },
           "WLFI": {
             "dir": 1,
-            "entry": 0.006534,
-            "szi": 154207,
-            "usd": 1003,
-            "maxUsd": 1003,
+            "entry": 0.006525,
+            "szi": 227722,
+            "usd": 1481,
+            "maxUsd": 1481,
             "lev": 5,
             "t": 1798329665800,
             "pre": false,
-            "adds": 1,
-            "down": 1,
+            "adds": 2,
+            "down": 2,
             "sl": null,
             "tp": null
           },
@@ -45231,14 +45232,14 @@
           },
           "2Z": {
             "dir": -1,
-            "entry": 0.013529,
-            "szi": 662129,
-            "usd": 8793,
-            "maxUsd": 8793,
+            "entry": 0.013497,
+            "szi": 737886,
+            "usd": 9583,
+            "maxUsd": 9583,
             "lev": 3,
             "t": 1798290932460,
             "pre": false,
-            "adds": 10,
+            "adds": 11,
             "down": 3,
             "sl": null,
             "tp": null
