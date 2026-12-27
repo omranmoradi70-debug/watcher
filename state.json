@@ -33277,14 +33277,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-27T12:00:47.061Z",
-    "universe": 14,
-    "analyzed": 10,
+    "t": "2026-12-27T12:15:31.312Z",
+    "universe": 19,
+    "analyzed": 13,
     "signals": [
       "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-27T12:00:47.061Z",
+  "lastFull": "2026-12-27T12:15:31.312Z",
   "lastDaily": "2026-12-27",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40074,7 +40074,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 200,
+        "acct": 3715,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -43424,15 +43424,15 @@
           },
           "STX": {
             "dir": 1,
-            "entry": 0.18221,
-            "szi": 1048.6,
-            "usd": 192,
-            "maxUsd": 192,
+            "entry": 0.18183,
+            "szi": 1602.6,
+            "usd": 291,
+            "maxUsd": 291,
             "lev": 5,
             "t": 1798342244571,
             "pre": false,
-            "adds": 2,
-            "down": 0,
+            "adds": 3,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -44713,8 +44713,8 @@
           "INIT": {
             "dir": 1,
             "entry": 0.226071,
-            "szi": 106063,
-            "usd": 25895,
+            "szi": 94598,
+            "usd": 22375,
             "maxUsd": 240591,
             "lev": 3,
             "t": 1796614237154,
