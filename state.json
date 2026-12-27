@@ -32529,7 +32529,7 @@
       "lastAlert": null
     },
     "DOGE": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-22T13:15:34.345Z"
     },
@@ -33277,14 +33277,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-27T08:15:31.439Z",
-    "universe": 14,
-    "analyzed": 10,
+    "t": "2026-12-27T08:30:40.777Z",
+    "universe": 19,
+    "analyzed": 13,
     "signals": [
+      "SKYAI (خرید)",
       "STRK (خرید)"
     ]
   },
-  "lastFull": "2026-12-27T08:15:31.439Z",
+  "lastFull": "2026-12-27T08:30:40.777Z",
   "lastDaily": "2026-12-27",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40074,7 +40075,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 16566,
+        "acct": 3837,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -41134,14 +41135,14 @@
           },
           "STRK": {
             "dir": -1,
-            "entry": 0.06476,
-            "szi": 30169.5,
-            "usd": 1947,
-            "maxUsd": 1978,
+            "entry": 0.06447,
+            "szi": 56576,
+            "usd": 3626,
+            "maxUsd": 3626,
             "lev": 3,
             "t": 1798352131031,
             "pre": false,
-            "adds": 2,
+            "adds": 3,
             "down": 0,
             "sl": null,
             "tp": null
@@ -41610,14 +41611,14 @@
           },
           "WLFI": {
             "dir": -1,
-            "entry": 0.006581,
-            "szi": 13233,
-            "usd": 87,
-            "maxUsd": 87,
+            "entry": 0.006605,
+            "szi": 470157,
+            "usd": 3105,
+            "maxUsd": 3105,
             "lev": 5,
             "t": 1798357546572,
             "pre": false,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -41694,15 +41695,15 @@
           },
           "ZEC": {
             "dir": -1,
-            "entry": 807.7803,
-            "szi": 3285.03,
-            "usd": 2669284,
-            "maxUsd": 2669284,
+            "entry": 809.0004,
+            "szi": 4134.81,
+            "usd": 3361725,
+            "maxUsd": 3361725,
             "lev": 5,
             "t": 1798305334738,
             "pre": false,
-            "adds": 12,
-            "down": 5,
+            "adds": 13,
+            "down": 6,
             "sl": null,
             "tp": null
           },
@@ -43168,7 +43169,7 @@
           }
         },
         "init": true,
-        "acct": 14487848,
+        "acct": 13734788,
         "since": 1793566542138,
         "name": "T9",
         "ft": [],
@@ -43439,8 +43440,8 @@
           "CFX": {
             "dir": -1,
             "entry": 0.030483,
-            "szi": 307068,
-            "usd": 9139,
+            "szi": 262948,
+            "usd": 7854,
             "maxUsd": 101583,
             "lev": 5,
             "t": 1793566542138,
@@ -43998,15 +43999,15 @@
           },
           "ONDO": {
             "dir": 1,
-            "entry": 0.195296,
-            "szi": 192003,
-            "usd": 31924,
+            "entry": 0.186077,
+            "szi": 219217,
+            "usd": 33713,
             "maxUsd": 194979,
             "lev": 10,
             "t": 1796922052378,
             "pre": false,
-            "adds": 19,
-            "down": 16,
+            "adds": 20,
+            "down": 17,
             "sl": null,
             "tp": null
           },
@@ -44628,15 +44629,15 @@
           },
           "KAITO": {
             "dir": 1,
-            "entry": 0.111869,
-            "szi": 422648,
-            "usd": 47011,
-            "maxUsd": 47011,
+            "entry": 0.111665,
+            "szi": 465158,
+            "usd": 51051,
+            "maxUsd": 51051,
             "lev": 5,
             "t": 1797481842113,
             "pre": false,
-            "adds": 37,
-            "down": 6,
+            "adds": 38,
+            "down": 7,
             "sl": null,
             "tp": null
           },
@@ -44713,8 +44714,8 @@
           "INIT": {
             "dir": 1,
             "entry": 0.222033,
-            "szi": 145553,
-            "usd": 33985,
+            "szi": 127439,
+            "usd": 30323,
             "maxUsd": 240591,
             "lev": 3,
             "t": 1796614237154,
@@ -45063,8 +45064,8 @@
           "GRAM": {
             "dir": -1,
             "entry": 0.724757,
-            "szi": 9218,
-            "usd": 6697,
+            "szi": 8248,
+            "usd": 5971,
             "maxUsd": 6697,
             "lev": 5,
             "t": 1798094734256,
@@ -45570,7 +45571,7 @@
           }
         },
         "init": true,
-        "acct": 4391832,
+        "acct": 4626013,
         "since": 1793566542138,
         "name": "T11",
         "ft": [
@@ -46247,7 +46248,7 @@
           }
         },
         "init": true,
-        "acct": 18005,
+        "acct": 17017,
         "since": 1793566542138,
         "name": "T27",
         "ft": [
