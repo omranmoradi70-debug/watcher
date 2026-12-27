@@ -32520,7 +32520,7 @@
       "lastAlert": "2026-12-22T13:15:34.345Z"
     },
     "OKB": {
-      "decision": "short",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-21T04:00:49.966Z"
     },
@@ -33263,16 +33263,12 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-27T01:01:08.751Z",
-    "universe": 20,
-    "analyzed": 14,
-    "signals": [
-      "SKYAI (خرید)",
-      "DGAI (فروش)",
-      "LIT (خرید)"
-    ]
+    "t": "2026-12-27T01:15:33.861Z",
+    "universe": 15,
+    "analyzed": 10,
+    "signals": []
   },
-  "lastFull": "2026-12-27T01:01:08.751Z",
+  "lastFull": "2026-12-27T01:15:33.861Z",
   "lastDaily": "2026-12-26",
   "lastWeekly": "2026-12-21",
   "replay": {
@@ -40062,7 +40058,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 48465,
+        "acct": 68670,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40647,8 +40643,8 @@
           "BTC": {
             "dir": -1,
             "entry": 49366.6,
-            "szi": 476.46536,
-            "usd": 23538628,
+            "szi": 407.01077,
+            "usd": 20009870,
             "maxUsd": 23538628,
             "lev": 20,
             "t": 1798272052261,
@@ -41598,15 +41594,15 @@
           },
           "WLFI": {
             "dir": 1,
-            "entry": 0.006515,
-            "szi": 404411,
-            "usd": 2606,
-            "maxUsd": 2606,
+            "entry": 0.006492,
+            "szi": 588060,
+            "usd": 3779,
+            "maxUsd": 3779,
             "lev": 5,
             "t": 1798329665800,
             "pre": false,
-            "adds": 3,
-            "down": 3,
+            "adds": 4,
+            "down": 4,
             "sl": null,
             "tp": null
           },
@@ -44028,15 +44024,15 @@
           },
           "W": {
             "dir": 1,
-            "entry": 0.00621,
-            "szi": 12827197.4,
-            "usd": 80170,
-            "maxUsd": 80170,
+            "entry": 0.00622,
+            "szi": 14125788.2,
+            "usd": 87862,
+            "maxUsd": 87862,
             "lev": 5,
             "t": 1795167045574,
             "pre": false,
-            "adds": 30,
-            "down": 28,
+            "adds": 31,
+            "down": 29,
             "sl": null,
             "tp": null
           },
@@ -45175,13 +45171,13 @@
             "tp": null
           },
           "BIGTIME": {
-            "dir": -1,
-            "entry": 0.003866,
-            "szi": 578,
-            "usd": 2,
-            "maxUsd": 2,
+            "dir": 1,
+            "entry": 0.00473,
+            "szi": 275542,
+            "usd": 1305,
+            "maxUsd": 1305,
             "lev": 3,
-            "t": 1798039355228,
+            "t": 1798334133861,
             "pre": false,
             "adds": 0,
             "down": 0,
@@ -47772,24 +47768,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-        "c": "BTC",
-        "d": -1,
-        "e": 60768.4,
-        "x": 60732.5,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1795622449462,
-        "t1": 1795682729532,
-        "p": -0.011,
-        "imp": -0.007,
-        "lev": 20,
-        "adds": 6,
-        "down": 3,
-        "pre": false
-      },
       {
         "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
         "c": "AIXBT",
@@ -65770,6 +65748,24 @@
         "lev": 5,
         "adds": 38,
         "down": 21,
+        "pre": false
+      },
+      {
+        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+        "c": "BIGTIME",
+        "d": -1,
+        "e": 0.003866,
+        "x": 0.004745,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1798039355228,
+        "t1": 1798334133861,
+        "p": -22.807,
+        "imp": 0,
+        "lev": 3,
+        "adds": 0,
+        "down": 0,
         "pre": false
       }
     ],
