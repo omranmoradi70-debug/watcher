@@ -25718,7 +25718,7 @@
         }
       },
       "openedAt": 1798416056850,
-      "lastPx": 0.12304,
+      "lastPx": 0.123,
       "mfe": 0.725,
       "lastT": 1798448400000
     },
@@ -32835,8 +32835,8 @@
       "lastAlert": "2026-11-01T01:52:54.513Z"
     },
     "VVV": {
-      "decision": "long",
-      "lastAlertedDecision": "long",
+      "decision": "wait",
+      "lastAlertedDecision": null,
       "lastAlert": "2026-12-21T01:45:37.596Z"
     },
     "SOPH": {
@@ -33378,15 +33378,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-28T10:00:51.822Z",
-    "universe": 26,
-    "analyzed": 20,
+    "t": "2026-12-28T10:15:33.985Z",
+    "universe": 25,
+    "analyzed": 19,
     "signals": [
-      "ADA (فروش)",
-      "GRAM (فروش)"
+      "ADA (فروش)"
     ]
   },
-  "lastFull": "2026-12-28T10:00:51.822Z",
+  "lastFull": "2026-12-28T10:15:33.985Z",
   "lastDaily": "2026-12-28",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40176,7 +40175,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 23263,
+        "acct": 68700,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40858,15 +40857,15 @@
           },
           "ARB": {
             "dir": 1,
-            "entry": 0.09991,
-            "szi": 609844.5,
-            "usd": 58606,
-            "maxUsd": 58606,
+            "entry": 0.09923,
+            "szi": 713763.3,
+            "usd": 68336,
+            "maxUsd": 68336,
             "lev": 10,
             "t": 1798278354381,
             "pre": false,
-            "adds": 18,
-            "down": 11,
+            "adds": 19,
+            "down": 12,
             "sl": null,
             "tp": null
           },
@@ -41026,15 +41025,15 @@
           },
           "APT": {
             "dir": 1,
-            "entry": 0.3262,
-            "szi": 17644.95,
-            "usd": 5742,
-            "maxUsd": 5742,
+            "entry": 0.3259,
+            "szi": 22547.95,
+            "usd": 7330,
+            "maxUsd": 7330,
             "lev": 10,
             "t": 1798450243303,
             "pre": false,
-            "adds": 1,
-            "down": 1,
+            "adds": 2,
+            "down": 2,
             "sl": null,
             "tp": null
           },
@@ -41433,8 +41432,8 @@
           "HYPE": {
             "dir": -1,
             "entry": 68.3746,
-            "szi": 22993.38,
-            "usd": 1562906,
+            "szi": 12018.02,
+            "usd": 815555,
             "maxUsd": 9839516,
             "lev": 3,
             "t": 1797810333580,
@@ -41712,14 +41711,14 @@
           },
           "WLFI": {
             "dir": -1,
-            "entry": 0.006317,
-            "szi": 4970254,
-            "usd": 31064,
-            "maxUsd": 31064,
+            "entry": 0.006301,
+            "szi": 6820884,
+            "usd": 42665,
+            "maxUsd": 42665,
             "lev": 5,
             "t": 1798357546572,
             "pre": false,
-            "adds": 17,
+            "adds": 18,
             "down": 2,
             "sl": null,
             "tp": null
@@ -43286,14 +43285,14 @@
         "pos": {
           "BTC": {
             "dir": -1,
-            "entry": 54257.9,
-            "szi": 1055.65928,
-            "usd": 53220007,
-            "maxUsd": 53220007,
+            "entry": 53729.2,
+            "szi": 1161.77592,
+            "usd": 56098674,
+            "maxUsd": 56098674,
             "lev": 40,
             "t": 1793566542138,
             "pre": true,
-            "adds": 7,
+            "adds": 8,
             "down": 0,
             "sl": null,
             "tp": null
