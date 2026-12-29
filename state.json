@@ -40184,7 +40184,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 3798,
+        "acct": 4141,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -41721,14 +41721,14 @@
           "WLFI": {
             "dir": -1,
             "entry": 0.006234,
-            "szi": 30396506,
-            "usd": 187394,
-            "maxUsd": 187394,
+            "szi": 33596451,
+            "usd": 213169,
+            "maxUsd": 213169,
             "lev": 5,
             "t": 1798357546572,
             "pre": false,
-            "adds": 26,
-            "down": 2,
+            "adds": 27,
+            "down": 3,
             "sl": null,
             "tp": null
           },
