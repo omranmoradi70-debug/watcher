@@ -25991,7 +25991,7 @@
         }
       },
       "openedAt": 1798560936154,
-      "lastPx": 0.2401,
+      "lastPx": 0.24022,
       "mfe": 0.866,
       "lastT": 1798581600000
     },
@@ -33416,17 +33416,16 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-29T23:00:50.979Z",
+    "t": "2026-12-29T23:15:31.950Z",
     "universe": 29,
     "analyzed": 20,
     "signals": [
       "DOGE (فروش)",
-      "PUMP (خرید)",
-      "SUI (فروش)",
-      "VVV (خرید)"
+      "VVV (خرید)",
+      "PUMP (خرید)"
     ]
   },
-  "lastFull": "2026-12-29T23:00:50.979Z",
+  "lastFull": "2026-12-29T23:15:31.950Z",
   "lastDaily": "2026-12-29",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40698,14 +40697,14 @@
           },
           "ZEC": {
             "dir": 1,
-            "entry": 852.4543,
-            "szi": 3924.69,
-            "usd": 3427667,
-            "maxUsd": 3427667,
+            "entry": 854.0267,
+            "szi": 4374.28,
+            "usd": 3800899,
+            "maxUsd": 3800899,
             "lev": 5,
             "t": 1798569051839,
             "pre": false,
-            "adds": 7,
+            "adds": 8,
             "down": 3,
             "sl": null,
             "tp": null
@@ -40856,15 +40855,15 @@
           },
           "AVAX": {
             "dir": 1,
-            "entry": 5.5023,
-            "szi": 4936.31,
-            "usd": 27195,
-            "maxUsd": 27195,
+            "entry": 5.4978,
+            "szi": 21324.43,
+            "usd": 117191,
+            "maxUsd": 117191,
             "lev": 10,
             "t": 1798585250979,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           },
@@ -41192,15 +41191,15 @@
           },
           "NEAR": {
             "dir": -1,
-            "entry": 2.21955,
-            "szi": 314708,
-            "usd": 717251,
-            "maxUsd": 717251,
+            "entry": 2.22967,
+            "szi": 361396,
+            "usd": 828826,
+            "maxUsd": 828826,
             "lev": 10,
             "t": 1798326054267,
             "pre": false,
-            "adds": 32,
-            "down": 10,
+            "adds": 33,
+            "down": 11,
             "sl": null,
             "tp": null
           },
@@ -42558,15 +42557,15 @@
           },
           "AVAX": {
             "dir": 1,
-            "entry": 5.7748,
-            "szi": 7837.75,
-            "usd": 43437,
+            "entry": 5.6562,
+            "szi": 12110.49,
+            "usd": 66554,
             "maxUsd": 102823,
             "lev": 10,
             "t": 1796003128644,
             "pre": false,
-            "adds": 29,
-            "down": 14,
+            "adds": 30,
+            "down": 15,
             "sl": null,
             "tp": null
           },
@@ -47078,26 +47077,12 @@
             "pre": false,
             "adds": 3,
             "down": 0,
-            "sl": null,
-            "tp": null
-          },
-          "BTC": {
-            "dir": -1,
-            "entry": 48048.5,
-            "szi": 8,
-            "usd": 384704,
-            "maxUsd": 384704,
-            "lev": 20,
-            "t": 1798566335300,
-            "pre": false,
-            "adds": 1,
-            "down": 1,
-            "sl": null,
+            "sl": 1555,
             "tp": null
           }
         },
         "init": true,
-        "acct": 71907,
+        "acct": 38558,
         "since": 1795515333112,
         "name": "T46",
         "ft": [
@@ -47529,24 +47514,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
-        "c": "TRB",
-        "d": 1,
-        "e": 14.4498,
-        "x": 13.0365,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1793566542138,
-        "t1": 1796003128644,
-        "p": -9.851,
-        "imp": 0,
-        "lev": 3,
-        "adds": 2,
-        "down": 2,
-        "pre": true
-      },
       {
         "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
         "c": "BLUR",
@@ -65527,6 +65494,24 @@
         "lev": 10,
         "adds": 42,
         "down": 27,
+        "pre": false
+      },
+      {
+        "a": "0x16c08fa5f066be951ad1aa2727ef4eee1ccd927a",
+        "c": "BTC",
+        "d": -1,
+        "e": 48048.5,
+        "x": 48158.5,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1798566335300,
+        "t1": 1798586131950,
+        "p": -0.299,
+        "imp": -2.983,
+        "lev": 20,
+        "adds": 1,
+        "down": 1,
         "pre": false
       }
     ],
