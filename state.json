@@ -40175,7 +40175,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 281364,
+        "acct": 318191,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -47081,21 +47081,21 @@
           },
           "BTC": {
             "dir": -1,
-            "entry": 48048,
-            "szi": 6,
-            "usd": 288396,
-            "maxUsd": 288396,
+            "entry": 48048.5,
+            "szi": 8,
+            "usd": 384704,
+            "maxUsd": 384704,
             "lev": 20,
             "t": 1798566335300,
             "pre": false,
-            "adds": 0,
-            "down": 0,
+            "adds": 1,
+            "down": 1,
             "sl": null,
             "tp": null
           }
         },
         "init": true,
-        "acct": 67097,
+        "acct": 76063,
         "since": 1795515333112,
         "name": "T46",
         "ft": [
