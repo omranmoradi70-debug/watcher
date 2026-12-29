@@ -25916,7 +25916,7 @@
           "lastT": 1798506000000
         }
       },
-      "lastPx": 0.5597,
+      "lastPx": 0.5592,
       "lastT": 1798506000000
     },
     {
@@ -32514,7 +32514,7 @@
       "lastAlert": "2026-12-15T09:30:44.786Z"
     },
     "LIT": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-27T00:30:41.319Z"
     },
@@ -33129,7 +33129,7 @@
       "lastAlert": "2026-12-05T04:30:39.805Z"
     },
     "DGAI": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-28T12:15:34.395Z"
     },
@@ -33387,12 +33387,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-29T02:15:33.929Z",
-    "universe": 32,
-    "analyzed": 20,
-    "signals": []
+    "t": "2026-12-29T02:30:46.602Z",
+    "universe": 29,
+    "analyzed": 19,
+    "signals": [
+      "GRAM (فروش)"
+    ]
   },
-  "lastFull": "2026-12-29T02:15:33.929Z",
+  "lastFull": "2026-12-29T02:30:46.602Z",
   "lastDaily": "2026-12-28",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40182,7 +40184,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 2603,
+        "acct": 3798,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40906,15 +40908,15 @@
           },
           "SUI": {
             "dir": -1,
-            "entry": 0.55106,
-            "szi": 121505.3,
-            "usd": 67309,
-            "maxUsd": 67309,
+            "entry": 0.55179,
+            "szi": 146854.4,
+            "usd": 81722,
+            "maxUsd": 81722,
             "lev": 10,
             "t": 1798493444609,
             "pre": false,
-            "adds": 7,
-            "down": 6,
+            "adds": 8,
+            "down": 7,
             "sl": null,
             "tp": null
           },
@@ -42133,8 +42135,8 @@
           "ETH": {
             "dir": 1,
             "entry": 1568.75,
-            "szi": 87.159,
-            "usd": 136613,
+            "szi": 29.4543,
+            "usd": 46446,
             "maxUsd": 1446335,
             "lev": 20,
             "t": 1798380933544,
@@ -44558,8 +44560,8 @@
           "INIT": {
             "dir": 1,
             "entry": 0.218231,
-            "szi": 65823,
-            "usd": 12747,
+            "szi": 19183,
+            "usd": 3732,
             "maxUsd": 240591,
             "lev": 3,
             "t": 1796614237154,
