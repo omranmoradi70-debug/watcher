@@ -41515,14 +41515,14 @@
           },
           "HYPE": {
             "dir": -1,
-            "entry": 66.0988,
-            "szi": 231.8,
-            "usd": 15299,
+            "entry": 66.0744,
+            "szi": 627.42,
+            "usd": 41378,
             "maxUsd": 162017,
             "lev": 3,
             "t": 1798659947587,
             "pre": false,
-            "adds": 5,
+            "adds": 6,
             "down": 1,
             "sl": null,
             "tp": null
