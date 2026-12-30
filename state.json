@@ -26068,7 +26068,7 @@
         }
       },
       "openedAt": 1798606864540,
-      "lastPx": 0.0999,
+      "lastPx": 0.09985,
       "mfe": 1.5,
       "lastT": 1798632000000
     },
@@ -32668,7 +32668,7 @@
       "lastAlert": "2026-12-28T00:00:56.850Z"
     },
     "OKB": {
-      "decision": "wait",
+      "decision": "long",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-21T04:00:49.966Z"
     },
@@ -33451,14 +33451,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-30T13:15:38.313Z",
+    "t": "2026-12-30T13:30:45.818Z",
     "universe": 34,
     "analyzed": 20,
     "signals": [
       "GRAM (فروش)"
     ]
   },
-  "lastFull": "2026-12-30T13:15:38.313Z",
+  "lastFull": "2026-12-30T13:30:45.818Z",
   "lastDaily": "2026-12-30",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40248,7 +40248,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 2677,
+        "acct": 13875,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -41294,15 +41294,15 @@
           },
           "ONDO": {
             "dir": 1,
-            "entry": 0.146347,
-            "szi": 522053,
-            "usd": 76606,
+            "entry": 0.146412,
+            "szi": 747047,
+            "usd": 109106,
             "maxUsd": 145902,
             "lev": 10,
             "t": 1798527649377,
             "pre": false,
-            "adds": 6,
-            "down": 4,
+            "adds": 7,
+            "down": 5,
             "sl": null,
             "tp": null
           },
@@ -41757,8 +41757,8 @@
           "PUMP": {
             "dir": -1,
             "entry": 0.00345,
-            "szi": 1394168944,
-            "usd": 4943723,
+            "szi": 1193176186,
+            "usd": 4146287,
             "maxUsd": 6125932,
             "lev": 3,
             "t": 1794697039785,
@@ -42251,8 +42251,8 @@
           "BTC": {
             "dir": -1,
             "entry": 43577.9,
-            "szi": 8.88503,
-            "usd": 432532,
+            "szi": 6.82603,
+            "usd": 331561,
             "maxUsd": 24683377,
             "lev": 40,
             "t": 1796307333320,
@@ -44976,16 +44976,16 @@
             "tp": null
           },
           "NEO": {
-            "dir": -1,
-            "entry": 1.4292,
-            "szi": 4.93,
-            "usd": 7,
-            "maxUsd": 1003,
+            "dir": 1,
+            "entry": 1.3619,
+            "szi": 3.15,
+            "usd": 4,
+            "maxUsd": 4,
             "lev": 5,
-            "t": 1796958933317,
+            "t": 1798637445818,
             "pre": false,
-            "adds": 14,
-            "down": 11,
+            "adds": 0,
+            "down": 0,
             "sl": null,
             "tp": null
           },
@@ -46944,10 +46944,24 @@
             "down": 0,
             "sl": null,
             "tp": null
+          },
+          "ZEC": {
+            "dir": -1,
+            "entry": 953.77,
+            "szi": 200,
+            "usd": 190708,
+            "maxUsd": 190708,
+            "lev": 10,
+            "t": 1798637445818,
+            "pre": false,
+            "adds": 0,
+            "down": 0,
+            "sl": null,
+            "tp": null
           }
         },
         "init": true,
-        "acct": 32796,
+        "acct": 51040,
         "since": 1795515333112,
         "name": "T46",
         "ft": [
@@ -47379,24 +47393,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-        "c": "BTC",
-        "d": 1,
-        "e": 58162.6,
-        "x": 58289.5,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1796064332733,
-        "t1": 1796071531320,
-        "p": 0.148,
-        "imp": 0.036,
-        "lev": 20,
-        "adds": 3,
-        "down": 2,
-        "pre": false
-      },
       {
         "a": "0xb3e475368ed0fa0ad23c04de0423d48a0758806f",
         "c": "SOPH",
@@ -65377,6 +65373,24 @@
         "lev": 10,
         "adds": 3,
         "down": 1,
+        "pre": false
+      },
+      {
+        "a": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+        "c": "NEO",
+        "d": -1,
+        "e": 1.4292,
+        "x": 1.3623,
+        "sl": null,
+        "tp": null,
+        "why": "manual",
+        "t0": 1796958933317,
+        "t1": 1798637445818,
+        "p": 4.611,
+        "imp": 0,
+        "lev": 5,
+        "adds": 14,
+        "down": 11,
         "pre": false
       }
     ],
