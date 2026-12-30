@@ -25805,7 +25805,7 @@
         }
       },
       "openedAt": 1798560051400,
-      "lastPx": 4.929,
+      "lastPx": 4.928,
       "mfe": 0.274,
       "lastT": 1798585200000
     },
@@ -26087,7 +26087,8 @@
           "validUntil": 1799195444761,
           "status": "pending"
         }
-      }
+      },
+      "lastPx": 0.7504
     }
   ],
   "outlooks": [
@@ -33184,7 +33185,7 @@
       "lastAlert": "2026-12-26T08:00:52.261Z"
     },
     "TRUST": {
-      "decision": "long",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
     },
@@ -33392,16 +33393,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-30T00:30:44.761Z",
-    "universe": 30,
-    "analyzed": 20,
+    "t": "2026-12-30T00:45:32.514Z",
+    "universe": 37,
+    "analyzed": 19,
     "signals": [
       "STRK (خرید)",
-      "XSOXL (فروش)",
       "VVV (خرید)"
     ]
   },
-  "lastFull": "2026-12-30T00:30:44.761Z",
+  "lastFull": "2026-12-30T00:45:32.514Z",
   "lastDaily": "2026-12-29",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40776,8 +40776,8 @@
           "BTC": {
             "dir": -1,
             "entry": 48260.9,
-            "szi": 645.32536,
-            "usd": 31080805,
+            "szi": 580.61608,
+            "usd": 27960148,
             "maxUsd": 34748408,
             "lev": 20,
             "t": 1798272052261,
@@ -44360,15 +44360,15 @@
           },
           "INIT": {
             "dir": 1,
-            "entry": 0.211226,
-            "szi": 76399,
-            "usd": 16137,
+            "entry": 0.209059,
+            "szi": 84855,
+            "usd": 16017,
             "maxUsd": 240591,
             "lev": 3,
             "t": 1796614237154,
             "pre": false,
-            "adds": 96,
-            "down": 36,
+            "adds": 97,
+            "down": 37,
             "sl": null,
             "tp": null
           },
@@ -46597,7 +46597,7 @@
           }
         },
         "init": true,
-        "acct": 2786745,
+        "acct": 2594204,
         "since": 1795515333112,
         "name": "T38",
         "ft": [],
