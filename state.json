@@ -33460,12 +33460,14 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-30T17:30:49.682Z",
-    "universe": 33,
+    "t": "2026-12-30T17:45:33.768Z",
+    "universe": 32,
     "analyzed": 20,
-    "signals": []
+    "signals": [
+      "GRAM (فروش)"
+    ]
   },
-  "lastFull": "2026-12-30T17:30:49.682Z",
+  "lastFull": "2026-12-30T17:45:33.768Z",
   "lastDaily": "2026-12-30",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40255,7 +40257,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 1566,
+        "acct": 34839,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -41119,14 +41121,14 @@
           },
           "WLD": {
             "dir": 1,
-            "entry": 0.24457,
-            "szi": 1544895.5,
-            "usd": 385869,
-            "maxUsd": 385869,
+            "entry": 0.24451,
+            "szi": 1817381.7,
+            "usd": 451347,
+            "maxUsd": 451347,
             "lev": 10,
             "t": 1797525047173,
             "pre": false,
-            "adds": 8,
+            "adds": 9,
             "down": 5,
             "sl": null,
             "tp": null
@@ -42541,15 +42543,15 @@
           },
           "ENA": {
             "dir": 1,
-            "entry": 0.12437,
-            "szi": 163819,
-            "usd": 20512,
-            "maxUsd": 20512,
+            "entry": 0.124197,
+            "szi": 198243,
+            "usd": 24481,
+            "maxUsd": 24481,
             "lev": 10,
             "t": 1798571761687,
             "pre": false,
-            "adds": 8,
-            "down": 1,
+            "adds": 9,
+            "down": 2,
             "sl": null,
             "tp": null
           },
@@ -46423,7 +46425,7 @@
           }
         },
         "init": true,
-        "acct": 2341988,
+        "acct": 2470896,
         "since": 1795515333112,
         "name": "T38",
         "ft": [],
