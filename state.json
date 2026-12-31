@@ -25997,7 +25997,7 @@
         }
       },
       "openedAt": 1798675255463,
-      "lastPx": 0.12666,
+      "lastPx": 0.12667,
       "mfe": 0.988,
       "lastT": 1798707600000
     },
@@ -26056,7 +26056,7 @@
         }
       },
       "openedAt": 1798675255463,
-      "lastPx": 0.043696,
+      "lastPx": 0.04371,
       "mfe": 1.762,
       "lastT": 1798707600000
     },
@@ -33494,6 +33494,11 @@
       "decision": "long",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "ATOM": {
+      "decision": "wait",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -33519,14 +33524,15 @@
     }
   },
   "lastScan": {
-    "t": "2026-12-31T10:15:56.419Z",
-    "universe": 43,
+    "t": "2026-12-31T10:30:39.906Z",
+    "universe": 44,
     "analyzed": 20,
     "signals": [
-      "PUMP (خرید)"
+      "PUMP (خرید)",
+      "ALGO (خرید)"
     ]
   },
-  "lastFull": "2026-12-31T10:15:56.419Z",
+  "lastFull": "2026-12-31T10:30:39.906Z",
   "lastDaily": "2026-12-31",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40316,7 +40322,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 8950,
+        "acct": 13429,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
@@ -40504,14 +40510,14 @@
           },
           "kPEPE": {
             "dir": -1,
-            "entry": 0.004382,
-            "szi": 36262913,
-            "usd": 123584,
+            "entry": 0.004334,
+            "szi": 39965735,
+            "usd": 154627,
             "maxUsd": 2168976,
             "lev": 10,
             "t": 1793566542138,
             "pre": true,
-            "adds": 0,
+            "adds": 1,
             "down": 0,
             "sl": null,
             "tp": null
@@ -40799,8 +40805,8 @@
           "ZEC": {
             "dir": 1,
             "entry": 891.1878,
-            "szi": 50.57,
-            "usd": 53002,
+            "szi": 36.59,
+            "usd": 38529,
             "maxUsd": 5353767,
             "lev": 5,
             "t": 1798569051839,
@@ -40915,8 +40921,8 @@
           "ETH": {
             "dir": -1,
             "entry": 1590.74,
-            "szi": 8949.7394,
-            "usd": 14660479,
+            "szi": 7240.5846,
+            "usd": 11820254,
             "maxUsd": 51632416,
             "lev": 15,
             "t": 1796471129139,
@@ -41306,15 +41312,15 @@
           },
           "PYTH": {
             "dir": -1,
-            "entry": 0.041322,
-            "szi": 1879446,
-            "usd": 78102,
-            "maxUsd": 78102,
+            "entry": 0.041361,
+            "szi": 2117631,
+            "usd": 88331,
+            "maxUsd": 88331,
             "lev": 5,
             "t": 1798669861023,
             "pre": false,
-            "adds": 19,
-            "down": 12,
+            "adds": 20,
+            "down": 13,
             "sl": null,
             "tp": null
           },
@@ -41684,15 +41690,15 @@
           },
           "MORPHO": {
             "dir": -1,
-            "entry": 1.51952,
-            "szi": 64007.9,
-            "usd": 99859,
-            "maxUsd": 99859,
+            "entry": 1.52379,
+            "szi": 71774.8,
+            "usd": 111430,
+            "maxUsd": 111430,
             "lev": 5,
             "t": 1798647334246,
             "pre": false,
-            "adds": 8,
-            "down": 7,
+            "adds": 9,
+            "down": 8,
             "sl": null,
             "tp": null
           },
@@ -42617,14 +42623,14 @@
           },
           "ENA": {
             "dir": -1,
-            "entry": 0.127913,
-            "szi": 97496,
-            "usd": 12394,
-            "maxUsd": 12880,
+            "entry": 0.127796,
+            "szi": 112496,
+            "usd": 14217,
+            "maxUsd": 14217,
             "lev": 10,
             "t": 1798680662789,
             "pre": false,
-            "adds": 4,
+            "adds": 5,
             "down": 0,
             "sl": null,
             "tp": null
@@ -45002,8 +45008,8 @@
           "TURBO": {
             "dir": -1,
             "entry": 0.000483,
-            "szi": 1029000,
-            "usd": 500,
+            "szi": 512196,
+            "usd": 295,
             "maxUsd": 500,
             "lev": 3,
             "t": 1796560242475,
@@ -46954,10 +46960,24 @@
             "down": 0,
             "sl": null,
             "tp": null
+          },
+          "BTC": {
+            "dir": -1,
+            "entry": 50919.5,
+            "szi": 5,
+            "usd": 254065,
+            "maxUsd": 254065,
+            "lev": 20,
+            "t": 1798713039906,
+            "pre": false,
+            "adds": 0,
+            "down": 0,
+            "sl": null,
+            "tp": null
           }
         },
         "init": true,
-        "acct": 48687,
+        "acct": 75880,
         "since": 1795515333112,
         "name": "T46",
         "ft": [
