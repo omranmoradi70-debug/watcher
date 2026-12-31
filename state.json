@@ -46948,22 +46948,7 @@
       },
       "0x16c08fa5f066be951ad1aa2727ef4eee1ccd927a": {
         "auto": true,
-        "pos": {
-          "HYPE": {
-            "dir": 1,
-            "entry": 71.1876,
-            "szi": 4000,
-            "usd": 286424,
-            "maxUsd": 286424,
-            "lev": 10,
-            "t": 1798713951062,
-            "pre": false,
-            "adds": 1,
-            "down": 0,
-            "sl": null,
-            "tp": 73.8
-          }
-        },
+        "pos": {},
         "init": true,
         "acct": 28444,
         "since": 1795515333112,
@@ -47397,24 +47382,6 @@
       }
     },
     "trades": [
-      {
-        "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-        "c": "BTC",
-        "d": 1,
-        "e": 59763.4,
-        "x": 60161.5,
-        "sl": null,
-        "tp": null,
-        "why": "manual",
-        "t0": 1796195734671,
-        "t1": 1796198221764,
-        "p": 0.596,
-        "imp": 0.011,
-        "lev": 20,
-        "adds": 1,
-        "down": 0,
-        "pre": false
-      },
       {
         "a": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
         "c": "ATOM",
@@ -65394,6 +65361,24 @@
         "imp": -1.9,
         "lev": 20,
         "adds": 0,
+        "down": 0,
+        "pre": false
+      },
+      {
+        "a": "0x16c08fa5f066be951ad1aa2727ef4eee1ccd927a",
+        "c": "HYPE",
+        "d": 1,
+        "e": 71.1876,
+        "x": 71.5805,
+        "sl": null,
+        "tp": 73.8,
+        "why": "manual",
+        "t0": 1798713951062,
+        "t1": 1798717562261,
+        "p": 0.482,
+        "imp": 4.853,
+        "lev": 10,
+        "adds": 1,
         "down": 0,
         "pre": false
       }
