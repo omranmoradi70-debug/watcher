@@ -33447,18 +33447,15 @@
     }
   },
   "lastScan": {
-    "t": "2027-01-01T16:00:47.995Z",
-    "universe": 22,
-    "analyzed": 18,
+    "t": "2027-01-01T16:15:30.991Z",
+    "universe": 21,
+    "analyzed": 17,
     "signals": [
-      "PUMP (خرید)",
       "STRK (خرید)",
-      "WLD (فروش)",
-      "ARB (فروش)",
-      "ZEC (خرید)"
+      "PEPE (فروش)"
     ]
   },
-  "lastFull": "2027-01-01T16:00:47.995Z",
+  "lastFull": "2027-01-01T16:15:30.991Z",
   "lastDaily": "2027-01-01",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40248,7 +40245,7 @@
         "auto": true,
         "pos": {},
         "init": true,
-        "acct": 1674,
+        "acct": 3814,
         "since": 1793566542138,
         "name": "T3",
         "ft": [
