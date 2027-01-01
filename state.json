@@ -33469,19 +33469,18 @@
     }
   },
   "lastScan": {
-    "t": "2027-01-01T09:00:44.058Z",
-    "universe": 32,
+    "t": "2027-01-01T09:15:26.644Z",
+    "universe": 30,
     "analyzed": 20,
     "signals": [
-      "BANANA (خرید)",
       "WLD (فروش)",
       "ARB (فروش)",
       "HYPE (خرید)",
-      "CC (خرید)",
-      "TAO (فروش)"
+      "PUMP (خرید)",
+      "GRAM (فروش)"
     ]
   },
-  "lastFull": "2027-01-01T09:00:44.058Z",
+  "lastFull": "2027-01-01T09:15:26.644Z",
   "lastDaily": "2027-01-01",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -41891,15 +41890,15 @@
           },
           "ZEC": {
             "dir": -1,
-            "entry": 1009.1845,
-            "szi": 2908.1,
-            "usd": 2982547,
-            "maxUsd": 2982547,
+            "entry": 1011.8871,
+            "szi": 3374.92,
+            "usd": 3464693,
+            "maxUsd": 3464693,
             "lev": 5,
             "t": 1798771528964,
             "pre": false,
-            "adds": 7,
-            "down": 7,
+            "adds": 8,
+            "down": 8,
             "sl": null,
             "tp": null
           },
@@ -46920,7 +46919,7 @@
             "pre": false,
             "adds": 1,
             "down": 0,
-            "sl": 49500,
+            "sl": null,
             "tp": null
           }
         },
