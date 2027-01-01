@@ -25994,7 +25994,7 @@
         }
       },
       "openedAt": 1798777839583,
-      "lastPx": 35.551,
+      "lastPx": 35.55,
       "mfe": 0.351,
       "lastT": 1798794000000
     },
@@ -26053,7 +26053,7 @@
         }
       },
       "openedAt": 1798779649487,
-      "lastPx": 1027.49,
+      "lastPx": 1027.37,
       "mfe": 0.5,
       "lastT": 1798794000000
     },
@@ -26108,7 +26108,7 @@
         }
       },
       "openedAt": 1798796732633,
-      "lastPx": 91.39
+      "lastPx": 91.32
     }
   ],
   "outlooks": [
@@ -33428,6 +33428,11 @@
       "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
+    },
+    "BICO": {
+      "decision": "wait",
+      "lastAlertedDecision": null,
+      "lastAlert": null
     }
   },
   "spike": {
@@ -33453,17 +33458,16 @@
     }
   },
   "lastScan": {
-    "t": "2027-01-01T10:15:28.445Z",
-    "universe": 26,
+    "t": "2027-01-01T10:30:38.064Z",
+    "universe": 28,
     "analyzed": 20,
     "signals": [
-      "BANANA (خرید)",
       "ARB (فروش)",
-      "STRK (خرید)",
-      "PUMP (خرید)"
+      "PUMP (خرید)",
+      "CC (خرید)"
     ]
   },
-  "lastFull": "2027-01-01T10:15:28.445Z",
+  "lastFull": "2027-01-01T10:30:38.064Z",
   "lastDaily": "2027-01-01",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -42640,7 +42644,7 @@
           }
         },
         "init": true,
-        "acct": 9227805,
+        "acct": 14006773,
         "since": 1793566542138,
         "name": "T9",
         "ft": [],
@@ -43751,8 +43755,8 @@
           "ZK": {
             "dir": 1,
             "entry": 0.005516,
-            "szi": 298233,
-            "usd": 1985,
+            "szi": 32171,
+            "usd": 212,
             "maxUsd": 42959,
             "lev": 5,
             "t": 1797018334954,
@@ -44815,8 +44819,8 @@
           "UMA": {
             "dir": 1,
             "entry": 0.20938,
-            "szi": 29174.3,
-            "usd": 6279,
+            "szi": 25435.3,
+            "usd": 5480,
             "maxUsd": 15147,
             "lev": 3,
             "t": 1797007444854,
