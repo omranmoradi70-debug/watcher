@@ -33,75 +33,6 @@
   },
   "signals": [
     {
-      "id": "AVAX|1794643627258",
-      "sym": "AVAX",
-      "src": "scan",
-      "dir": -1,
-      "strength": "medium",
-      "mode": "now",
-      "entry": 8.02,
-      "zoneLo": 8.02,
-      "zoneHi": 8.140533860576932,
-      "stop": 8.374100975131125,
-      "tp1": 6.995000000000001,
-      "tp2": 6.181461538461539,
-      "rr1": 2.8946545533246155,
-      "rr2": 5.192130467468045,
-      "t": 1794643627258,
-      "validUntil": 1795248427258,
-      "status": "tp1",
-      "alerted": true,
-      "patChk": true,
-      "pat": null,
-      "bg": -1,
-      "m1": true,
-      "al": "3/3",
-      "sh": {
-        "2": {
-          "dir": -1,
-          "mode": "now",
-          "entry": 8.02,
-          "stop": 8.72820195026225,
-          "tp1": 6.995000000000001,
-          "tp2": 6.181461538461539,
-          "t": 1794643627258,
-          "validUntil": 1795248427258,
-          "status": "tp1",
-          "openedAt": 1794643627258,
-          "mfe": 1.47,
-          "lastT": 1794690000000,
-          "R": 1.4473272766623093,
-          "closedAt": 1794690000000,
-          "watchTp2": true
-        },
-        "1.5": {
-          "dir": -1,
-          "mode": "now",
-          "entry": 8.02,
-          "stop": 8.551151462696687,
-          "tp1": 6.995000000000001,
-          "tp2": 6.181461538461539,
-          "t": 1794643627258,
-          "validUntil": 1795248427258,
-          "status": "tp1",
-          "openedAt": 1794643627258,
-          "mfe": 1.96,
-          "lastT": 1794690000000,
-          "R": 1.9297697022164122,
-          "closedAt": 1794690000000,
-          "watchTp2": true
-        }
-      },
-      "openedAt": 1794643627258,
-      "lastPx": 6.201,
-      "mfe": 2.94,
-      "lastT": 1795230000000,
-      "R": 2.8946545533246186,
-      "closedAt": 1794690000000,
-      "watchTp2": false,
-      "tp2Reached": true
-    },
-    {
       "id": "PUMP|1794651724116",
       "sym": "PUMP",
       "src": "scan",
@@ -26153,6 +26084,55 @@
       "lastPx": 4.514,
       "mfe": 0.519,
       "lastT": 1798866000000
+    },
+    {
+      "id": "MAGMA|1798872327940",
+      "sym": "MAGMA",
+      "src": "scan",
+      "dir": 1,
+      "strength": "medium",
+      "mode": "now",
+      "entry": 3.3881,
+      "zoneLo": 2.9044182018982716,
+      "zoneHi": 3.3881,
+      "stop": 0.4563027413287899,
+      "tp1": 7.68866,
+      "tp2": 10.717593146678025,
+      "rr1": 1.4668681428364383,
+      "rr2": 2.5,
+      "t": 1798872327940,
+      "validUntil": 1799477127940,
+      "status": "open",
+      "alerted": true,
+      "patChk": true,
+      "pat": null,
+      "bg": -1,
+      "m1": true,
+      "al": "3/3",
+      "sh": {
+        "2": {
+          "dir": 1,
+          "mode": "now",
+          "entry": 3.3881,
+          "stop": -2.4754945173424203,
+          "tp1": 7.68866,
+          "tp2": 10.717593146678025,
+          "t": 1798872327940,
+          "validUntil": 1799477127940,
+          "status": "open"
+        },
+        "1.5": {
+          "dir": 1,
+          "mode": "now",
+          "entry": 3.3881,
+          "stop": -1.0095958880068152,
+          "tp1": 7.68866,
+          "tp2": 10.717593146678025,
+          "t": 1798872327940,
+          "validUntil": 1799477127940,
+          "status": "open"
+        }
+      }
     }
   ],
   "outlooks": [
@@ -32539,7 +32519,7 @@
       "lastAlert": null
     },
     "ZEC": {
-      "decision": "wait",
+      "decision": "long",
       "lastAlertedDecision": null,
       "lastAlert": "2027-01-01T05:00:49.487Z"
     },
@@ -32784,7 +32764,7 @@
       "lastAlert": "2026-10-22T12:59:08.675Z"
     },
     "AAVE": {
-      "decision": "wait",
+      "decision": "short",
       "lastAlertedDecision": null,
       "lastAlert": "2026-12-23T04:00:46.812Z"
     },
@@ -33415,8 +33395,8 @@
     },
     "MAGMA": {
       "decision": "long",
-      "lastAlertedDecision": null,
-      "lastAlert": "2026-12-31T14:00:47.752Z"
+      "lastAlertedDecision": "long",
+      "lastAlert": "2027-01-02T06:45:27.940Z"
     },
     "BDX": {
       "decision": "short",
@@ -33502,17 +33482,16 @@
     }
   },
   "lastScan": {
-    "t": "2027-01-02T06:30:55.126Z",
-    "universe": 31,
+    "t": "2027-01-02T06:45:27.940Z",
+    "universe": 28,
     "analyzed": 20,
     "signals": [
+      "MAGMA (خرید)",
       "WLD (فروش)",
-      "BANANA (خرید)",
-      "LIT (فروش)",
-      "GRAM (فروش)"
+      "LIT (فروش)"
     ]
   },
-  "lastFull": "2027-01-02T06:30:55.126Z",
+  "lastFull": "2027-01-02T06:45:27.940Z",
   "lastDaily": "2027-01-02",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40785,8 +40764,8 @@
           "ZEC": {
             "dir": 1,
             "entry": 1002.1362,
-            "szi": 6013.01,
-            "usd": 5792994,
+            "szi": 5363.1,
+            "usd": 4842504,
             "maxUsd": 5792994,
             "lev": 5,
             "t": 1798831839848,
@@ -40901,8 +40880,8 @@
           "ETH": {
             "dir": -1,
             "entry": 1533.02,
-            "szi": 1686.2566,
-            "usd": 2578792,
+            "szi": 1002.8434,
+            "usd": 1527431,
             "maxUsd": 5009137,
             "lev": 15,
             "t": 1798852527783,
@@ -40984,15 +40963,15 @@
           },
           "ARB": {
             "dir": 1,
-            "entry": 0.09278,
-            "szi": 3621282.6,
-            "usd": 318745,
-            "maxUsd": 318745,
+            "entry": 0.09224,
+            "szi": 4021995.4,
+            "usd": 349873,
+            "maxUsd": 349873,
             "lev": 10,
             "t": 1798278354381,
             "pre": false,
-            "adds": 39,
-            "down": 27,
+            "adds": 40,
+            "down": 28,
             "sl": null,
             "tp": null
           },
@@ -41866,28 +41845,28 @@
           },
           "AVNT": {
             "dir": 1,
-            "entry": 0.050637,
-            "szi": 941983,
-            "usd": 48658,
-            "maxUsd": 48658,
+            "entry": 0.052239,
+            "szi": 1702809,
+            "usd": 93472,
+            "maxUsd": 93472,
             "lev": 5,
             "t": 1798870531761,
             "pre": false,
-            "adds": 1,
+            "adds": 2,
             "down": 0,
             "sl": null,
             "tp": null
           },
           "STBL": {
             "dir": -1,
-            "entry": 0.012965,
-            "szi": 88249,
-            "usd": 1140,
+            "entry": 0.012924,
+            "szi": 123753,
+            "usd": 1576,
             "maxUsd": 7712,
             "lev": 3,
             "t": 1798190147681,
             "pre": false,
-            "adds": 30,
+            "adds": 31,
             "down": 5,
             "sl": null,
             "tp": null
@@ -41922,15 +41901,15 @@
           },
           "ZEC": {
             "dir": 1,
-            "entry": 906.9469,
-            "szi": 1131.27,
-            "usd": 1025032,
-            "maxUsd": 1025032,
+            "entry": 906.7615,
+            "szi": 1281.13,
+            "usd": 1156771,
+            "maxUsd": 1156771,
             "lev": 5,
             "t": 1798869652392,
             "pre": false,
-            "adds": 1,
-            "down": 1,
+            "adds": 2,
+            "down": 2,
             "sl": null,
             "tp": null
           },
@@ -42600,15 +42579,15 @@
           },
           "ENA": {
             "dir": 1,
-            "entry": 0.119497,
-            "szi": 36503,
-            "usd": 4348,
-            "maxUsd": 4348,
+            "entry": 0.117737,
+            "szi": 66503,
+            "usd": 7665,
+            "maxUsd": 7665,
             "lev": 10,
             "t": 1798850727379,
             "pre": false,
-            "adds": 2,
-            "down": 1,
+            "adds": 3,
+            "down": 2,
             "sl": null,
             "tp": null
           },
@@ -43361,8 +43340,8 @@
           "SUPER": {
             "dir": 1,
             "entry": 0.108821,
-            "szi": 17727,
-            "usd": 1695,
+            "szi": 15634,
+            "usd": 1487,
             "maxUsd": 24982,
             "lev": 3,
             "t": 1796625038744,
