@@ -25965,7 +25965,7 @@
         }
       },
       "openedAt": 1798850727379,
-      "lastPx": 2.2884,
+      "lastPx": 2.288,
       "lastT": 1798869600000,
       "mfe": 0.238
     },
@@ -33448,7 +33448,7 @@
       "lastAlert": null
     },
     "TURBO": {
-      "decision": "long",
+      "decision": "wait",
       "lastAlertedDecision": null,
       "lastAlert": null
     },
@@ -33486,16 +33486,15 @@
     }
   },
   "lastScan": {
-    "t": "2027-01-02T07:00:42.874Z",
+    "t": "2027-01-02T07:15:32.712Z",
     "universe": 31,
     "analyzed": 20,
     "signals": [
       "WLD (فروش)",
-      "STRK (خرید)",
       "LIT (فروش)"
     ]
   },
-  "lastFull": "2027-01-02T07:00:42.874Z",
+  "lastFull": "2027-01-02T07:15:32.712Z",
   "lastDaily": "2027-01-02",
   "lastWeekly": "2026-12-28",
   "replay": {
@@ -40869,42 +40868,42 @@
         "pos": {
           "BTC": {
             "dir": -1,
-            "entry": 46917,
-            "szi": 363.63014,
-            "usd": 17092071,
-            "maxUsd": 17092071,
+            "entry": 46920.8,
+            "szi": 403.68887,
+            "usd": 18963608,
+            "maxUsd": 18963608,
             "lev": 20,
             "t": 1798854327169,
             "pre": false,
-            "adds": 6,
-            "down": 4,
+            "adds": 7,
+            "down": 5,
             "sl": null,
             "tp": null
           },
           "ETH": {
             "dir": -1,
-            "entry": 1533.02,
-            "szi": 1002.8434,
-            "usd": 1527431,
+            "entry": 1531.7,
+            "szi": 1133.2042,
+            "usd": 1730516,
             "maxUsd": 5009137,
             "lev": 15,
             "t": 1798852527783,
             "pre": false,
-            "adds": 4,
+            "adds": 5,
             "down": 3,
             "sl": null,
             "tp": null
           },
           "ATOM": {
             "dir": -1,
-            "entry": 0.9684,
-            "szi": 97124.48,
-            "usd": 93375,
-            "maxUsd": 93375,
+            "entry": 0.9586,
+            "szi": 107459.86,
+            "usd": 94758,
+            "maxUsd": 94758,
             "lev": 5,
             "t": 1798551045447,
             "pre": false,
-            "adds": 38,
+            "adds": 39,
             "down": 15,
             "sl": null,
             "tp": null
@@ -41262,8 +41261,8 @@
           "NEAR": {
             "dir": -1,
             "entry": 2.56692,
-            "szi": 196157.8,
-            "usd": 485432,
+            "szi": 176463.8,
+            "usd": 435071,
             "maxUsd": 960065,
             "lev": 10,
             "t": 1798326054267,
@@ -41793,14 +41792,14 @@
           },
           "PUMP": {
             "dir": -1,
-            "entry": 0.003565,
-            "szi": 304094992,
-            "usd": 1068286,
+            "entry": 0.00356,
+            "szi": 335071714,
+            "usd": 1172081,
             "maxUsd": 6125932,
             "lev": 3,
             "t": 1794697039785,
             "pre": false,
-            "adds": 111,
+            "adds": 112,
             "down": 55,
             "sl": null,
             "tp": null
@@ -41863,14 +41862,14 @@
           },
           "STBL": {
             "dir": -1,
-            "entry": 0.012871,
-            "szi": 175342,
-            "usd": 2226,
+            "entry": 0.012845,
+            "szi": 215975,
+            "usd": 2757,
             "maxUsd": 7712,
             "lev": 3,
             "t": 1798190147681,
             "pre": false,
-            "adds": 32,
+            "adds": 33,
             "down": 5,
             "sl": null,
             "tp": null
@@ -43777,14 +43776,14 @@
           },
           "ZK": {
             "dir": -1,
-            "entry": 0.006156,
-            "szi": 525762,
-            "usd": 3163,
-            "maxUsd": 3163,
+            "entry": 0.006112,
+            "szi": 809235,
+            "usd": 4876,
+            "maxUsd": 4876,
             "lev": 5,
             "t": 1798801244431,
             "pre": false,
-            "adds": 6,
+            "adds": 7,
             "down": 0,
             "sl": null,
             "tp": null
@@ -45690,7 +45689,7 @@
           }
         },
         "init": true,
-        "acct": 386,
+        "acct": 406,
         "since": 1793566542138,
         "name": "T24",
         "ft": [
